@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>플레이브 아카이브 2023–2027</title>
+<meta name="claude:search" content="버추얼 보이그룹 플레이브(PLAVE)의 팬 아카이브. 카엘룸·아스테룸·테라 세계관과 앨범별 이야기, 므메미무, 멤버 다섯 명의 개인 페이지와 시대별 콘셉트 사진, 유닛 조합기, 커버곡·라이브·음악방송 영상 모음, 공연 기록과 첫 라이브 시청자 30명에서 스타디움까지의 성장 서사를 담았다. 별이 뜬 밤하늘 같은 어두운 우주 분위기의 사진 중심 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:dark;--f:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;--s:"Cormorant Garamond","Times New Roman",serif;
+--bg:#05050c;--bg2:#0a0a17;--ink:#eceaf7;--soft:#bcbad3;--dim:#9492ae;--line:rgba(200,195,255,.26);--card:#121227;--glow:#9fd0ff;--shard:#c9b8ff;
+--y:#5b8cff;--n:#a98bff;--b:#ff7fb8;--e:#ff6168;--h:#cfd2e6}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);letter-spacing:-.01em;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+radial-gradient(1px 1px at 12% 18%,#fff9,transparent),radial-gradient(1px 1px at 72% 12%,#fff8,transparent),radial-gradient(1.5px 1.5px at 38% 66%,#cfe4ff,transparent),radial-gradient(1px 1px at 86% 54%,#fff7,transparent),radial-gradient(1px 1px at 22% 84%,#fff6,transparent),radial-gradient(1.5px 1.5px at 58% 32%,#e6dcff,transparent),radial-gradient(1px 1px at 94% 88%,#fff6,transparent),radial-gradient(1px 1px at 6% 48%,#fff5,transparent),radial-gradient(1px 1px at 48% 92%,#fff6,transparent),radial-gradient(1px 1px at 64% 78%,#fff5,transparent),
+radial-gradient(60vw 50vh at 85% -10%,#2a2a6a55,transparent),radial-gradient(50vw 50vh at 0% 110%,#3a1f5a44,transparent),var(--bg)}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:22px;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+section{padding:80px 0 40px;position:relative}
+.eye{font-family:var(--s);font-style:italic;font-size:21px;color:var(--glow);letter-spacing:.01em}
+.lede{font-size:clamp(17px,1.8vw,20px);color:var(--soft);max-width:62ch;margin-top:12px;line-height:1.55}
+.note{font-size:13px;color:var(--dim);margin-top:14px}
+.en{font-family:var(--s);font-weight:600;letter-spacing:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+/* nav */
+.bar{position:sticky;top:0;z-index:30;background:rgba(5,5,12,.72);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line)}
+.bar .w{display:flex;align-items:center;gap:14px;min-height:56px}
+.brand{font-family:var(--s);font-weight:600;font-size:26px;text-decoration:none;letter-spacing:.06em;white-space:nowrap}
+.tabs{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:999px;text-decoration:none;font-size:14px;color:var(--soft)}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current=page]{color:#0a0a17;background:linear-gradient(135deg,#dfeaff,#e9dcff);font-weight:600}
+.mbtn,.cur,.tabs a.mo{display:none}
+@media(max-width:760px){
+ .bar .w{min-height:54px;gap:10px}
+ .brand{font-size:21px}
+ .cur{display:inline-flex;align-items:center;min-height:28px;padding:0 11px;border-radius:999px;font-size:13px;font-weight:600;color:#0a0a17;background:linear-gradient(135deg,#dfeaff,#e9dcff)}
+ .mbtn{display:inline-flex;align-items:center;gap:8px;margin-inline-start:auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#ffffff0d;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+ .mbtn i{display:grid;gap:3px;width:15px}.mbtn i b{height:2px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
+ .bar.open .mbtn i b:nth-child(1){transform:translateY(5px) rotate(45deg)}.bar.open .mbtn i b:nth-child(2){opacity:0}.bar.open .mbtn i b:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+ .tabs{display:none;position:absolute;left:0;right:0;top:100%;margin:0;padding:16px 16px 20px;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:#0b0b1a;border-bottom:1px solid var(--line);box-shadow:0 100vmax 0 100vmax rgba(2,2,8,.72);max-height:calc(100vh - 54px);overflow:auto}
+ .tabs::before{content:"Menu";grid-column:1/-1;font-family:var(--s);font-style:italic;font-size:15px;color:var(--glow);padding:0 4px 4px}
+ .bar.open .tabs{display:grid;animation:mnu .22s ease-out}
+ @keyframes mnu{from{transform:translateY(-6px)}to{transform:none}}
+ .tabs a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:58px;padding:8px 14px;border-radius:14px;background:#ffffff09;font-size:16px;font-weight:600;color:var(--ink);position:relative}
+ .tabs a::after{content:attr(data-en);font-family:var(--s);font-style:italic;font-weight:400;font-size:13px;color:var(--dim)}
+ .tabs a[aria-current=page]{background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17}
+ .tabs a[aria-current=page]::after{color:#4a4870}
+ .tabs a:active{transform:scale(.98)}
+ .tabs a:last-child:nth-child(odd){grid-column:1/-1}
+}
+.view[hidden]{display:none}
+/* hero */
+.hero{position:relative;min-height:min(92vh,880px);display:grid;align-items:end;overflow:hidden;padding:0}
+.hero .pics{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.hero .pics img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:.88}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#05050c00 30%,#05050ccc 72%,var(--bg) 100%),radial-gradient(80% 60% at 50% 40%,transparent,#05050c88)}
+.hero .w{position:relative;z-index:2;padding-bottom:56px;text-align:center}
+.hero h1{font-family:var(--s);font-weight:600;font-size:clamp(76px,15vw,184px);letter-spacing:.08em;line-height:.9;text-shadow:0 0 40px #9fd0ff66}
+.hero .tag{font-size:clamp(19px,2.4vw,26px);font-weight:600;margin-top:14px}
+.hero .sub{color:var(--soft);max-width:46ch;margin:10px auto 0}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 26px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17;text-decoration:none;font-weight:600;border:0;cursor:pointer;box-shadow:0 0 30px #9fd0ff44}
+.lnk{display:inline-flex;align-items:center;min-height:46px;color:var(--glow);text-decoration:none;background:none;border:0;cursor:pointer;font-size:17px}
+.lnk::after{content:"\203A";margin-inline-start:6px}
+@media(max-width:700px){.hero .pics{grid-template-columns:repeat(3,1fr)}.hero .pics img:nth-child(n+4){display:none}}
+/* stats */
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:26px 60px;text-align:center}
+.stats b{display:block;font-size:clamp(32px,4vw,46px);font-weight:800;letter-spacing:-.03em;background:linear-gradient(135deg,#fff,#bcd8ff 60%,#d9c8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{font-size:14px;color:var(--soft)}
+/* saga */
+.saga{position:relative;margin-top:36px;display:grid;gap:0}
+.saga::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--glow),var(--shard),transparent)}
+.saga article{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px;padding:0 0 38px}
+.saga i{width:13px;height:13px;border-radius:50%;background:#fff;margin:14px 0 0 17px;box-shadow:0 0 0 5px #9fd0ff22,0 0 22px #9fd0ff}
+.saga time{font-size:14px;color:var(--glow)}
+.saga h3{font-size:clamp(22px,2.6vw,30px);margin:2px 0 8px}
+.saga .num{font-size:clamp(44px,6vw,72px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:4px 0 8px;background:linear-gradient(135deg,#fff,#a9cfff 60%,#d2bfff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.saga p{color:var(--soft);max-width:62ch}
+.quote{margin:30px 0 0;padding:28px 30px;border-radius:24px;background:linear-gradient(135deg,#ffffff0d,#ffffff03);border:1px solid var(--line);position:relative}
+.quote p{font-size:clamp(20px,2.6vw,30px);font-weight:600;line-height:1.4;letter-spacing:-.02em}
+.quote small{display:block;margin-top:10px;color:var(--soft);font-size:14px}
+.quote::before{content:"\201C";position:absolute;top:-10px;left:18px;font-family:var(--s);font-size:90px;line-height:1;color:var(--glow);opacity:.5}
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:26px}
+.news article{padding:20px}
+.news small{color:var(--dim);font-size:13px}
+.news h3{margin:4px 0 6px}
+.news .big{font-size:40px;font-weight:800;color:var(--glow);letter-spacing:-.03em;line-height:1.1}
+.news p{color:var(--soft);font-size:15px;margin-top:6px}
+/* timeline */
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.flt button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;color:var(--soft)}
+.flt button[aria-pressed=true]{background:#e6e4ff;color:#0a0a17;border-color:#e6e4ff;font-weight:600}
+.flt button i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-inline-end:6px}
+.yr{display:grid;grid-template-columns:100px minmax(0,1fr);gap:0 24px;border-top:1px solid var(--line);padding:22px 0}
+.yr>h3{font-family:var(--s);font-size:44px;font-weight:600;color:var(--glow)}
+.yr ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.yr li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px}
+.yr time{color:var(--dim);font-size:14px;padding-top:2px;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:6px;margin-inline-end:6px;vertical-align:2px;background:#ffffff14;color:var(--soft)}
+.pill.음반{background:#9fd0ff;color:#0a0a17}.pill.공연{background:#d2bfff;color:#0a0a17}.pill.서사{background:#ffe08a;color:#0a0a17}
+.yr li.saga-row span{color:#ffe9b0}
+.yr li.saga-row span.pill.서사{color:#0a0a17}
+@media(max-width:600px){.yr{grid-template-columns:1fr}.yr li{grid-template-columns:1fr;gap:0}}
+/* world */
+.orbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;position:relative}
+.orb{text-align:center;padding:26px 20px 24px}
+.orb .ball{width:120px;height:120px;border-radius:50%;margin:0 auto 18px;background:radial-gradient(circle at 35% 30%,#fff,var(--c) 38%,#000 100%);box-shadow:0 0 50px var(--c)}
+.orb h3{font-family:var(--s);font-size:34px;font-weight:600}
+.orb small{color:var(--glow);font-size:14px}
+.orb p{color:var(--soft);font-size:15px;margin-top:10px}
+@media(max-width:760px){.orbs{grid-template-columns:1fr}}
+.shard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:20px;padding:22px}
+.shard svg{width:70px;height:70px;filter:drop-shadow(0 0 16px #c9b8ff)}
+.ch{padding:70px 0 40px;border-top:1px solid var(--line)}
+.ch .hd{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px 40px;align-items:start}
+.ch .cover{border-radius:16px;box-shadow:0 20px 60px #000a,0 0 60px color-mix(in srgb,var(--c) 40%,transparent);width:100%;aspect-ratio:1;object-fit:cover}
+.ch .no{font-family:var(--s);font-style:italic;font-size:20px;color:var(--c)}
+.ch h3{font-size:clamp(30px,4vw,46px);margin:4px 0 6px}
+.ch .meta{color:var(--dim);font-size:14px}
+.ch .story{margin-top:16px;display:grid;gap:12px;color:#d6d4ea;max-width:64ch}
+.ch .story b{color:#fff}
+.ch .tl{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;list-style:none;padding:0}
+.ch .tl li{font-size:14px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.ch .tl li.t{border-color:var(--c);color:#fff;background:color-mix(in srgb,var(--c) 22%,transparent)}
+.ch .acts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px}
+.ch .acts a{color:var(--glow);text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.ch .acts a::after{content:" \203A";margin-inline-start:4px}
+.ch .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:24px}
+.ch .strip a{display:block;border-radius:12px;overflow:hidden;position:relative;text-decoration:none}
+.ch .strip img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}
+.ch .strip a:hover img{transform:scale(1.04)}
+.ch .strip span{position:absolute;left:8px;bottom:6px;font-size:13px;font-weight:600;text-shadow:0 1px 6px #000}
+.ch .wide{width:100%;border-radius:16px;margin-top:24px;max-height:520px;object-fit:cover}
+.ch .rec{display:inline-block;margin-top:12px;font-size:14px;padding:4px 12px;border-radius:8px;background:#ffe08a1f;color:#ffe9b0}
+@media(max-width:760px){.ch .hd{grid-template-columns:1fr}.ch .cover{max-width:300px}}
+.mm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:26px}
+.mm article{padding:18px;text-align:center}
+.mm img{width:110px;height:auto;margin:0 auto 10px;image-rendering:pixelated;filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c) 70%,transparent))}
+.mm h3{font-size:22px}
+.mm small{color:var(--c);font-weight:600;font-size:14px}
+.mm p{color:var(--soft);font-size:14px;margin-top:8px;text-align:start}
+.abil{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.abil article{padding:16px 18px;border-top:3px solid var(--c)}
+.abil b{font-size:20px}
+.abil p{color:var(--soft);font-size:15px;margin-top:6px}
+/* members */
+.mgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:30px}
+.mcard{display:block;text-decoration:none;border-radius:22px;overflow:hidden;position:relative;background:radial-gradient(120% 70% at 50% 100%,color-mix(in srgb,var(--c) 45%,transparent),transparent),var(--card);border:1px solid var(--line);padding-top:12px}
+.mcard img{width:100%;aspect-ratio:560/1060;object-fit:contain;object-position:50% 100%;transition:transform .4s}
+.mcard:hover img{transform:translateY(-6px)}
+.mcard div{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(transparent,#05050cee)}
+.mcard b{font-size:clamp(20px,2.2vw,28px);display:block}
+.mcard small{color:var(--soft);font-size:13px}
+@media(max-width:860px){.mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mhero{position:relative;overflow:hidden;padding:40px 0 0;background:radial-gradient(70% 90% at 80% 70%,color-mix(in srgb,var(--c) 40%,transparent),transparent 70%)}
+.mhero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 40px;align-items:end}
+.mhero h1{font-size:clamp(68px,11vw,128px);letter-spacing:-.04em;line-height:1}
+.mhero .enn{font-family:var(--s);font-size:30px;font-weight:600;letter-spacing:.12em;color:var(--c)}
+.mhero .q{font-size:clamp(18px,2vw,22px);margin:16px 0 28px;max-width:34ch;line-height:1.45;color:#dcdaf0}
+.mhero img{max-height:640px;width:auto;justify-self:center;filter:drop-shadow(0 0 40px color-mix(in srgb,var(--c) 50%,transparent))}
+.back{color:var(--soft);text-decoration:none;font-size:15px;display:inline-flex;min-height:40px;align-items:center}
+@media(max-width:760px){.mhero .w{grid-template-columns:1fr}.mhero img{max-height:420px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:8px}
+.facts div{padding:14px 16px}
+.facts small{display:block;color:var(--dim);font-size:13px}
+.facts b{font-size:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:20px;align-items:start}
+.panel{padding:22px}
+.panel h3{margin-bottom:12px}
+.panel ul{margin:0;padding-inline-start:1.2em;display:grid;gap:6px;color:#d6d4ea}
+.chips{display:flex!important;flex-wrap:wrap;gap:6px;list-style:none;padding:0!important;margin:0}
+.chips li{padding:4px 12px;border-radius:999px;background:#ffffff12;font-size:14px;color:#dcdaf0}
+.eras{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(180px,22%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:22px}
+.eras a{scroll-snap-align:start;text-decoration:none}
+.eras img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;box-shadow:0 14px 40px #000a}
+.eras b{display:block;margin-top:8px;font-size:15px}
+.eras small{color:var(--dim);font-size:13px}
+.navb{display:flex;gap:8px;justify-content:flex-end}
+.navb button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:18px}
+.chem{display:grid;gap:8px;list-style:none;padding:0!important;margin:0}
+.chem li a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center;text-decoration:none;padding:10px 12px;border-radius:12px;background:#ffffff08}
+.chem li a:hover{background:#ffffff12}
+.chem b{font-size:17px}
+.chem small{color:var(--soft);font-size:14px;grid-column:2}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}
+.dots i{width:13px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.mnav{display:flex;justify-content:space-between;gap:12px;margin-top:30px}
+.mnav a{text-decoration:none;color:var(--glow);min-height:44px;display:inline-flex;align-items:center}
+.hbar{display:grid;gap:10px;margin-top:6px}
+.hbar div{display:grid;grid-template-columns:3.4em minmax(0,1fr) 3.8em;gap:10px;align-items:center;font-size:15px}
+.hbar i{display:block;height:18px;border-radius:0 9px 9px 0;background:linear-gradient(90deg,transparent,var(--c));width:var(--w);box-shadow:0 0 14px color-mix(in srgb,var(--c) 60%,transparent)}
+.hbar span{text-align:end;font-variant-numeric:tabular-nums;color:var(--soft)}
+/* units */
+.picker{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.picker button{display:flex;align-items:center;gap:10px;min-height:58px;padding:6px 18px 6px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:17px;font-weight:600;color:var(--soft)}
+.picker button img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) brightness(.6)}
+.picker button[aria-pressed=true]{border-color:var(--c);color:#fff;box-shadow:0 0 24px color-mix(in srgb,var(--c) 40%,transparent);background:color-mix(in srgb,var(--c) 14%,transparent)}
+.picker button[aria-pressed=true] img{filter:none}
+.result{margin-top:20px;padding:24px;min-height:150px}
+.result .hd{font-size:15px;color:var(--soft)}
+.result .names{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}
+.result .names span{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-.03em;text-shadow:0 0 30px currentColor}
+.result ul{margin:8px 0 0;padding-inline-start:1.2em;display:grid;gap:6px;color:#d6d4ea}
+.mx{display:grid;grid-template-columns:72px repeat(5,minmax(64px,1fr));gap:4px;min-width:470px;margin-top:22px}
+.mx>div{border-radius:10px;padding:8px 6px;font-size:13px;text-align:center;display:grid;place-items:center}
+.mx .h{font-weight:700;font-size:15px;color:var(--c)}
+.mx button{border:1px solid var(--line);border-radius:10px;min-height:66px;cursor:pointer;background:color-mix(in srgb,#9fd0ff var(--p),transparent);color:#fff;font-size:13px;line-height:1.3;padding:6px}
+.mx button b{display:block;font-size:20px}
+.mx .self{background:color-mix(in srgb,var(--c) 30%,transparent);border:1px solid var(--c);font-weight:700}
+.ulist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin-top:20px}
+.ulist article{padding:16px 18px;display:grid;gap:6px;align-content:start}
+.ulist h3{font-size:21px}
+.ulist p{font-size:15px;color:var(--soft)}
+.ulist small{font-size:13px;font-weight:600;color:var(--glow)}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.lines div{padding:18px}
+.lines b{font-size:24px;display:block;margin-top:8px}
+.lines span{color:var(--soft);font-size:15px}
+/* video */
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;margin-top:22px}
+.vg a{text-decoration:none;display:block}
+.vg .th{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#111}
+.vg img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.vg a:hover img{transform:scale(1.05)}
+.vg .th span{position:absolute;right:8px;bottom:8px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:#000c}
+.vg .th em{position:absolute;left:8px;top:8px;font-style:normal;font-size:13px;font-weight:800;padding:2px 9px;border-radius:6px;background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17}
+.vg b{display:block;margin-top:10px;font-size:15px;line-height:1.4;font-weight:600}
+.vg small{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;margin-top:4px}
+.vrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,calc((100% - 48px)/4));gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 6px;margin-top:22px;scrollbar-width:none;overscroll-behavior-x:contain}
+.vrow::-webkit-scrollbar,.eras::-webkit-scrollbar{display:none}
+.eras{scrollbar-width:none}
+.vrow>a{scroll-snap-align:start;text-decoration:none;display:block;min-width:0}
+.vrow .th{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#111}
+.vrow img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.vrow a:hover img{transform:scale(1.05)}
+.vrow .th span{position:absolute;right:8px;bottom:8px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:#000c}
+.vrow .th em{position:absolute;left:8px;top:8px;font-style:normal;font-size:13px;font-weight:800;padding:2px 9px;border-radius:6px;background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17}
+.vrow b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:10px;font-size:15px;line-height:1.4;font-weight:600}
+.vrow small{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rw{position:relative}
+.rw .vrow{margin-top:0}
+.rw::before,.rw::after{content:"";position:absolute;top:0;bottom:40px;width:56px;pointer-events:none;z-index:1;transition:opacity .25s}
+.rw::before{left:0;background:linear-gradient(90deg,var(--bg),transparent);opacity:0}
+.rw::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.rw.l::before{opacity:1}.rw.r::after{opacity:0}
+.rb{position:absolute;top:calc((100% - 52px)/2 - 22px);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff2e;background:#0c0c1ccc;backdrop-filter:blur(8px);color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center;transition:opacity .2s}
+.rb.p{left:-10px}.rb.n{right:-10px}
+.rw.l0 .rb.p,.rw.r .rb.n{opacity:0;pointer-events:none}
+.rw.nos .rb{display:none}
+@media(hover:none){.rb{display:none}}
+.more{margin-top:18px;display:flex;justify-content:center}
+.more button{min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink)}
+/* music */
+.al{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px;margin-top:26px}
+.al a{text-decoration:none;display:block}
+.al img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 18px 50px #000a;transition:transform .35s}
+.al a:hover img{transform:translateY(-4px)}
+.al b{display:block;margin-top:12px;font-size:18px}
+.al small{color:var(--dim);font-size:13px}
+.al span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.feat{text-align:center}
+.bignum{font-size:clamp(84px,14vw,170px);font-weight:800;letter-spacing:-.05em;line-height:1;background:linear-gradient(135deg,#fff,#9fd0ff 50%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px #9fd0ff55)}
+.chart{display:grid;gap:10px;margin-top:18px}
+.chart div{display:grid;grid-template-columns:minmax(120px,14em) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.chart .tr{display:flex;align-items:center;gap:8px}
+.chart i{display:block;height:20px;border-radius:0 10px 10px 0;background:linear-gradient(90deg,#9fd0ff33,#9fd0ff);width:var(--w);min-width:4px}
+.chart span{font-weight:700;font-size:14px;white-space:nowrap}
+@media(max-width:600px){.chart div{grid-template-columns:1fr;gap:2px}}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:18px}
+th,td{text-align:start;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--dim);font-weight:500}
+td{color:#d6d4ea}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--dim)}}
+/* live */
+.tour{display:grid;gap:22px;margin-top:26px}
+.tour article{display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 26px;padding:22px}
+.tour .y{font-family:var(--s);font-size:40px;font-weight:600;color:var(--c);line-height:1}
+.tour .y small{display:block;font-family:var(--f);font-size:13px;color:var(--soft);margin-top:8px}
+.tour h3{font-size:28px}
+.tour p{color:var(--soft);margin-top:6px;max-width:70ch}
+.route{display:flex;flex-wrap:wrap;margin-top:14px;list-style:none;padding:0}
+.route li{position:relative;padding:8px 26px 8px 0;font-size:14px;line-height:1.3}
+.route li::after{content:"";position:absolute;right:8px;top:50%;width:10px;height:1px;background:var(--c)}
+.route li:last-child::after{display:none}
+.route b{display:block;font-size:16px}
+.route small{color:var(--dim)}
+@media(max-width:600px){.tour article{grid-template-columns:1fr}}
+.solo{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px;margin-top:22px}
+.solo div{padding:18px;border-top:3px solid var(--c)}
+.solo b{font-size:22px;display:block;margin:2px 0}
+.solo small{color:var(--soft)}
+/* fan */
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:22px}
+.cal div{border-radius:14px;padding:12px 10px;min-height:96px;font-size:13px}
+.cal div b{display:block;font-size:20px;font-weight:800}
+.cal div span{display:block;margin-top:4px;padding:3px 8px;border-radius:8px;background:color-mix(in srgb,var(--c) 30%,transparent);border:1px solid var(--c);color:#fff;font-weight:600}
+.cal div.cur{border-color:var(--glow);box-shadow:0 0 20px #9fd0ff44}
+@media(max-width:700px){.cal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:20px}
+.cd div{padding:20px}
+.cd b{display:block;font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--glow)}
+.cd small{color:var(--dim)}
+.game{padding:24px;margin-top:22px}
+.game .q{font-size:clamp(20px,2.4vw,26px);font-weight:700;margin:8px 0 16px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.opts button{min-height:52px;border-radius:14px;border:1px solid var(--line);background:#ffffff08;cursor:pointer;font-size:16px;text-align:start;padding:10px 14px}
+.opts button:hover{border-color:var(--glow)}
+.opts button.ok{background:#2fbf71;border-color:#2fbf71;color:#04110a}
+.opts button.no{background:#ff6168;border-color:#ff6168;color:#1a0002}
+.prog{height:4px;border-radius:2px;background:#ffffff14;overflow:hidden}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#9fd0ff,#c9b8ff);width:var(--w);transition:width .2s}
+.game .res{display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;align-items:center}
+.game .res img{width:140px;height:186px;border-radius:16px;object-fit:cover;box-shadow:0 0 30px color-mix(in srgb,var(--c) 50%,transparent)}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding:48px 0 64px;line-height:1.7;margin-top:40px}
+footer a{color:var(--glow)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.tw{animation:tw 4s ease-in-out infinite alternate}@keyframes tw{from{opacity:.65}to{opacity:1}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* story */
+.act{padding:80px 0 10px}
+.act>.w>.eye{font-size:19px}
+.act h2 small{display:block;font-size:15px;font-weight:600;color:var(--dim);letter-spacing:0;margin-bottom:6px;font-family:var(--s);font-style:italic}
+.tl2{position:relative;margin-top:34px}
+.tl2::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:1px;background:linear-gradient(var(--glow),var(--shard) 70%,transparent)}
+.st{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:18px 34px;padding:0 0 46px 40px;align-items:start}
+.st::before{content:"";position:absolute;left:1px;top:9px;width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #9fd0ff22,0 0 20px var(--c,#9fd0ff)}
+.st time{font-size:14px;color:var(--glow);font-variant-numeric:tabular-nums}
+.st h3{font-size:clamp(21px,2.4vw,28px);margin:3px 0 10px;letter-spacing:-.02em}
+.st p{color:var(--soft);max-width:60ch}
+.st p+p{margin-top:8px}
+.st blockquote{margin:14px 0 0;padding:12px 16px;border-left:2px solid var(--shard);color:#e4def9;background:#ffffff06;border-radius:0 12px 12px 0;font-weight:600}
+.st .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:#ffe08a;color:#0a0a17;margin-left:6px;vertical-align:3px}
+.st .vids{display:grid;gap:14px}
+.st .vids a{text-decoration:none;display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+.st .vids .th{border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#111;position:relative}
+.st .vids img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.st .vids a:hover img{transform:scale(1.06)}
+.st .vids b{font-size:14px;line-height:1.4;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.st .vids small{display:block;color:var(--dim);font-size:12px;margin-top:3px}
+.st .vids em{position:absolute;left:6px;bottom:6px;font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;background:#000c}
+@media(max-width:820px){.st{grid-template-columns:1fr}.st .vids a{grid-template-columns:130px minmax(0,1fr)}}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:26px}
+.five a{text-decoration:none;display:block;border-radius:16px;padding:10px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c)}
+.five .th{border-radius:10px;overflow:hidden;aspect-ratio:16/9}
+.five img{width:100%;height:100%;object-fit:cover}
+.five b{display:block;margin-top:10px;font-size:17px;color:var(--c)}
+.five small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+@media(max-width:820px){.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* compare table */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:22px;font-size:15px}
+.cmp th,.cmp td{padding:14px 12px;text-align:start;border-bottom:1px solid var(--line);vertical-align:middle}
+.cmp thead th{font-size:13px;font-weight:600;color:var(--dim)}
+.cmp tbody th{white-space:nowrap}
+.cmp tbody th a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--c);font-size:17px}
+.cmp .av{width:46px;height:46px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--c) 45%,#000),#0a0a17);flex:none;box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 60%,transparent)}
+.cmp .av img{width:100%;height:220%;object-fit:cover;object-position:50% 0}
+.cmp td:nth-child(7){white-space:nowrap}
+.cmp .mmi{width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-inline-end:6px}
+.cmp td small{display:block;color:var(--dim);font-size:12px}
+
+/* virtual */
+.vh{padding:100px 0 30px;text-align:center}
+.vh h2{font-size:clamp(44px,7vw,88px);letter-spacing:-.045em;line-height:1.05}
+.vh h2 span{background:linear-gradient(135deg,#fff,#a9cfff 55%,#d2bfff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vh .lede{margin-inline:auto}
+.myth{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px;margin-top:26px}
+.myth article{padding:24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.myth .q{font-size:14px;color:#ff9fb0;font-weight:700}
+.myth .q::before{content:"오해 ";color:var(--dim);font-weight:600}
+.myth h3{font-size:21px;margin:6px 0 12px;letter-spacing:-.02em}
+.myth .a{color:var(--glow);font-weight:700;font-size:14px}
+.myth p{color:var(--soft);margin-top:6px}
+.myth cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:var(--dim)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px;counter-reset:f}
+.flow div{position:relative;padding:22px 20px;border-radius:18px;background:linear-gradient(160deg,#ffffff0a,#ffffff02);border:1px solid var(--line)}
+.flow div::before{counter-increment:f;content:"0" counter(f);font-family:var(--s);font-style:italic;font-size:30px;color:var(--glow);display:block;margin-bottom:6px}
+.flow b{display:block;font-size:18px;margin-bottom:6px}
+.flow p{color:var(--soft);font-size:15px}
+@media(max-width:820px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vs{width:100%;border-collapse:separate;border-spacing:0;margin-top:22px;font-size:15px}
+.vs th,.vs td{padding:14px 12px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.vs thead th{font-size:14px;color:var(--soft)}
+.vs thead th.me{color:#fff;background:linear-gradient(180deg,#9fd0ff22,transparent);border-radius:12px 12px 0 0}
+.vs td.me{color:#fff;font-weight:600;background:#9fd0ff0b}
+.vs tbody th{color:var(--soft);font-weight:600;white-space:nowrap}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:24px}
+.feat article{padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.feat b{font-size:17px;display:block;margin-bottom:6px}
+.feat p{color:var(--soft);font-size:15px}
+.final{padding:120px 0 120px;text-align:center;background:radial-gradient(60% 60% at 50% 50%,#2a2f6a55,transparent 70%)}
+.final h2{font-size:clamp(44px,7vw,90px);letter-spacing:-.05em}
+.final blockquote{max-width:760px;margin:30px auto 0;font-size:clamp(19px,2.2vw,25px);font-weight:600;line-height:1.5;color:#e7e3fb}
+.final cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--soft)}
+.final p.lede{margin:26px auto 0}
+
+/* cafe & lightstick */
+.cafe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:26px}
+.cafe .ph{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px -30px #6d8cff66}
+.cafe .ph img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.cafe .ph span{position:absolute;left:14px;bottom:12px;font-size:12px;padding:3px 9px;border-radius:7px;background:#000b;color:var(--soft)}
+.cafe dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px 16px;margin-top:18px}
+.cafe dt{color:var(--dim);font-size:14px;padding-top:2px}
+.cafe dd{margin:0;color:#dcd8f2}
+@media(max-width:820px){.cafe{grid-template-columns:1fr}}
+.ls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.ls article{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);position:relative}
+.ls article::before{content:"";position:absolute;left:18px;right:18px;top:0;height:2px;background:linear-gradient(90deg,var(--glow),var(--shard))}
+.ls time{font-size:13px;color:var(--glow)}
+.ls b{display:block;font-size:17px;margin:4px 0 6px}
+.ls p{color:var(--soft);font-size:14px}
+@media(max-width:900px){.ls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.nick span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;font-weight:600}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:22px}
+.tips div{padding:16px 18px;border-radius:16px;background:linear-gradient(160deg,#ffffff0a,#ffffff02);border:1px solid var(--line)}
+.tips b{display:block;margin-bottom:4px}
+.tips p{color:var(--soft);font-size:14px}
+
+/* guide */
+.gm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px;margin-top:24px}
+.gm a{text-decoration:none;display:block;padding:18px 16px 18px;border-radius:20px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#0b0b1a),#0b0b1a 70%);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);transition:transform .25s}
+.gm a:hover{transform:translateY(-4px)}
+.gm .av{width:84px;height:84px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px var(--c),0 0 30px color-mix(in srgb,var(--c) 50%,transparent);margin-bottom:14px;background:#0a0a17}
+.gm .av img{width:100%;height:220%;object-fit:cover;object-position:50% 0}
+.gm b{font-size:22px;color:var(--c)}.gm b i{font-style:normal;font-size:15px;margin-inline-start:6px}
+.gm ul{list-style:none;margin:10px 0 0;padding:0;font-size:14px;color:var(--soft);display:grid;gap:5px}
+.gm ul li{display:flex;gap:8px}.gm ul span{color:var(--dim);flex:none;width:4.2em;white-space:nowrap}
+.first{counter-reset:f;display:grid;gap:16px;margin-top:24px}
+.first a{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:20px;align-items:center;text-decoration:none;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);counter-increment:f}
+.first .th{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#111}
+.first .th img{width:100%;height:100%;object-fit:cover}
+.first .th::before{content:counter(f);position:absolute;left:10px;top:6px;font-family:var(--s);font-size:44px;font-weight:700;color:#fff;text-shadow:0 2px 14px #000}
+.first b{font-size:19px;display:block}.first small{color:var(--glow);font-size:13px}.first p{color:var(--soft);font-size:15px;margin-top:6px}
+@media(max-width:640px){.first a{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:24px;counter-reset:s}
+.steps a{counter-increment:s;text-decoration:none;padding:18px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.steps a::before{content:"STEP " counter(s);display:block;font-size:12px;letter-spacing:.12em;color:var(--glow)}
+.steps b{display:block;margin:6px 0 4px;font-size:17px}.steps p{font-size:14px;color:var(--soft)}
+.gsr{margin-top:22px;width:100%;max-width:420px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:#ffffff0a;color:inherit;font:inherit}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:20px}
+.gl div{padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.gl dt{font-size:18px;font-weight:700}.gl dt small{font-size:12px;color:var(--glow);font-weight:600;margin-inline-start:8px}
+.gl dd{margin:6px 0 0;color:var(--soft);font-size:14.5px}
+/* credits */
+.cred{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}
+.cred th,.cred td{padding:12px 10px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.cred thead th{font-size:13px;color:var(--dim);font-weight:600}
+.cred td small{display:block;color:var(--dim);font-size:12.5px;margin-top:3px}
+.cred .tt{font-size:11px;padding:1px 7px;border-radius:6px;background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17;font-weight:800;margin-inline-start:6px;vertical-align:2px}
+.cred .al2{color:var(--glow);font-size:13px;white-space:nowrap}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:24px}
+.trio div{padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.trio b{display:block;font-size:18px;margin-bottom:6px}.trio p{color:var(--soft);font-size:15px}
+/* setlist */
+.sets{display:grid;gap:12px;margin-top:22px}
+.sets details{border-radius:18px;background:var(--card);border:1px solid var(--line);padding:0 20px}
+.sets summary{cursor:pointer;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.sets summary::-webkit-details-marker{display:none}
+.sets summary b{font-size:19px}.sets summary small{color:var(--dim);font-size:14px}
+.sets summary::after{content:"+";font-size:22px;color:var(--glow)}.sets details[open] summary::after{content:"–"}
+.sets ol{margin:0 0 18px;padding:0;list-style:none;columns:2 260px;column-gap:30px}
+.sets li{break-inside:avoid;padding:5px 0;font-size:15px;color:var(--soft)}
+.sets li.h{color:var(--glow);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding-top:12px}
+.sets li em{font-style:normal;color:var(--dim);font-size:13px;margin-inline-start:6px}
+.sets li .n{display:inline-block;width:1.8em;color:var(--dim);font-variant-numeric:tabular-nums}
+.sets p{color:var(--dim);font-size:13px;margin:-6px 0 18px}
+/* quotes */
+.qf{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.qf button{padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.qf button[aria-pressed=true]{background:var(--c,#fff);color:#0a0a17;border-color:transparent}
+.qg{columns:3 280px;column-gap:14px;margin-top:20px}
+.qg figure{break-inside:avoid;margin:0 0 14px;padding:20px;border-radius:18px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,#0b0b1a),#0b0b1a 75%);border:1px solid color-mix(in srgb,var(--c) 30%,transparent)}
+.qg blockquote{margin:0;font-size:17px;line-height:1.55;font-weight:500}
+.qg figcaption{margin-top:12px;font-size:13px;color:var(--dim)}.qg figcaption b{color:var(--c);font-size:14px;margin-inline-end:6px}
+.qg figcaption a{color:var(--dim)}
+/* d-day */
+.dd{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:12px;margin-top:22px}
+.dd div{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c)}
+.dd b{display:block;font-family:var(--s);font-size:30px;color:var(--c);line-height:1.1}
+.dd span{display:block;font-size:15px;margin-top:4px}.dd small{color:var(--dim);font-size:12.5px}
+.lsimg{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:14px;margin:28px 0 22px}
+.lsimg a{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:#111;border:1px solid var(--line)}
+.lsimg a.big{grid-row:1/3;aspect-ratio:auto}
+.lsimg img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.lsimg a:hover img{transform:scale(1.04)}
+.lsimg span{position:absolute;left:10px;bottom:10px;font-size:12.5px;padding:3px 10px;border-radius:8px;background:#000b;color:#fff}
+.lsimg a:not(.big) span{bottom:auto;top:10px;left:auto;right:10px}
+@media(max-width:700px){.lsimg{grid-template-columns:1fr;grid-template-rows:auto}.lsimg a.big{grid-row:auto;aspect-ratio:16/9}}
+.hh{font-size:1.1em;margin:0 1px}
+.gap{display:grid;gap:16px;margin-top:18px}
+.gap article{padding:22px 24px;border-radius:22px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,#0b0b1a),#0b0b1a 60%);border:1px solid color-mix(in srgb,var(--c) 28%,transparent)}
+.gap header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.gap header b{font-size:22px;color:var(--c)}
+.gap .sw{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}
+.gap .sw s{text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}
+.gap .sw strong{padding:3px 12px;border-radius:999px;background:var(--c);color:#0a0a17;font-weight:700}
+.gap article>p{color:var(--soft);margin-top:10px;max-width:70ch}
+.gap .vg{margin-top:16px}
+.rn{display:grid;gap:10px;margin-top:24px}
+.rn article{display:grid;grid-template-columns:120px 1fr auto;gap:18px;align-items:center;padding:14px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.rn time{color:var(--glow);font-size:14px;font-variant-numeric:tabular-nums}
+.rn b{font-size:17px;display:block}.rn p{color:var(--soft);font-size:14.5px;margin-top:3px}
+.rn .tg{font-size:11px;font-weight:800;padding:1px 8px;border-radius:6px;margin-inline-start:8px;vertical-align:2px;background:var(--tc,#9fd0ff);color:#0a0a17}
+.rn a.th{display:block;width:150px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111}
+.rn a.th img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.rn article{grid-template-columns:1fr}.rn a.th{width:100%}}
+.rk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:16px;margin-top:26px}
+.rk article{padding:12px 12px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.rk article.top{border-color:#ffe08a80;box-shadow:0 0 30px #ffe08a22}
+.rk .cv{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1}
+.rk .cv img{width:100%;height:100%;object-fit:cover}
+.rk em{position:absolute;right:8px;bottom:8px;font-style:normal;font-family:var(--s);font-size:30px;font-weight:700;line-height:1;padding:6px 10px 5px;border-radius:10px;background:#0a0a17d9;color:#fff;backdrop-filter:blur(6px)}
+.rk em small{font-size:13px;margin-inline-start:2px}
+.rk .top em{background:linear-gradient(135deg,#fff2b8,#ffd36b);color:#2a1d00}
+.rk b{display:block;margin-top:10px;font-size:15px;line-height:1.35}
+.rk article>small{display:block;color:var(--dim);font-size:12.5px;margin-top:3px}
+.rk p{margin-top:8px;font-size:13px;color:var(--soft)}.rk p strong{font-size:17px;color:#fff}
+footer{text-align:center}
+footer .shard{width:120px;height:40px;display:block;margin:0 auto 14px;opacity:.9}
+footer .nc{max-width:720px;margin:0 auto;color:var(--soft)}footer .nc b{color:#fff;margin-inline-end:8px}
+footer .src2{margin-top:14px;font-size:12.5px;color:var(--dim)}
+footer .src2 summary{cursor:pointer;display:inline-flex;align-items:center;min-height:32px;list-style:none}
+footer .src2 summary::-webkit-details-marker{display:none}
+footer .src2 summary::after{content:"\203A";margin-inline-start:6px;transition:transform .2s}
+footer .src2[open] summary::after{transform:rotate(90deg)}
+footer .src2 ul{list-style:none;padding:0;margin:14px auto 0;max-width:880px;text-align:start;columns:2 360px;column-gap:28px}
+footer .src2 li{break-inside:avoid;padding:5px 0;border-bottom:1px solid var(--line)}
+footer .src2 li span{display:inline-block;min-width:3em;color:var(--glow);font-size:11.5px}
+footer .src2 li b{color:var(--soft);font-weight:600;margin-inline-end:4px}
+footer .src2 li a{text-decoration:none}
+footer .src2>p{margin-top:12px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;margin-top:24px}
+.kp .card{padding:22px}.kp b{display:block;font-family:var(--s);font-size:40px;line-height:1;color:#fff}.kp span{color:var(--soft);font-size:14px}
+.proc{list-style:none;padding:0;margin:24px 0 0;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.proc li{counter-increment:p;padding:18px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.proc li::before{content:counter(p,decimal-leading-zero);display:block;font-size:12px;letter-spacing:.12em;color:var(--glow)}
+.proc b{display:block;font-size:17px;margin:4px 0}.proc p{color:var(--soft);font-size:14.5px}
+.glh{margin-top:24px;padding:26px 28px;border-radius:22px;background:linear-gradient(135deg,#c9b8ff22,#9fd0ff11);border:1px solid var(--line)}
+.glh b{font-size:22px;display:block}.glh p{color:var(--soft);margin-top:8px}
+.glx{list-style:none;padding:0;margin:16px 0 0;counter-reset:g;display:grid;gap:10px}
+.glx li{counter-increment:g;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:16px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.glx li::before{content:counter(g);grid-row:1/3;font-family:var(--s);font-size:26px;color:var(--glow)}
+.glx b{font-size:17px}.glx p{color:var(--soft);font-size:15px}
+/* contrast */
+.card,.gl div,.proc li,.glx li,.steps a,.trio div,.tips div,.rn article,.sets details,.rk article,.dd div,.first a,.ls article,.kp .card{background-color:#121227}
+.vg .th,.first .th,.rn a.th,.rk .cv,.al a img,.five .th,.vids .th,.vrow .th,.lsimg a,.eras a img{box-shadow:0 0 0 1px rgba(210,205,255,.22),0 8px 24px rgba(0,0,0,.5)}
+.vg a:hover .th,.first a:hover .th{box-shadow:0 0 0 1px rgba(159,208,255,.6),0 10px 30px rgba(120,140,255,.25)}
+.chip,.chips li,.nick span{border-color:rgba(210,205,255,.3)}
+.vl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:26px}
+.vl div{padding:20px;border-radius:18px;background:#121227;border:1px solid var(--line)}
+.vl b{display:block;font-size:26px;letter-spacing:-.02em;background:linear-gradient(90deg,#dfeaff,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vl span{display:block;margin-top:6px;color:var(--soft);font-size:14.5px}
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:20px}
+.crew div{padding:18px 20px;border-radius:18px;background:#121227;border:1px solid var(--line);border-top:2px solid #c9b8ff}
+.crew b{font-size:17px}.crew p{color:var(--soft);font-size:14.5px;margin-top:6px}
+.story{padding:20px 24px;border-radius:18px;background:linear-gradient(135deg,#9fd0ff14,#c9b8ff10);border:1px solid var(--line)}
+.story p{color:var(--soft)}.story b{color:#fff}
+
+#chf{scroll-margin-top:calc(var(--bh,56px) + 62px)}
+#chf button.il{opacity:.8;font-size:13px}
+.chnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.chnav button{min-height:64px;padding:12px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;font-weight:600;text-align:start;cursor:pointer}
+.chnav button.nx{text-align:end;grid-column:2}
+.chnav button:hover{border-color:var(--glow)}
+.chnav small{display:block;font-size:12px;font-weight:400;color:var(--dim);margin-bottom:2px}
+@media(max-width:600px){.chnav button{font-size:14px;padding:10px 14px}#chf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px}#chf::-webkit-scrollbar{display:none}#chf button{flex:none}}
+@media(min-width:601px){#v-virtual .tips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 접기·바로가기·모바일 */
+.cut{display:none!important}
+.clb{margin-top:18px;display:flex;justify-content:center}
+.clb button{min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);font:inherit;font-size:15px}
+.clb button:hover{border-color:var(--glow)}
+.jump{position:sticky;top:var(--bh,56px);z-index:25;background:rgba(5,5,12,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.jump .w{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+.jump .w::-webkit-scrollbar{display:none}
+.jump button{flex:none;min-height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);font:inherit;font-size:14px;cursor:pointer}
+.jump button:hover{color:var(--ink)}
+.jump button[aria-current=true]{color:#0a0a17;background:#dcd8ff;border-color:#dcd8ff;font-weight:600}
+main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
+@media(max-width:600px){
+ section{padding:46px 0 22px}
+ h2{font-size:26px}
+ .lede{font-size:15.5px;margin-top:8px}
+ .w{padding:0 16px}
+ .vg{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;margin-top:16px}
+ .vg .th{border-radius:10px}
+ .vg b{font-size:13px;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .vg small{font-size:11.5px;margin-top:3px}
+ .vg .th span{font-size:10.5px;padding:1px 6px;right:5px;bottom:5px}
+ .vg .th em{font-size:11px;padding:1px 7px;left:5px;top:5px}
+ .vrow{grid-auto-columns:62%;gap:12px}
+ .al{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;margin-top:18px}
+ .al img{border-radius:10px}
+ .al b{font-size:14.5px;margin-top:8px}
+ .al small,.al span{font-size:12px}
+ .first{gap:10px}
+ .first a{grid-template-columns:42% minmax(0,1fr);gap:12px;padding:10px;border-radius:14px;align-items:start}
+ .first .th{border-radius:9px}
+ .first .th::before{font-size:26px;left:7px;top:2px}
+ .first b{font-size:15px}.first small{font-size:11.5px}.first p{font-size:13px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .myth,.crew{grid-template-columns:1fr;gap:10px;margin-top:18px}
+ .tips,.flow,.steps,.trio,.gm{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+ .tips>:last-child:nth-child(odd),.flow>:last-child:nth-child(odd),.steps>:last-child:nth-child(odd),.trio>:last-child:nth-child(odd),.gm>:last-child:nth-child(odd){grid-column:1/-1}
+ .tips div,.steps a,.trio div{padding:13px 14px;border-radius:14px}
+ .tips b,.trio b{font-size:15px}.tips p,.trio p,.steps p{font-size:13px}.steps b{font-size:15px}
+ .flow div{padding:14px;border-radius:14px}.flow div::before{font-size:22px;margin-bottom:2px}.flow b{font-size:15px}.flow p{font-size:13px}
+ .crew div{padding:13px 16px;border-radius:14px}.crew b{font-size:15.5px}.crew p{font-size:13.5px;margin-top:3px}
+ .myth article{padding:15px 16px;border-radius:16px}.myth h3{font-size:17px;margin:4px 0 6px}.myth p{font-size:14px;margin-top:4px}.myth .q,.myth .a{font-size:12.5px}.myth cite{font-size:12px;margin-top:8px}
+ .gm a{padding:14px 12px;border-radius:16px}.gm .av{width:56px;height:56px;margin-bottom:8px}.gm b{font-size:18px}.gm ul{font-size:12.5px;gap:3px}.gm ul span{width:3.6em}
+ .vs thead{display:none}
+ .vs,.vs tbody,.vs tr{display:block}
+ .vs tr{padding:12px 0;border-bottom:1px solid var(--line)}
+ .vs th,.vs td{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px;border:0;padding:3px 0;font-size:14px}
+ .vs tbody th{display:block;font-size:15px;color:#fff;margin-bottom:4px}
+ .vs td::before{content:attr(data-l);color:var(--dim);font-weight:400;font-size:12.5px}
+ .vs td.me{background:none;color:var(--glow)}
+ #v-virtual .feat{gap:10px}
+ #v-virtual .feat article{padding:14px 16px}
+ #v-virtual .feat b{font-size:16px}
+ #v-virtual .feat p{font-size:13.5px}
+ .orbs{grid-template-columns:1fr;gap:10px;margin-top:20px}
+ .orb{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-areas:"b s" "b h" "b p";column-gap:16px;align-items:center;text-align:start;padding:16px}
+ .orb .ball{grid-area:b;width:56px;height:56px;margin:0;box-shadow:0 0 26px var(--c)}
+ .orb small{grid-area:s;font-size:12px}
+ .orb h3{grid-area:h;font-size:24px;line-height:1.1}
+ .orb p{grid-area:p;font-size:13.5px;margin-top:4px}
+ .shard{gap:14px;padding:16px}.shard svg{width:44px}
+ .news,.cd,.solo,.lines,.ulist{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .news>:last-child:nth-child(odd),.cd>:last-child:nth-child(odd),.solo>:last-child:nth-child(odd),.lines>:last-child:nth-child(odd),.ulist>:last-child:nth-child(odd){grid-column:1/-1}
+ .news article{padding:14px}.news .big{font-size:28px}.news h3{font-size:15.5px}.news p{font-size:13px}.news small{font-size:11.5px}
+ .cd div{padding:14px}.cd b{font-size:28px}
+ .solo div{padding:13px}.solo b{font-size:17px}.solo small{font-size:12px}
+ .lines div{padding:13px}.lines b{font-size:18px;margin-top:4px}.lines span{font-size:13px}
+ .ulist article{padding:12px 13px;gap:3px}.ulist h3{font-size:16.5px}.ulist p{font-size:12.5px}.ulist small{font-size:11.5px}
+ .mgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .mx{grid-template-columns:44px repeat(5,minmax(0,1fr));min-width:0;gap:3px}
+ .mx>div{padding:4px 2px;font-size:11px}.mx .h{font-size:12.5px}
+ .mx button{min-height:50px;font-size:10px;padding:3px 1px;border-radius:8px;overflow:hidden}.mx button b{font-size:16px}
+ .stack.cmp tr{display:block;padding:10px 0}
+ .stack.cmp td{display:block;padding:0!important;border:0}
+ .stack.cmp td::before{display:none}
+ .stack.cmp td:first-child{font-size:12px;color:var(--glow)}
+ .stack.cmp td:nth-child(2){font-size:15px;margin:1px 0}
+ .stack.cmp td:last-child{font-size:13px;color:var(--soft)}
+ #cmp{display:block;min-width:0;width:100%}
+ #cmp thead{display:none}
+ #cmp tbody{display:grid;gap:10px}
+ #cmp tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 12px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c)}
+ #cmp th,#cmp td{display:block;padding:0;border:0;font-size:14px;white-space:normal;min-width:0}
+ #cmp th{grid-column:1/-1;margin-bottom:2px}
+ #cmp th a{font-size:18px}
+ #cmp td::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--dim);margin-bottom:1px}
+ #cmp td small{display:inline;margin-inline-start:4px}
+ #cmp td:nth-child(2){order:1}#cmp td:nth-child(4){order:2}#cmp td:nth-child(5){order:3}
+ #cmp td:nth-child(3){order:4;grid-column:1/-1}#cmp td:nth-child(6){order:5;grid-column:1/-1}
+ #cmp td:nth-child(7){order:6}#cmp td:nth-child(8){order:7;grid-column:span 2}
+ #cmp td small{display:block;margin:0;font-size:11px}
+ #cmp .av{width:36px;height:36px}#cmp th a{font-size:17px;gap:10px}
+ #cmp .mmi{display:inline-block;vertical-align:-5px;width:22px;height:22px;margin-inline-end:4px}
+ .cred.stack td{padding:2px 0;padding-inline-start:4.6em;font-size:13.5px}
+ .cred.stack td::before{width:4.2em;margin-inline-start:-4.6em;font-size:12px}
+ .cred.stack td:first-child{padding-inline-start:0;font-size:15px}.cred.stack td:first-child::before{display:none}
+ #v-world .two{gap:10px}
+ .mm>:last-child:nth-child(odd),.abil>:last-child:nth-child(odd){grid-column:1/-1}
+ #v-world .shard p,#v-world .two .card p,#v-world .two .card li{font-size:14px}
+ #v-world .shard h3,#v-world .two .card h3{font-size:18px}
+ #v-world .two .card{padding:16px}
+ .mm{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+ .mm article{padding:12px}
+ .mm img{width:68px;margin-bottom:6px}
+ .mm h3{font-size:17px}.mm h3 .en{font-size:12px!important}
+ .mm small{font-size:12px}
+ .mm p{font-size:12.5px;margin-top:5px}
+ .abil{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .abil article{padding:12px 14px}.abil b{font-size:17px}.abil p{font-size:13px}
+ .vl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .vl div{padding:14px}.vl b{font-size:20px}.vl span{font-size:13px}
+ .jump .w{padding-inline:12px}
+ .jump button{min-height:32px;padding:0 12px;font-size:13px}
+ .ch{padding:40px 0 22px}
+ .ch .hd{display:block}
+ .ch .hd::after{content:"";display:table;clear:both}
+ .ch .cover{float:left;width:118px;max-width:118px;margin:4px 14px 6px 0;border-radius:10px}
+ .ch h3{font-size:24px}
+ .ch .story{clear:both;margin-top:14px;font-size:15px}
+ .ch .strip{gap:5px;margin-top:16px}
+ .ch .strip a{border-radius:8px}
+ .ch .strip span{font-size:11px;left:5px;bottom:4px}
+ .ch .wide{max-height:200px;margin-top:12px;border-radius:12px}
+ .ch .tl li{font-size:12.5px;padding:3px 10px}
+}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="주요 화면"><div class="w"><a class="brand" href="#home">PLAVE</a><span class="cur" id="curtab"></span><button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="tabs"><i aria-hidden="true"><b></b><b></b><b></b></i>전체 메뉴</button><div class="tabs" id="tabs"><a href="#home">홈</a><a href="#guide">입덕</a><a href="#story">서사</a><a href="#world">세계관</a><a href="#virtual">버추얼</a><a href="#members">멤버</a><a href="#units">유닛</a><a href="#music">음악</a><a href="#video">영상</a><a href="#live">공연</a><a href="#fan">팬</a></div></div></nav>
+
+<!-- 홈 -->
+<main class="view" id="v-home">
+ <header class="hero">
+  <div class="pics" id="hpics"></div>
+  <div class="w">
+   <p class="eye">Play + Rêve, a dream we play together</p>
+   <h1 class="tw">PLAVE</h1>
+   <p class="tag">카엘룸에서 아스테룸으로, 그리고 테라의 플리에게</p>
+   <p class="sub">시청자 서른 명의 라이브에서 시작해 스타디움에 선 다섯 소년의 기록</p>
+   <div class="cta"><a class="btn" href="#guide">처음 오셨나요?</a><a class="lnk" href="#world">세계관 들어가기</a><a class="lnk" href="#members">멤버 만나기</a></div>
+  </div>
+ </header>
+ <section>
+  <div class="w"><div class="stats" id="stats"></div></div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">The beginning</p>
+   <h2>서른 명에서 시작된 이야기</h2>
+   <p class="lede">플레이브의 첫 방송을 본 사람은 약 서른 명, 그중 열 명은 회사 직원이었어요. 바깥에서 찾아온 시청자는 스무 명 남짓이었죠. 그 작은 방이 고척돔이 되고, 스타디움이 됐습니다.</p>
+   <div class="saga" id="saga"></div>
+   <div class="quote"><p>홍대에서 버스킹할 때만 해도 상상도 못 했던 일이에요.</p><small>2026년 9월, 첫 스타디움 공연 인천문학경기장에서 큰절을 올리며</small></div>
+   <p style="margin-top:26px"><a class="btn" href="#story">데뷔 서사 전체 보기</a></p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Now</p>
+   <h2>지금 플레이브</h2>
+   <div class="news" id="news"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Catch up</p>
+   <h2>한동안 못 봤다면, 최근 소식 몰아보기</h2>
+   <p class="lede">2025년 겨울부터 이번 주까지, 새로 나온 기록과 콘텐츠를 최신순으로 정리했어요. 3주 쉬었던 이야기도 같이 적어 뒀어요.</p>
+   <div class="rn" id="rn"></div>
+   <p class="note">출처: 공식 홈페이지 뉴스, 공식 유튜브, 노컷뉴스·서플·톱스타뉴스 등. 2026년 12월 19일 기준.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Chronicle</p>
+   <h2>연대기</h2>
+   <div class="flt" id="tlf" role="group" aria-label="연대기 필터"></div>
+   <div id="tl" style="margin-top:20px"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 입덕 -->
+<main class="view" id="v-guide" hidden>
+ <section class="hero2" style="padding-top:90px">
+  <div class="w">
+   <p class="eye">Welcome to ASTERUM</p>
+   <h2>처음 오신 플리를 위한 입덕 가이드</h2>
+   <p class="lede">누가 누군지도 헷갈리고, 뭐부터 봐야 할지 모르겠고, 다들 쓰는 말은 암호 같죠. 저도 처음엔 그랬어요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>멤버 구분법</h2>
+   <p class="lede">공식 라이브 제목 끝에 붙는 하트 <span class="hh" style="color:#5b8cff">♥</span><span class="hh" style="color:#a98bff">♥</span><span class="hh" style="color:#ff7fb8">♥</span><span class="hh" style="color:#ff6168">♥</span><span class="hh" style="color:#cfd2e6">♥</span>(파랑·보라·분홍·빨강·검정)가 바로 예준·노아·밤비·은호·하민 순서의 멤버 색이에요. 색만 외워도 절반은 구분돼요.</p>
+   <div class="gm" id="gm"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>처음 볼 영상 다섯 개</h2>
+   <p class="lede">순서대로 보면 데뷔 무대부터 요즘 무대까지 대충 감이 와요. 다섯 개만 보고 나면 아마 여섯 번째를 찾고 계실 거예요.</p>
+   <div class="first" id="first"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>그다음엔 이렇게</h2>
+   <div class="steps">
+    <a href="#story"><b>데뷔 서사</b><p>플리들이 왜 이 얘기만 나오면 우는지 알게 돼요.</p></a>
+    <a href="#world"><b>세계관</b><p>앨범마다 이어지는 카엘룸과 아스테룸의 이야기.</p></a>
+    <a href="#units"><b>유닛 케미</b><p>맏형즈, 야타즈, 댄라즈… 둘셋씩 묶어 보면 끝이 없어요.</p></a>
+    <a href="#video"><b>라이브와 라쓰고</b><p>무대보다 라이브에서 성격이 훨씬 잘 보여요.</p></a>
+    <a href="#live"><b>응원법 익히고 공연으로</b><p>응원법 연습하고, 덤벨봉 챙겨서 가면 돼요.</p></a>
+   </div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Dictionary</p>
+   <h2>플리 용어 사전</h2>
+   <p class="lede">처음 들으면 무슨 말인지 모를 단어들이에요. 검색창에 쳐 보세요.</p>
+   <input class="gsr" id="gsr" type="search" placeholder="예: 댄라즈, 스타샤드, 십카페" aria-label="용어 검색">
+   <dl class="gl" id="gl"></dl>
+  </div>
+ </section>
+</main>
+
+<!-- 서사 -->
+<main class="view" id="v-story" hidden>
+ <section class="hero2" style="padding-top:90px">
+  <div class="w">
+   <p class="eye">How it all began</p>
+   <h2 style="font-size:clamp(40px,6vw,72px);letter-spacing:-.04em">서른 명의 방에서<br>스타디움까지</h2>
+   <p class="lede">2022년 9월, 이름도 낯선 버추얼 연습생이 혼자 라이브를 켰어요. 지켜본 사람은 약 서른 명, 그중 열 명은 회사 직원이었어요. 4년 뒤 이 다섯 명은 고척스카이돔과 인천문학경기장에 섰고요. 그 사이에 있었던 일들을 영상이랑 같이 적어 봤어요.</p>
+  </div>
+ </section>
+ <div id="acts"></div>
+ <section>
+  <div class="w">
+   <p class="eye">Tears &amp; letters</p>
+   <h2>울컥 모먼트</h2>
+   <p class="lede">편지 읽다가, 무대 끝나고, 1위 소식 듣고 운 영상들이에요. 볼 때마다 같이 울게 돼요.</p>
+   <div class="vg" id="vtear"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 세계관 -->
+<main class="view" id="v-world" hidden>
+ <section>
+  <div class="w">
+   <p class="eye">The universe of PLAVE</p>
+   <h2>세 개의 세계</h2>
+   <p class="lede">플레이브의 노래는 모두 하나의 이야기 안에 있어요. 사랑받으면 살아나는 캐릭터들의 세계, 그들이 머무는 중간계, 그리고 플리가 사는 지구.</p>
+   <div class="orbs" id="orbs"></div>
+   <div class="card shard"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#9fd0ff"/><stop offset="1" stop-color="#c9b8ff"/></linearGradient></defs><path d="M50 4 72 38 60 96 40 96 28 38Z" fill="url(#sg)"/><path d="M50 4 60 96M28 38h44" stroke="#fff8" fill="none"/></svg><div><h3>스타샤드 (Starshard)</h3><p style="color:var(--soft);margin-top:6px">아스테룸이 사라지지 않게 붙잡아 주는 힘, 쉽게 말하면 플리의 사랑이에요. 테라에서는 '외계석'이라고 불려요. 칼리고가 노리는 것도 이거고요.</p></div></div>
+   <div class="two">
+    <div class="card panel"><h3>개발자 3v3r</h3><p style="color:var(--soft)">멤버들의 원형이 된 캐릭터를 만든 웹툰 작가이자 '지구 개발자'. 지금은 아스테룸 상공의 고양이 모양 위성으로 하민과 통신해요.</p></div>
+    <div class="card panel"><h3>멤버들이 태어난 웹툰</h3><ul><li>「오늘, 진료합니다」 예준</li><li>「달의 심장」 노아</li><li>「크로마 드리프트」 밤비 · 은호</li><li>하민은 웹툰이 아니라 컴퓨터에서 스스로 태어났어요</li></ul></div>
+   </div>
+  </div>
+ </section>
+ <section style="padding-top:20px">
+  <div class="w">
+   <p class="eye">Chapters</p>
+   <h2>앨범으로 읽는 세계관</h2>
+   <p class="lede">아스테룸 3부작의 주제는 사랑, 칼리고 연작은 싸움과 성장, HYPERDRIVE는 안 가 본 쪽으로 달려 나가는 이야기예요.</p>
+   <div class="flt" id="chf" role="group" aria-label="챕터 바로가기"></div>
+   <div id="chapters"></div>
+   <nav class="chnav" id="chnav" aria-label="챕터 넘기기"></nav>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">MMMM</p>
+   <h2>므메미무</h2>
+   <p class="lede">멤버들을 닮았지만 따로 자아가 있는 반려 외계생물. 데이터와 픽셀, 스타샤드로 이루어져 통신 설비가 있는 곳이면 어디든 나타났다 사라져요. 2025년 1월 라이브에서 처음 모습을 드러냈어요.</p>
+   <div class="mm" id="mm"></div>
+   <p class="note">이름과 성격은 나무위키 '므메미무' 문서, 이미지는 공식 홈페이지(plave.global) 기준이에요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Abilities</p>
+   <h2>멤버들의 특수능력</h2>
+   <div class="abil" id="abil"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 버추얼 -->
+<main class="view" id="v-virtual" hidden>
+ <section class="vh">
+  <div class="w">
+   <p class="eye">Not AI. Real people.</p>
+   <h2>화면 속은 캐릭터,<br><span>그 뒤에는 사람</span></h2>
+   <p class="lede">플레이브를 처음 보면 많은 사람이 묻습니다. "이거 AI야?" 아니에요. 노래하고 춤추고, 웃고 우는 건 전부 다섯 명의 진짜 사람이에요. 실시간으로 몸과 얼굴의 움직임을 캐릭터에 입혀서 무대와 방송에 서요.</p>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Myth vs fact</p>
+   <h2>자주 하는 오해</h2>
+   <div class="myth">
+    <article><p class="q">AI가 만든 가상 가수 아니야?</p><h3>아니요, 실제 사람이에요</h3><p class="a">사실</p><p>AI가 생성한 캐릭터가 아니라 다섯 명의 실제 아티스트가 캐릭터를 직접 움직여요.</p><cite>"플레이브 멤버들은 AI가 아니고 실제 사람들이 계신다." 이성구 블래스트 대표, 2024.02.26 쇼케이스</cite></article>
+    <article><p class="q">목소리는 합성한 거 아니야?</p><h3>본인 목소리로 라이브해요</h3><p class="a">사실</p><p>음성 합성이 아니라 멤버들이 직접 노래하고 말해요. 쇼케이스와 음악방송, 콘서트에서도 라이브로 불러요.</p><cite>"AI 아이돌과 달리 우리는 똑같이 생명이 깃들어 있다." 플레이브, 2024.02.26 쇼케이스</cite></article>
+    <article><p class="q">미리 만들어 둔 영상 아니야?</p><h3>실시간으로 움직여요</h3><p class="a">사실</p><p>라이브 방송은 녹화가 아니라 실시간이에요. 멤버들이 원격으로 방송하고, 채팅에 바로 반응해요. 그래서 버그도 그대로 나가요.</p><cite>"현장에서 하는 게 아니라 원격으로 라이브를 하는 거라서… 실시간으로 변경이 가능한 거예요." 이성구 대표, 2024.04 간담회</cite></article>
+    <article><p class="q">곡은 회사가 다 만들어 주는 거 아니야?</p><h3>노래도 춤도 직접 만들어요</h3><p class="a">사실</p><p>작사·작곡·프로듀싱은 예준·노아·은호, 안무는 밤비·하민이 맡아요. 2024년 미니 2집은 전곡을 멤버들이 작사·작곡했어요.</p><cite>Dash 작곡·안무 비하인드 라이브, 2025.02.06</cite></article>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Glitches prove it</p>
+   <h2>버그 모음집, 사람이 있다는 증거</h2>
+   <p class="lede">모델이 꼬이고, 렉에 걸려 굳고, 장비를 툭툭 쳐서 고치고. 미리 만들어 둔 영상이면 이런 장면이 나올 수가 없죠. 사고가 나도 멤버들이 알아서 수습하고 웃어넘기는데, 그게 또 웃겨요.</p>
+   <div class="vg" id="vbug2"></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">How it works</p>
+   <h2>플레이브가 움직이는 방법</h2>
+   <div class="flow">
+    <div><b>사람이 움직이고</b><p>멤버가 모션 캡처 장비를 입고 노래하고 춤춰요. 몸짓과 표정을 센서가 읽어요.</p></div>
+    <div><b>엔진이 그리고</b><p>언리얼 엔진이 그 움직임을 웹툰 같은 캐릭터에 실시간으로 입혀요.</p></div>
+    <div><b>세계관이 더해지고</b><p>물방울, 불꽃 같은 능력과 아스테룸의 배경이 연출로 더해져요.</p></div>
+    <div><b>지구로 송출돼요</b><p>유튜브·위버스 라이브, 음악방송, 고척돔과 스타디움 무대까지 같은 방식으로 나가요.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Team VLAST</p>
+   <h2>블래스트, 화면 뒤의 또 다른 팀</h2>
+   <p class="lede">플레이브를 만든 회사 블래스트(VLAST)는 MBC 영상미술국 VFX팀에서 18년을 일한 이성구 대표와 동료들이 사내벤처로 시작한 곳이에요. 플리들 사이에선 "멤버도 좋은데 회사도 일 잘한다"는 말이 자주 나와요.</p>
+   <div class="vl">
+    <div><b>2021.02</b><span>MBC 사내벤처로 출발, 2022년 독립 법인</span></div>
+    <div><b>20 → 90명</b><span>데뷔 때 직원 20명, 2024년 4월 50명, 2025년 7월 90명</span></div>
+    <div><b>직접 개발</b><span>버추얼 라이브 시스템(2021), 광학식 모션캡처 스튜디오(2022), 웹툰풍 캐릭터용 셰이더</span></div>
+    <div><b>성장률 1위</b><span>2025년 매출 성장률이 국내 엔터 상위 30개사 중 가장 높았어요 (더벨 보도)</span></div>
+   </div>
+   <h3 style="margin-top:40px">플리들이 블래스트를 칭찬하는 이유</h3>
+   <div class="tips" style="margin-top:16px">
+    <div><b>사고를 숨기지 않아요</b><p>라이브 중 모델이 꼬여도 끊지 않고 그대로 보여 줬어요. 덕분에 "진짜 사람이 하는구나"를 다들 알게 됐죠.</p></div>
+    <div><b>곡은 멤버들 손으로</b><p>외부 곡을 받지 않고 멤버들이 작사·작곡·안무를 맡게 했어요. 지금 플레이브 음악색은 거기서 나왔어요.</p></div>
+    <div><b>적자여도 한 첫 팬콘</b><p>대표가 직접 "첫 팬콘은 예산이 판매액보다 커서 적자였다"고 밝혔어요. 그래도 플리를 처음 만나는 자리는 크게 만들었어요.</p></div>
+    <div><b>멤버를 지켜 줘요</b><p>멤버 본인 정보는 철저히 가리고, 회사까지 찾아오는 일이 생기자 보안을 강화하고 자제를 부탁했어요.</p></div>
+    <div><b>무대마다 새 연출</b><p>Dash 뮤직비디오부터 고척, 스타디움까지 매번 새로운 VFX를 들고 나와요. CG 전문가 리뷰 영상이 따로 있을 정도예요.</p></div>
+    <div><b>기술을 공개해요</b><p>언리얼 페스트 같은 자리에서 만드는 방법을 해마다 발표해요. 아래에 발표 영상을 모아 뒀어요.</p></div>
+   </div>
+   <div class="quote" style="margin-top:34px"><p>사람의 매력으로 사랑을 받아야 한다고 생각했어요.</p><small>이성구 블래스트 대표, 2024년 4월 간담회 (뉴시스)</small></div>
+   <h3 style="margin-top:56px">무대 하나에 이만큼의 사람이</h3>
+   <p class="lede" style="font-size:17px">다른 아이돌도 그렇지만 플레이브 무대는 특히 혼자서는 못 만들어요. 다섯 명이 노래하고 춤추는 동안, 화면 뒤에서는 이런 팀들이 같이 움직여요.</p>
+   <div class="crew">
+    <div><b>모션캡처 팀</b><p>멤버 몸에 마커를 붙이고 여러 대의 카메라로 움직임을 읽어요. 장비가 하나라도 어긋나면 그게 바로 '오류'가 돼요.</p></div>
+    <div><b>언리얼 엔진 팀</b><p>읽어 온 움직임을 캐릭터에 실시간으로 입혀요. 라이브 방송도 콘서트도 이 팀 손을 거쳐요.</p></div>
+    <div><b>아트 팀</b><p>모델링, 콘셉트 아트, 애니메이션. 회사에서 사람이 가장 많은 곳이 이쪽이에요.</p></div>
+    <div><b>기획 · PD</b><p>라쓰고는 PD 세 명이 회차별로 짜고, 기획·엔진·아트 팀이 의견을 주고받아 소품 하나까지 정해요. 2023년엔 「무한도전」 출신 제영재 PD도 합류했어요.</p></div>
+    <div><b>무대 제작 파트너</b><p>음악방송 가상 무대 한 번에 8천만~1억 원이 들기도 해요. 메타로켓 같은 외부 제작사도 함께해요.</p></div>
+    <div><b>매니지먼트 · 마케팅</b><p>스케줄, 팬카페, 팝업, 십카페까지. 멤버 정보를 지키는 일도 이 사람들 몫이에요.</p></div>
+   </div>
+   <div class="story" style="margin-top:22px">
+    <p><b>첫 라이브 채팅창도 스태프가 채웠어요.</b> 2022년 9월 첫 방송 시청자 약 30명 중 10명이 직원이었어요. 썰렁한 채팅창을 직원들이 채웠고, 데뷔할 땐 직원 20명이 이 모든 일을 나눠서 했어요. 지금은 90명이 넘어요.</p>
+   </div>
+   <h3 style="margin-top:40px">스태프가 보이는 비하인드</h3>
+   <div class="vg" id="vcrew"></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Tech talks</p>
+   <h2>블래스트가 직접 발표한 기술</h2>
+   <p class="lede">블래스트 사람들이 콘퍼런스 무대에 올라 플레이브를 어떻게 만드는지 발표한 영상들이에요. 모션캡처 장비부터 뮤직비디오 룩뎁, 콘서트까지 꽤 자세하게 나와요.</p>
+   <div class="vg" id="vtalk"></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">What makes them different</p>
+   <h2>버추얼 아이돌의 특징과 차별성</h2>
+   <div class="scroll"><table class="vs">
+    <thead><tr><th></th><th scope="col" class="me">플레이브</th><th scope="col">AI 가상 가수</th><th scope="col">일반 K-pop 아이돌</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">노래·목소리</th><td class="me">멤버 본인의 라이브 보컬</td><td>음성 합성 기술로 만든 목소리</td><td>본인 목소리</td></tr>
+     <tr><th scope="row">움직임</th><td class="me">사람의 움직임을 실시간 캡처</td><td>생성하거나 미리 만든 애니메이션</td><td>실제 몸</td></tr>
+     <tr><th scope="row">팬과의 소통</th><td class="me">주 2회 안팎 라이브, 채팅에 즉석 반응</td><td>정해진 콘텐츠 위주</td><td>라이브, 팬사인회, 공연</td></tr>
+     <tr><th scope="row">곡과 안무</th><td class="me">멤버가 작사·작곡·안무</td><td>제작진이 만듦</td><td>그룹마다 달라요</td></tr>
+     <tr><th scope="row">외모와 세계관</th><td class="me">웹툰 캐릭터 외모, 아스테룸 세계관과 초능력</td><td>가상의 외모</td><td>실제 외모, 콘셉트</td></tr>
+     <tr><th scope="row">얼굴</th><td class="me">본체 얼굴은 비공개, 캐릭터가 곧 아티스트</td><td>실체 없음</td><td>공개</td></tr>
+    </tbody>
+   </table></div>
+   <div class="feat">
+    <article><b>장소에 얽매이지 않아요</b><p>원격으로 방송하고, 무대 위에서는 우주와 불꽃 같은 현실에 없는 연출이 가능해요.</p></article>
+    <article><b>캐릭터와 사람이 하나</b><p>대표의 말처럼 "캐릭터와 아티스트들이 하나가 됐다". 성격, 말투, 장난은 모두 멤버 본인 거예요.</p></article>
+    <article><b>세계관 속에서 살아요</b><p>아스테룸, 칼리고, 스타샤드. 앨범마다 이야기가 이어지고 멤버 능력도 시대마다 바뀌어요.</p></article>
+    <article><b>오류도 매력이 돼요</b><p>관절이 꺾여도, 몸이 겹쳐도 그냥 방송을 이어 갔어요. 그 허당미에 입덕한 사람도 많아요.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Behind the avatar</p>
+   <h2>뒤에서 보면 더 잘 보여요</h2>
+   <p class="lede">기술 이야기, 작곡과 안무 비하인드, 그리고 "AI 아니에요!"까지.</p>
+   <div class="vg" id="vbeh"></div>
+  </div>
+ </section>
+
+ <section class="final">
+  <div class="w">
+   <p class="eye">After all</p>
+   <h2>결국, 사람이 한다</h2>
+   <blockquote>"기술은 복잡하지만 그 안의 내용은 사람 냄새가 풍기도록 준비했습니다."<cite>이성구 블래스트 대표, 2024년 4월</cite></blockquote>
+   <p class="lede">서른 명 앞에서 켠 첫 라이브, 무서웠다며 울던 팬콘, 고척돔에서 올린 큰절. 전부 화면 너머에 있는 다섯 명이 직접 해낸 거예요. 플리가 좋아하는 것도 결국 그 다섯 명이고요.</p>
+   <p style="margin-top:30px"><a class="btn" href="#story">데뷔 서사 보기</a></p>
+  </div>
+ </section>
+</main>
+
+<!-- 멤버 -->
+<main class="view" id="v-members" hidden>
+ <div id="mlist">
+  <section>
+   <div class="w">
+    <p class="eye">Five boys of ASTERUM</p>
+    <h2>멤버</h2>
+    <p class="lede">작사·작곡·프로듀싱은 예준·노아·은호, 안무는 밤비·하민. 노래와 무대를 다섯 명이 직접 만들어요.</p>
+    <div class="mgrid" id="mgrid"></div>
+   </div>
+  </section>
+  <section>
+   <div class="w">
+    <h2>한눈에 비교</h2>
+    <p class="lede">이름을 누르면 멤버 페이지로 가요.</p>
+    <div class="scroll"><table class="cmp" id="cmp"></table></div>
+   </div>
+  </section>
+  <section>
+   <div class="w">
+    <p class="eye">Gap charm</p>
+    <h2>반전 매력</h2>
+    <p class="lede">포지션만 보고 넘어가면 손해예요. 래퍼는 발라드를 부르고, 메인보컬은 랩을 하고, 메인댄서는 고음을 지르고, 막내 댄서는 트로트를 꺾거든요. 반대로 못해서 더 귀여운 것도 있고요.</p>
+    <h3 style="margin-top:34px">알고 보면 이것도 잘해요</h3>
+    <div class="gap" id="gap1"></div>
+    <h3 style="margin-top:44px">못해서 더 귀여워요</h3>
+    <div class="gap" id="gap2"></div>
+   </div>
+  </section>
+ </div>
+ <div id="mpage" hidden></div>
+</main>
+
+<!-- 유닛 -->
+<main class="view" id="v-units" hidden>
+ <section>
+  <div class="w">
+   <p class="eye">Units</p>
+   <h2>유닛 조합 놀이</h2>
+   <p class="lede">둘셋씩 묶은 조합마다 이름이 다 따로 있어요. 진짜 많아요. 멤버를 골라 보면 그 조합의 이름과 함께한 라이브가 나와요.</p>
+   <div class="picker" id="picker" role="group" aria-label="멤버 고르기"></div>
+   <div class="card result" id="ures" aria-live="polite"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>2인 조합 지도</h2>
+   <p class="lede">칸의 숫자는 두 멤버 사이에 붙은 조합 이름 수예요. 칸을 누르면 그 조합을 보여 드려요.</p>
+   <div class="scroll"><div class="mx" id="mx"></div></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>라인과 담당</h2>
+   <p class="lede">'라인'은 멤버들이 장난스럽게 만든 소속이고, 담당 조합은 무대에서 맡는 역할이에요. HYPERDRIVE에서는 YATAZ와 MADBAEZ 두 레이싱 팀으로 나뉘어 맞붙기도 했어요.</p>
+   <div class="lines" id="lines"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>모든 조합</h2>
+   <div class="flt" id="uf" role="group" aria-label="조합 인원"></div>
+   <div class="ulist" id="ulist"></div>
+   <p class="note">조합 이름은 방송과 팬들 사이에서 쓰이는 별칭으로, 나무위키 'PLAVE/멤버 간 케미' 문서를 바탕으로 정리했어요.</p>
+  </div>
+ </section>
+</main>
+
+<!-- 음악 -->
+<main class="view" id="v-music" hidden>
+ <section class="feat">
+  <div class="w">
+   <p class="eye">Billboard 200</p>
+   <div class="bignum">#31</div>
+   <h2 style="margin-top:10px">빌보드 200, 145위에서 31위로</h2>
+   <p class="lede" style="margin-inline:auto">Caligo Pt.2로 처음 진입한 빌보드 200에서, 여섯 달 뒤 HYPERDRIVE가 31위에 올랐어요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>디스코그래피</h2>
+   <p class="lede">앨범을 누르면 그 앨범의 세계관 이야기로 이동해요.</p>
+   <div class="al" id="al"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>음반 기록 한눈에</h2>
+   <p class="lede">국내 음반 차트(써클차트) 최고 순위와 첫 주 판매량이에요. 초동 20만 장에서 시작해서 지금은 132만 장이에요.</p>
+   <div class="rk" id="chart"></div>
+   <p class="note">순위 출처: 위키백과 Plave 문서 음반 차트 표(한국 써클차트). 초동은 공식 홈페이지 뉴스와 기사 기준이에요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>OST와 협업</h2>
+   <table class="stack cmp"><thead><tr><th>연도</th><th>곡</th><th>구분</th></tr></thead><tbody id="ost"></tbody></table>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Written by PLAVE</p>
+   <h2>자작곡 크레딧</h2>
+   <p class="lede">플레이브는 데뷔곡부터 거의 모든 곡의 작사·작곡에 직접 이름을 올렸어요. 공식 크레딧에는 멤버 개인 이름 대신 'PLAVE'로 적혀요.</p>
+   <div class="trio">
+    <div><b>작곡즈 · 예준 노아 은호</b><p>곡의 뼈대를 만들고 프로듀싱해요. 예준이 위버스에 "작곡즈 진심 찢었다 이제 댄라즈가 찢어주세요"라고 남긴 적도 있어요.</p></div>
+    <div><b>댄라즈 · 밤비 하민</b><p>데뷔 전 안무가들이 율동 같은 시안을 내밀자 두 사람이 직접 안무를 짜기 시작했어요.</p></div>
+    <div><b>시작은 「기다릴게」</b><p>버추얼 아이돌에게 곡을 주겠다는 작곡가가 없어 멤버들이 데뷔곡을 만들었어요. 그때부터 지금까지 곡은 거의 다 직접 써요.</p></div>
+   </div>
+   <table class="cred stack" id="cred"></table>
+   <p class="note">출처: 나무위키 'PLAVE/음반' 크레딧 표. 일본 싱글 かくれんぼ와 Flame은 일본어 작사가가 따로 있고, 「Rewind」는 PLAVE가 작사만 맡았어요.</p>
+  </div>
+ </section>
+</main>
+
+<!-- 영상 -->
+<main class="view" id="v-video" hidden>
+ <section>
+  <div class="w">
+   <p class="eye">Most watched</p>
+   <h2>가장 많이 본 영상</h2>
+   <p class="lede">공식 유튜브 채널 조회수 순이에요. 뮤직비디오 사이에 노아의 「ベテルギウス」 커버가 1,175만 회로 들어가 있어요.</p>
+   <div class="vrow" id="vpop"></div>
+   <p class="note">2026년 12월 19일 공식 채널 인기순 기준.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Stage</p>
+   <h2>공개방송 · 무대</h2>
+   <p class="lede">음악방송, 시상식, 페스티벌 무대와 데뷔곡부터 모은 음악중심 모음집.</p>
+   <div class="vg" id="vstage"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Covers</p>
+   <h2>커버곡</h2>
+   <p class="lede">From. PLAVE, 생일 선물, 특별 커버까지. 멤버를 골라 들어 보세요. 듀엣 커버는 두 멤버 모두에 나와요.</p>
+   <div class="flt" id="cvf" role="group" aria-label="커버 멤버 필터"></div>
+   <div class="vg" id="vcover"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Live</p>
+   <h2>라이브 방송</h2>
+   <p class="lede">플레이브는 라이브로 시작한 팀이에요. 다섯 명 라이브, 유닛 라이브, 생일 라이브 중에 골라 보세요.</p>
+   <div class="flt" id="lvf" role="group" aria-label="라이브 필터"></div>
+   <div class="vg" id="vlive"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Glitches</p>
+   <h2>버그·오류 모음</h2>
+   <p class="lede">모델이 꼬이고, 렉에 걸려 굳어 버리고. 버추얼이라 생기는 사고들인데, 멤버들이 수습하는 걸 보고 있으면 웃음이 나요.</p>
+   <div class="vg" id="vbug"></div>
+   <p style="margin-top:18px"><a class="lnk" href="#virtual">버추얼 아이돌은 어떻게 움직일까</a></p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Highlights &amp; LASSGO PLAVE</p>
+   <h2>하이라이트와 자체 콘텐츠</h2>
+   <div class="vg" id="vhl"></div>
+   <h3 style="margin-top:34px">라쓰고 플레이브</h3>
+   <div class="vg" id="vlas"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 공연 -->
+<main class="view" id="v-live" hidden>
+ <section class="feat">
+  <div class="w">
+   <p class="eye">From Hongdae to the stadium</p>
+   <h2>홍대 거리에서 스타디움까지</h2>
+   <p class="lede" style="margin-inline:auto">2022년 10월 홍대 버스킹, 2024년 올림픽홀, 2025년 고척돔, 2026년 인천문학경기장.</p>
+   <div class="cd" id="cd" style="margin-top:30px;text-align:start"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>콘서트 기록</h2>
+   <div class="tour" id="tour"></div>
+   <p class="note">공연장과 날짜는 공식 홈페이지 투어 페이지 기준이에요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>2026 월드투어 솔로 무대</h2>
+   <p class="lede">인천에서 다섯 명이 한 곡씩 솔로 무대를 했어요.</p>
+   <div class="solo" id="solo"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <h2>시상식과 페스티벌</h2>
+   <table class="stack cmp"><thead><tr><th>날짜</th><th>무대</th><th>장소</th></tr></thead><tbody id="fest"></tbody></table>
+   <h2 style="margin-top:60px">수상</h2>
+   <table class="stack cmp"><thead><tr><th>연도</th><th>시상식</th><th>부문</th></tr></thead><tbody id="award"></tbody></table>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Setlist</p>
+   <h2>콘서트 셋리스트 아카이브</h2>
+   <p class="lede">누르면 펼쳐져요. 공연마다 커버랑 솔로 무대가 달라서, 갔던 공연 셋리스트 보면 그날 생각이 나요.</p>
+   <div class="sets" id="sets"></div>
+   <p class="note">출처: 나무위키 각 공연 문서, 위키트리 인천 공연 르포. 날마다 바뀐 무대는 따로 적었어요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Fanchant</p>
+   <h2>응원법·떼창 가이드</h2>
+   <p class="lede">고척 앙코르에서 예준이 "수상할 정도로 응원법을 잘 안다"고 했을 만큼, 플리 응원은 크고 정확한 걸로 유명해요. 공식 가이드 영상 보면서 연습하면 금방 늘어요.</p>
+   <div class="tips" style="margin-top:22px">
+    <div><b>멤버 콜</b><p>전주나 간주에 다섯 멤버 이름을 외치는 부분이 있어요. 공식 가이드 영상 자막을 따라 하면 돼요.</p></div>
+    <div><b>떼창 코너</b><p>앙코르에는 플리가 부르는 떼창 곡이 있어요. 인천 첫날은 「봉숭아」, 둘째 날은 「I Just Love Ya」였어요.</p></div>
+    <div><b>덤벨봉 모드</b><p>공연장에서 응원봉을 연동하면 곡마다 색이 자동으로 바뀌어요. 공연 전 공식 앱으로 등록해 두세요.</p></div>
+    <div><b>초보 추천 곡</b><p>「기다릴게」 「여섯 번째 여름」 「WAY 4 LUV」 「Dash」는 거의 모든 공연에 나와요.</p></div>
+   </div>
+   <div class="vg" id="vchant"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 팬 -->
+<main class="view" id="v-fan" hidden>
+ <section>
+  <div class="w">
+   <p class="eye">PLLI</p>
+   <h2>플리의 달력</h2>
+   <p class="lede">팬덤 이름 PLLI는 Play와 Reality를 합친 말이에요. 2025년 6월 19일에는 1년 뒤 열리는 타임캡슐 편지를 함께 썼고, 2026년 6월 19일 그 편지가 열렸어요.</p>
+   <div class="cd" id="ann"></div>
+   <div class="cal" id="cal"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">D-day</p>
+   <h2>기념일 카운트다운</h2>
+   <p class="lede">가까운 날부터 순서대로 보여 줘요. 날짜는 오늘 기준으로 알아서 계산돼요.</p>
+   <div class="dd" id="dd"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Words</p>
+   <h2>플레이브의 말</h2>
+   <p class="lede">콘서트 마지막 인사나 위버스에 남긴 한 줄 중에서 플리들이 자주 꺼내 보는 말들이에요.</p>
+   <div class="qf" id="qf" role="group" aria-label="멤버별 보기"></div>
+   <div class="qg" id="qg"></div>
+   <p class="note">기사와 위버스에 실린 그대로 옮겼어요. 기사에 실린 말은 기자가 문장을 다듬어서 말투가 조금 딱딱해요.</p>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">ASTERUM 433-10</p>
+   <h2>십카페, 아스테룸으로 가는 문</h2>
+   <p class="lede">블래스트가 직접 운영하는 플레이브 상설 카페예요. 이름 끝자리를 따서 플리들은 '십카페'라고 불러요. 지구에 생긴 아스테룸 한 칸이라고 생각하면 돼요.</p>
+   <div class="cafe">
+    <a class="ph" href="https://www.youtube.com/watch?v=vzUgTjJETR8"><img src="img/cafe.jpg" alt="ASTERUM 433-10 카페 내부 영상 썸네일" loading="lazy"><span>공식 영상 · ASTERUM 433-10 in 2024 (Autumn)</span></a>
+    <div>
+     <dl>
+      <dt>문 연 때</dt><dd>2024년 가을부터 방문 후기가 올라오기 시작했어요.</dd>
+      <dt>예약</dt><dd>100% 예약제예요. 2025년 5월부터 네이버 예약에서 캐치테이블로 바뀌었고, 해외 팬은 캐치테이블 글로벌 앱을 써요. 매달 셋째 주 목요일 무렵 다음 달 예약이 열려요.</dd>
+      <dt>테마</dt><dd>한두 달마다 바뀌어요. 멤버 생일 달에는 생일 테마, 앨범이 나오면 앨범 테마(HYPERDRIVE 등), 12월엔 크리스마스, 산리오 콜라보 때는 PLBBUU 테마가 열렸어요.</dd>
+      <dt>즐길 거리</dt><dd>멤버들의 손글씨 메시지, 테마 메뉴와 엽서, 드립백 같은 굿즈, 럭키드로우.</dd>
+      <dt>예약 팁</dt><dd>주말보다 화~목 평일이 잡기 쉽고, 생일 주간엔 취소표도 귀해요.</dd>
+     </dl>
+    </div>
+   </div>
+   <h3 style="margin-top:40px">십카페 다녀온 플리로그</h3>
+   <div class="vrow" id="vcafe"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Official light stick</p>
+   <h2>응원봉 히스토리, 결국 덤벨이 된 그 팬덤</h2>
+   <p class="lede">플레이브 공식 응원봉은 양쪽 끝에 불이 들어오는 아령 모양이에요. 팬 투표로 디자인이 정해졌고, 노아의 '헬창' 별명과 맞물려 "응원봉이 덤벨이 됐다"는 밈이 됐어요.</p>
+   <div class="lsimg">
+    <a class="big" href="https://www.youtube.com/watch?v=arnn1l7QF48"><img src="img/ls-official.jpg" alt="흰 손잡이에 투명한 육각 머리, 안에 PLAVE 로고가 든 공식 응원봉" loading="lazy"><span>공식 영상 · OFFICIAL LIGHT STICK USER GUIDE</span></a>
+    <a href="https://www.youtube.com/watch?v=2fjkJbQZvFE"><img src="img/ls-colors.jpg" alt="파랑·보라·분홍·빨강·초록으로 빛나는 덤벨 모양 응원봉" loading="lazy"><span>양쪽 끝이 빛나는 덤벨 · 팬 언박싱</span></a>
+    <a href="https://www.youtube.com/watch?v=SPt9bQzw65E"><img src="img/ls-parts.jpg" alt="머리 안에 므메미무 파츠를 끼운 응원봉" loading="lazy"><span>므메미무 파츠로 바꿔 끼운 응꾸 · 팬 영상</span></a>
+   </div>
+   <div class="nick"><span>덤벨봉</span><span>아뵹</span><span>라쓰봉</span><span>PLAVE OFFICIAL LIGHT STICK</span></div>
+   <div class="ls">
+    <article><time>2023.11</time><b>덤벨로 결정</b><p>팬 투표 결과 아령 모양 디자인이 뽑히며 "결국 응원봉이 덤벨이 된 팬덤"이 화제가 됐어요.</p></article>
+    <article><time>2024.03.21</time><b>공식 공개</b><p>"PLAVE OFFICIAL LIGHT STICK COMING SOON". 실물 색은 화이트, 양쪽 끝이 빛나요.</p></article>
+    <article><time>2024.04.13</time><b>첫 점등</b><p>첫 팬콘서트 Hello, Asterum!에서 처음으로 객석을 밝혔어요. 하루 전 공식 사용 안내 영상이 올라왔어요.</p></article>
+    <article><time>2025</time><b>응원봉 키링</b><p>아시아 투어 MD로 응원봉 키링이 나왔어요. 작은 덤벨을 가방에 달고 다니는 플리가 늘었어요.</p></article>
+    <article><time>2026</time><b>므메미무 파츠</b><p>월드투어 MD로 므메미무 응원봉 파츠가 나와 머리 부분을 바꿔 끼울 수 있게 됐어요. 공연장에서 연동하는 것도 잊지 마세요.</p></article>
+   </div>
+   <h3 style="margin-top:44px">응꾸, 나만의 덤벨봉 만들기</h3>
+   <p class="lede" style="font-size:17px">응원봉 꾸미기, 줄여서 응꾸. 콘서트 앞두고 다들 한 번씩 해요. 하얀 응원봉이라 꾸미기도 좋아요.</p>
+   <div class="tips">
+    <div><b>도색</b><p>최애 멤버 색으로 덤벨 양끝을 칠하거나 공방에 커스텀 도색을 맡겨요.</p></div>
+    <div><b>파츠 바꾸기</b><p>므메미무 파츠 같은 공식 파츠로 머리를 바꿔 끼워요.</p></div>
+    <div><b>리본·비즈·스티커</b><p>손잡이에 리본을 묶고, 멤버 색 비즈와 스티커로 장식해요.</p></div>
+    <div><b>미니 덤벨</b><p>응원봉 키링, 미니 덤벨 교통카드처럼 작은 덤벨도 함께 꾸며요.</p></div>
+   </div>
+   <div class="vrow" id="vls"></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="w">
+   <p class="eye">Lounge</p>
+   <h2>플레이브 퀴즈</h2>
+   <div class="card game" id="quiz"></div>
+  </div>
+ </section>
+ <section>
+  <div class="w">
+   <p class="eye">Lounge</p>
+   <h2>나와 닮은 멤버</h2>
+   <p class="lede">다섯 가지 질문에 답하면 취향이 가장 닮은 멤버를 알려 드려요.</p>
+   <div class="card game" id="test"></div>
+  </div>
+ </section>
+</main>
+
+<!-- 소개 -->
+<main class="view" id="v-about" hidden>
+ <section class="hero2" style="padding-top:90px">
+  <div class="w">
+   <p class="eye">About this archive</p>
+   <h2>사이트 소개</h2>
+   <p class="lede">이 아카이브를 왜, 어떻게 만들었는지와 이용 가이드라인</p>
+  </div>
+ </section>
+ <section id="about-project">
+  <div class="w">
+   <h2>프로젝트 개요</h2>
+   <p class="lede">여기저기 흩어져 있는 플레이브 기록을 한곳에 모아 둔 팬 아카이브예요. 이제 막 관심이 생긴 분도, 오래 좋아한 플리도 같이 볼 수 있게 만들었어요. 자료 찾기부터 디자인, 사실 확인까지 직접 했어요.</p>
+   <div class="kp" id="kp"></div>
+  </div>
+ </section>
+ <section id="about-process">
+  <div class="w">
+   <h2>만든 과정</h2>
+   <ol class="proc" id="proc"></ol>
+  </div>
+ </section>
+ <section id="about-tech">
+  <div class="w">
+   <h2>디자인과 기술</h2>
+   <div class="trio">
+    <div><b>디자인</b><p>"신비롭게"를 기준으로 어두운 우주 배경, 별빛 그라데이션, 멤버 다섯 색을 썼어요. 사진은 공식 홈페이지 고화질 원본만 쓰고, 숫자는 그래프 말고 카드나 표로 보여 줘요.</p></div>
+    <div><b>개발</b><p>프레임워크 없는 HTML · CSS · JavaScript 한 파일. 해시 주소로 화면을 바꾸고, 영상 목록은 데이터로 따로 관리해 빌드할 때 끼워 넣어요. 가로 줄은 스크롤바 대신 화살표로 넘겨요.</p></div>
+    <div><b>자료 조사</b><p>공식 홈페이지, 유튜브, 위버스를 먼저 보고 위키백과, 나무위키, 기사로 채웠어요. 팬 편집 영상은 마지막에 넣었고요. 다 만든 뒤 따로 사실 확인을 해서 근거 없는 건 빼거나 고쳤어요.</p></div>
+   </div>
+  </div>
+ </section>
+ <section id="about-guide">
+  <div class="w">
+   <h2>이용 가이드라인</h2>
+   <div class="glh"><b>이 사이트는 수익을 내지 않습니다.</b><p>PLAVE 아카이브는 팬이 개인적으로 만든 비영리·비공식 아카이브예요. 광고, 후원, 상품 판매, 제휴 링크 수익을 받지 않으며 앞으로도 받지 않습니다.</p></div>
+   <ol class="glx">
+    <li><b>비영리 운영</b><p>사이트와 그 내용으로 어떤 금전적 이익도 얻지 않아요. 음반·굿즈 링크는 공식 판매처나 정보 출처로 연결할 뿐이에요.</p></li>
+    <li><b>비공식 팬 사이트</b><p>PLAVE와 소속사 VLAST가 운영하거나 승인한 사이트가 아니에요. 공식 소식은 공식 채널에서 확인해 주세요.</p></li>
+    <li><b>저작권과 출처</b><p>사진, 앨범 재킷, 영상의 권리는 VLAST와 원 권리자에게 있어요. 출처는 하단에 모두 밝혔고, 권리자가 요청하면 바로 내리거나 바꿔요.</p></li>
+    <li><b>가사 미수록</b><p>노래 가사는 싣지 않아요. 응원법도 공식 가이드 영상으로 연결만 해요.</p></li>
+    <li><b>상업적 재사용 금지</b><p>이 사이트의 글과 정리한 표를 상업적 목적으로 쓰지 말아 주세요. 팬 활동과 비영리 공유는 출처를 밝히면 괜찮아요.</p></li>
+    <li><b>버추얼의 약속 지키기</b><p>공식으로 공개된 활동과 캐릭터만 다뤄요. 멤버의 실제 얼굴이나 신상에 대한 추측, 근거 없는 루머는 싣지 않아요.</p></li>
+    <li><b>정보의 정확성</b><p>모든 내용은 2026년 12월 19일 기준이에요. 일정과 수치는 바뀔 수 있으니 예매나 구매 전엔 공식 공지를 꼭 확인해 주세요.</p></li>
+   </ol>
+  </div>
+ </section>
+</main>
+
+<footer><div class="w">
+ <svg class="shard" viewBox="0 0 120 40" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M20 20h80" stroke="url(#fg)" stroke-width="1"/></g><defs><linearGradient id="fg"><stop offset="0" stop-color="#9fd0ff" stop-opacity="0"/><stop offset=".5" stop-color="#c9b8ff"/><stop offset="1" stop-color="#ff7fb8" stop-opacity="0"/></linearGradient></defs><g><path d="M60 8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#e9e3ff"/><circle cx="36" cy="20" r="2" fill="#5b8cff"/><circle cx="46" cy="20" r="2" fill="#a98bff"/><circle cx="74" cy="20" r="2" fill="#ff7fb8"/><circle cx="84" cy="20" r="2" fill="#ff6168"/><circle cx="94" cy="20" r="2" fill="#cfd2e6"/></g></svg>
+ <p class="nc"><b>비영리 · 비공식 팬 아카이브</b> 이 사이트는 수익을 내지 않으며 광고·후원·판매를 하지 않습니다. PLAVE 및 VLAST와 무관합니다. <a href="#about">사이트 소개</a> · <a href="#about-guide">이용 가이드라인</a></p>
+ <details class="src2"><summary>사진·자료 출처 24건</summary><ul><li><span>공식</span><b>plave.global 홈페이지</b> 멤버·콘셉트 사진, 앨범 재킷, 디스코그래피, 투어, 뉴스 <a href="https://plave.global/">↗</a></li><li><span>공식</span><b>PLAVE 공식 유튜브</b> 뮤직비디오, 라이브, 커버, 응원법 가이드 영상과 썸네일 <a href="https://www.youtube.com/channel/UCPZIPuQPrfrUG9Xe_okEmQA">↗</a></li><li><span>공식</span><b>PLAVE 위버스</b> 멤버들이 남긴 글 인용 <a href="https://weverse.io/plave">↗</a></li><li><span>공식</span><b>PLAVE 공식 팬카페</b> 팬덤 공지 <a href="https://cafe.daum.net/plave">↗</a></li><li><span>백과</span><b>위키백과 Plave (band)</b> 음반 차트 순위, 수상 기록 <a href="https://en.wikipedia.org/wiki/Plave">↗</a></li><li><span>백과</span><b>나무위키 PLAVE·세계관·므메미무</b> 세계관, 캐릭터 설정, 므메미무</li><li><span>백과</span><b>나무위키 멤버 간 케미</b> 유닛 조합 이름과 유래</li><li><span>백과</span><b>나무위키 PLAVE/음반</b> 곡별 작사·작곡 크레딧</li><li><span>백과</span><b>나무위키 공연 문서</b> Hello, Asterum!, DASH: Quantum Leap, KEEP IT MANIC 셋리스트</li><li><span>백과</span><b>나무위키 PLLI·노아</b> 팬덤 용어, 멤버 상징</li><li><span>프로필</span><b>kprofiles</b> 생일, 키, MBTI, 포지션</li><li><span>기사</span><b>디스패치</b> 첫 라이브 시청자 수, 홍대 버스킹, 고척 공연</li><li><span>기사</span><b>위키트리</b> Hello, Asterum! 앙코르와 인천 공연 멘트 <a href="https://www.wikitree.co.kr/articles/1159055">↗</a></li><li><span>기사</span><b>뉴시스</b> 고척 앙코르 리뷰와 멘트 <a href="https://www.newsis.com/view/NISX20251120_0003411341">↗</a></li><li><span>기사</span><b>노컷뉴스</b> 2027 고척 앙코르 일정 <a href="https://nocutnews.co.kr/news/6609855">↗</a></li><li><span>기사</span><b>서플</b> 2026년 11~12월 휴식기 <a href="https://supple.kr/news/cmwt0me9n3m7akwp8awiih6yw">↗</a></li><li><span>기사</span><b>톱스타뉴스</b> PLAVE × RIIZE 「Lowkey」 <a href="https://www.topstarnews.net/news/articleView.html?idxno=16289558">↗</a></li><li><span>기사</span><b>RNX</b> 앙코르 예매 일정 <a href="https://www.rnx.kr/news/articleView.html?idxno=920835">↗</a></li><li><span>기사</span><b>텐아시아 · 스포츠경향 · 뉴스엔 · 톱셀럽뉴스</b> 데뷔 서사, 대표 인터뷰, 기록</li><li><span>기사</span><b>스포츠Q · Bandwagon</b> 첫 라이브와 해외 기사</li><li><span>팬</span><b>팬 유튜브 채널들</b> 편집 영상(오류 모음, 반전 매력, 응꾸 등). 카드마다 '팬 편집'으로 표시</li><li><span>팬</span><b>팬 언박싱 영상</b> 응원봉 색상·파츠 사진 2장</li><li><span>팬</span><b>theqoo 플방</b> 입덕 자료 구성 참고</li><li><span>기타</span><b>setlist.fm</b> 공연별 곡 통계 <a href="https://www.setlist.fm/stats/plave-33f8549d.html">↗</a></li></ul><p>사진·앨범 재킷·영상의 권리는 VLAST와 각 권리자에게 있어요. 2026년 12월 19일 기준.</p></details>
+</div></footer>
+
+<script>
+{
+const VID={"cover": [{"v": "4p3nTwTboK4", "s": "Golden", "o": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast", "m": "ynbeh", "src": "COVER"}, {"v": "kH_wiFwqpXA", "s": "好きすぎて滅！(Sukisugite METSU!)", "o": "M!LK", "m": "ynbeh", "src": "COVER"}, {"v": "B3MgeXvWCOo", "s": "이 밤을 빌려 말해요 (with 10CM)", "o": "10CM 협업", "m": "ynbeh", "src": "special"}, {"v": "NNf9QhWjG58", "s": "사랑한 마음엔 죄가 없다 (with 은호)", "o": "협업", "m": "e", "src": "special"}, {"v": "im_Yix01EKQ", "s": "想見你想見你想見你", "o": "八三夭", "m": "ynbeh", "src": "COVER"}, {"v": "kCfDnFCyQoc", "s": "어린왕자 (The Little Prince)", "o": "려욱 (RYEOWOOK)", "m": "b", "src": "From. PLAVE"}, {"v": "0BTFNsX3Uwo", "s": "다정하게, 안녕히", "o": "성시경", "m": "n", "src": "From. PLAVE"}, {"v": "OE-2_y658RA", "s": "Hype Boy", "o": "NewJeans", "m": "n", "src": "From. PLAVE"}, {"v": "s3JqnQS9jWw", "s": "위로", "o": "권진아", "m": "y", "src": "From. PLAVE"}, {"v": "DZYHp0_eEe4", "s": "12월의 기적 (Miracles In December)", "o": "EXO", "m": "b", "src": "From. PLAVE"}, {"v": "uM5jO_795yc", "s": "Angels Speak", "o": "Justin Bieber", "m": "e", "src": "From. PLAVE"}, {"v": "xN4uVHgtOGk", "s": "너를 만나", "o": "폴킴", "m": "h", "src": "From. PLAVE"}, {"v": "FfyN4Y6oQ-A", "s": "나의 사춘기에게", "o": "볼빨간사춘기", "m": "n", "src": "From. PLAVE"}, {"v": "aAdWQr8VOFk", "s": "미안해 미워해 사랑해", "o": "Crush", "m": "ye", "src": "From. PLAVE"}, {"v": "UYKpsIBDg64", "s": "Square (2017)", "o": "백예린 (Yerin Baek)", "m": "b", "src": "From. PLAVE"}, {"v": "Oz3RvPnxijo", "s": "물론", "o": "허각", "m": "e", "src": "From. PLAVE"}, {"v": "EajvXC4b3Os", "s": "바람이 불었으면 좋겠어", "o": "길구봉구", "m": "b", "src": "From. PLAVE"}, {"v": "9XzrJPJLwn8", "s": "Summer", "o": "Paul Blanco (Feat. BE'O)", "m": "y", "src": "From. PLAVE"}, {"v": "VlX9SlktkkE", "s": "Versace On The Floor", "o": "Bruno Mars", "m": "b", "src": "From. PLAVE"}, {"v": "F9CzzZfpOlI", "s": "Sugarcoat (NATTY Solo)", "o": "KISS OF LIFE", "m": "n", "src": "From. PLAVE"}, {"v": "4XYieoC_WeM", "s": "붕붕", "o": "김하온 (HAON) (Feat. 식케이) (Prod. GroovyRoom)", "m": "n", "src": "From. PLAVE"}, {"v": "jBCjLJ4xGHE", "s": "좋을텐데", "o": "성시경", "m": "e", "src": "From. PLAVE"}, {"v": "aUw8wfmuKPY", "s": "걘 아니야 Pt.2", "o": "페노메코(PENOMECO)", "m": "n", "src": "From. PLAVE"}, {"v": "EpUaeLOLZ_w", "s": "걘 아니야", "o": "지코(ZICO)", "m": "e", "src": "From. PLAVE"}, {"v": "GTp7n6_zXhA", "s": "RINDAMAN", "o": "페노메코(PENOMECO) Feat. ZICO", "m": "eh", "src": "From. PLAVE"}, {"v": "rYIV88bZeW0", "s": "Killing Summer", "o": "Connor Price&Zensery - Drop + ZICO - No you can’t", "m": "e", "src": "From. PLAVE"}, {"v": "IVmVAdceWuk", "s": "Your Dog Loves You", "o": "Colde", "m": "ye", "src": "From. PLAVE"}, {"v": "Utn0XMzxhlw", "s": "Love Again", "o": "백현", "m": "e", "src": "From. PLAVE"}, {"v": "iv9rmTEaECw", "s": "yours", "o": "Damons year", "m": "y", "src": "From. PLAVE"}, {"v": "Mya0LYrRgX4", "s": "가끔 연락하던 애", "o": "결", "m": "y", "src": "From. PLAVE"}, {"v": "FgzN6v5ZbXA", "s": "우리가 맞다는 대답을 할 거예요", "o": "이강승", "m": "y", "src": "From. PLAVE"}, {"v": "1Q2lMLA4lhw", "s": "책을 넘기는 듯한 마음으로", "o": "homezone", "m": "e", "src": "From. PLAVE"}, {"v": "u1Wp2coFDB4", "s": "Love me or Leave me", "o": "DAY6", "m": "nh", "src": "From. PLAVE"}, {"v": "UFGpKtMx98U", "s": "UNDERSTAND", "o": "keshi", "m": "e", "src": "From. PLAVE"}, {"v": "HQwhA_apoUY", "s": "사건의 지평선", "o": "윤하", "m": "b", "src": "From. PLAVE"}, {"v": "Hqvz_3-iP2Q", "s": "나의 마음에", "o": "태양", "m": "n", "src": "From. PLAVE"}, {"v": "rxkFg3Rgxqw", "s": "너의 바다", "o": "호피폴라", "m": "yh", "src": "COVER"}, {"v": "1vcSpgCuQXU", "s": "이 밤을 빌려 말해요", "o": "10CM", "m": "e", "src": "From. PLAVE"}, {"v": "xMM-rpJ_5vM", "s": "취기를 빌려", "o": "산들", "m": "y", "src": "From. PLAVE"}, {"v": "NsAadNTR5EU", "s": "아직도 좋아해", "o": "양요섭", "m": "e", "src": "From. PLAVE"}, {"v": "8DrQDURiYeQ", "s": "예뻤어", "o": "DAY6 (데이식스)", "m": "ynbeh", "src": "COVER"}, {"v": "4bkEAGNFrf4", "s": "오르막길", "o": "윤종신", "m": "h", "src": "From. PLAVE"}, {"v": "kAAcl3nIe24", "s": "난춘 (亂春)", "o": "새소년", "m": "y", "src": "From. PLAVE"}, {"v": "I-RG_sVNPAA", "s": "벚꽃 엔딩", "o": "버스커 버스커", "m": "y", "src": "From. PLAVE"}, {"v": "6t76i9ksZJE", "s": "Loving You Girl", "o": "Peder Elias", "m": "e", "src": "From. PLAVE"}, {"v": "jDQ4-C4AHmA", "s": "ベテルギウス (Betelgeuse)", "o": "優里 (Yuuri)", "m": "n", "src": "COVER"}, {"v": "5ZYmuugIres", "s": "누난 너무 예뻐 (Replay)", "o": "SHINee (샤이니)", "m": "b", "src": "COVER"}, {"v": "6V85TRYoqDM", "s": "불타오르네(FIRE)", "o": "BTS", "m": "h", "src": "COVER"}, {"v": "qchEkwlEZSI", "s": "Wherever you are", "o": "ONE OK ROCK", "m": "n", "src": "COVER"}, {"v": "MnAUvaxbNrk", "s": "She's a Baby", "o": "ZICO", "m": "e", "src": "COVER"}, {"v": "KIagOh8APWg", "s": "사랑은 늘 도망가", "o": "이문세", "m": "y", "src": "COVER"}, {"v": "TymAX2WnPj8", "s": "BERMUDA TRIANGLE", "o": "ZICO", "m": "e", "src": "COVER"}, {"v": "AyJMNQtmF7A", "s": "FANXY CHILD", "o": "ZICO", "m": "e", "src": "COVER"}, {"v": "zxAQ6YH3gAw", "s": "2 O' CLOCK", "o": "dori", "m": "y", "src": "COVER"}, {"v": "7IZ79kGHCGM", "s": "0+0", "o": "한로로", "m": "bh", "src": "생일 선물 2025"}, {"v": "zi5M68Inemc", "s": "NOT CUTE ANYMORE", "o": "아일릿 (ILLIT)", "m": "y", "src": "생일 선물 2025"}, {"v": "Yhm3gQdXisA", "s": "変わらないもの (Kawaranai Mono)", "o": "Oku Hanako", "m": "b", "src": "생일 선물 2025"}, {"v": "Qj_nflP1g-U", "s": "Red Eye", "o": "Justin Bieber (Feat. TroyBoi)", "m": "e", "src": "생일 선물 2025"}, {"v": "LYm5M9fWy-4", "s": "When I Was Your Man", "o": "Bruno Mars", "m": "n", "src": "생일 선물 2025"}, {"v": "i4L2oYRkVGY", "s": "슬픈 인연", "o": "015B", "m": "h", "src": "생일 선물 2025"}, {"v": "NTguxtDB2E8", "s": "좋아한다는 그 한마디", "o": "", "m": "y", "src": "생일 선물 2025"}, {"v": "pGkZNlFBiw4", "s": "혼자가 아닌 나", "o": "서영은", "m": "b", "src": "생일 선물 2025"}, {"v": "b1G4lBupDbo", "s": "BUT YOUR IDOL", "o": "", "m": "e", "src": "생일 선물 2025"}, {"v": "pz83Zy5IOQ8", "s": "내 생에 아름다운", "o": "케이윌", "m": "n", "src": "생일 선물 2025"}, {"v": "FX8kjBbEYTs", "s": "숲", "o": "최유리", "m": "y", "src": "생일 선물 2024"}, {"v": "OVBuveGKfvI", "s": "Boyfriend (Acoustic Version)", "o": "Justin Bieber", "m": "h", "src": "생일 선물 2024"}, {"v": "9SA6degN604", "s": "Pretender", "o": "Official髭男dism", "m": "b", "src": "생일 선물 2024"}, {"v": "VNz4afgxVhA", "s": "Rewrite The Stars", "o": "Zac Efron & Zendaya", "m": "e", "src": "생일 선물 2024"}, {"v": "NFr8WLzLDJk", "s": "Dangerously", "o": "Charlie Puth", "m": "nb", "src": "생일 선물 2024"}], "live": [{"v": "1xvdlPOVvRE", "t": "플리 저 별로 바라는 거 없어요👓 플레이브 6세대 MC의 조건!🎤💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "VETTWSE97zA", "t": "플리 그동안 어떻게 지냈슈? 아스테룸 🔫힐링(?) 사우나♨️ 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "Ik95Xejn4Sg", "t": "우리가 돌아왔다!🛸 플레이브 금의환향🎊 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "Cxba7UaCi4U", "t": "플레이브의 자랑!🫳 🌱아기오빠 하민이🌼 생일 라이브 🖤", "m": "h", "bd": true}, {"v": "znWMx57DL20", "t": "HYPERDRIVE Start Race!🏁 플레이브의 챌린지는 지금부터!🏎 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "akz0LgKV1Bw", "t": "지금부터 Star Trace!🌠 플레이브 미니 5집🏎️ 컴백 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "qj4fsjBDbXg", "t": "문학 콘서트🎆 비하인드 들고 플리에게 🏃달려갈게 (츄!)💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "287Wg1m8me8", "t": "플리야 같이 두두배🛳️ 탈래? 두베르만🐾 예준 생일 라이브💙", "m": "y", "bd": true}, {"v": "EiXpu_fgZ6A", "t": "2026 월드투어 대비🚀 파트 맞히기🎶 & 폴가이즈🏃플참 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "RLosnREjB-Q", "t": "PLAVE - PLAVE WAVE FESTIVAL【YouTube Music Weekend 12.0】", "m": "ynbeh", "bd": false}, {"v": "2Y-McTC9PBg", "t": "플리 동전 챙겨왔어?🪙 ★봉구네 오락실 개업★🕹️ 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "Np-_6V8eM68", "t": "무더위엔 역시!☀️ 크아🫧 & 멧챠 카멜레온🔫 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "t0LNjGQKbKM", "t": "리듬천재 🐶🐱댕냥즈의 리듬천국 미라클 스타즈🎵 라이브❤️🖤", "m": "eh", "bd": false}, {"v": "QowfT5GZ29I", "t": "여우 노아와🦊 밤린왕자의🌹 이상하리만치 찬란한 쁜라이브💜🩷", "m": "nb", "bd": false}, {"v": "5Vn9-DflIq0", "t": "플리👑 그냥 느끼시오. 예은하의 로판(?)🎻 라이브 💙❤️🖤", "m": "yeh", "bd": false}, {"v": "99nR8UeN76M", "t": "봉구 밭🍉 과수원 길의 핑크 쪼꼬미🐹 밤비 생일 라이브🌻 🩷", "m": "b", "bd": true}, {"v": "-jsSfOBUtAI", "t": "멧챠 스키 플레이브의 🔍멧챠 카멜레온🎨 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "I05J9qhc8AM", "t": "작곡즈의 🎙️한소절 노래방 & 🔒잠금창법 🎶한호흡 챌린지 💙💜❤️", "m": "yne", "bd": false}, {"v": "56IvdSggoFg", "t": "댄라즈가 다 춰드립니다!!!🎶 2026 상반기 결산 랜플댄🕺🩷🖤", "m": "bh", "bd": false}, {"v": "Sq9mSS5CVr8", "t": "감히 날 짜증 나게 해?!💢 노라인 짜증 나는😡 상황 월드컵💜❤️", "m": "ne", "bd": false}, {"v": "x7qic07HViw", "t": "세 살 플리 평플까지 간다!🌕 사랑 꽉 끼는 🎂플리 생일 파티💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "9cJsEa_6YUQ", "t": "플리 야~호✌️ K-버추돌의 일일 갸루 체험!💅 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "yT5NPxMKovc", "t": "예주니와 함니의 🌊두근두근 바다 갔섬🏝️ 아일랜드 💙🖤", "m": "yh", "bd": false}, {"v": "QXWEwVWLhU0", "t": "플리야 일단 뛰어!🏃 아스테룸 워터 페스티벌🔫 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "FJgYDi6GwKw", "t": "노라인 어디가 좋아요? 🙏존재. 근본의 자동음정조율뱅🎤 💜❤️", "m": "ne", "bd": false}, {"v": "VmHM6nY6Y5s", "t": "예밤하의 오빠 되는 법? 😱다음에 알아보도록 하자!🔍 💙🩷🖤", "m": "ybh", "bd": false}, {"v": "-w7uhHvRvzY", "t": "플리야!🌹 사랑해!♾️ 주세요! 진짜 늑대🐶 은호 생일 라이브❤️", "m": "e", "bd": true}, {"v": "-e6EshC05w8", "t": "😼냥아치들의 💢냥펀냥킥!!!!!🥊 냥냥즈 화합의 날💜🖤", "m": "nh", "bd": false}, {"v": "VZE7ehczgWU", "t": "비둘기들의🕊️ 힐링 퍼레이드!🌸 봉준호의 취미 탐구👾 라이브 💙🩷❤️", "m": "ybe", "bd": false}, {"v": "_nvy5qRTGIU", "t": "플레이브 회식하자!🍽 소속사한테 100만 원 뜯기🤑 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "l6zykIFzJv8", "t": "사범님 집에 놀러가도 됩니까?🥋 정신통일! 성휘 태권도!👊 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "deIPnhyVgiY", "t": "아스테룸은 이제 괜찮다고옥~!🌈 칼리고와 5:1 운명의 결투🥊 💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "A7MXWavYrik", "t": "작곡즈...천재인 것 같아🎶Caligo Pt.2 🎛️프로듀싱 비하인드💙💜❤️", "m": "yne", "bd": false}, {"v": "Rm5JIMPl2r8", "t": "플리랑 함께🦢 아스테룸 봄맞이🌸 Caligo Pt.2 📽️미니 쇼케이스💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}, {"v": "E7JNyTRt4WE", "t": "댄라즈는 🌟빛나는 존재야! 🚔Born Savage 🗃안무 비하인드 🩷🖤", "m": "bh", "bd": false}, {"v": "y1KuyYaGcW8", "t": "플레이브는 Born Savage!😈 Caligo Pt.2 🚨컴백 라이브💙💜🩷❤️🖤", "m": "ynbeh", "bd": false}], "hl": [{"v": "fsu8L3jCLvA", "t": "'Star Trace' PERFORMANCE LIVE🎤", "m": "ynbeh"}, {"v": "jWA9S5I3dO4", "t": "'HYPERDRIVE' COMEBACK 전곡 LIVE🎤", "m": "ynbeh"}, {"v": "JpaZTAa4WPw", "t": "'Caligo Pt.2' COMEBACK 그런 것 같아 LIVE🎤", "m": "ynbeh"}, {"v": "uN0LnpoWjtk", "t": "'Caligo Pt.2' COMEBACK Lunar Hearts LIVE🎤", "m": "ynbeh"}, {"v": "lbwpHmC-e80", "t": "'Caligo Pt.2' COMEBACK  Born Savage LIVE🎤", "m": "ynbeh"}, {"v": "UTkgzcDR5nQ", "t": "'Caligo Pt.2' COMEBACK 흥흥흥 (feat. SOLE) LIVE🎤", "m": "ynbeh"}, {"v": "mddWOLtUHQs", "t": "'Caligo Pt.2' COMEBACK 꽃송이들의 퍼레이드 LIVE🎤", "m": "ynbeh"}, {"v": "OV7eKguommo", "t": "PLAVE 3RD ANNIVERSARY LIVE🎤", "m": "ynbeh"}, {"v": "AAnp3nN8QDk", "t": "‘PLBBUU’ COMEBACK BBUU! & 봉숭아 LIVE🎤", "m": "ynbeh"}, {"v": "AK1ZF7Ic8qk", "t": "'숨바꼭질 (Hide and Seek)' COMEBACK LIVE 🎤", "m": "ynbeh"}, {"v": "9QMOC1lNEG4", "t": "피구 꺾고 족구 꺾고 진대까지 🌊🏖️ 플레이브의 첫 바다 여행 💙💜🩷❤️🖤", "m": "ynbeh"}, {"v": "njMmZhjJxvo", "t": "콘서트 한 달 전 💫 우당탕탕 안무 점검 시간 🎶👀", "m": "ynbeh"}, {"v": "7A6Ic48iWh4", "t": "이거 넣으면 나랑 사귀는 거다 ❣️ \"그래서 언제 넣을 건데?\" 🏀👀", "m": "ynbeh"}, {"v": "EFI0HV0mUls", "t": "Happy Bamby Day ❕🥳 밤비쇼가 끝나도 늘 플리 곁에 🩷", "m": "b"}, {"v": "LMSNzUS4FhQ", "t": "도파민 팡팡 ❕🍑 수장즈의 외계인디언포커 🔢", "m": "ynbeh"}, {"v": "zS1oSmAk6Is", "t": "뜨거운 코트를 가르며 🏃‍♂️💨 작곡즈의 농구 실력 검증 🏀🔍", "m": "ynbeh"}, {"v": "o5-9ulsDIik", "t": "PLAVE in Japan 🗼 일본 출장 비하인드 대방출 ✈️🧳", "m": "ynbeh"}, {"v": "3NCaccyuaDw", "t": "플리의 두 번째 생일 🎂🥳 서로가 서로의 최애인 이유 💞", "m": "ynbeh"}, {"v": "7zebdXH1K9Q", "t": "플레이브 일본 데뷔 ❕🎉 ＜카쿠렌보＞ 비하인드 토크 👀🗯️", "m": "ynbeh"}, {"v": "tGdMdNRw80o", "t": "떡 돌리러 왔습니다 🤲 플레이브 NEW 대기실 공개 🚪🎉", "m": "ynbeh"}, {"v": "PGARIJUNmmc", "t": "「かくれんぼ」JP DEBUT 전곡 LIVE🎤", "m": "ynbeh"}, {"v": "JZQCxPQ2Mqk", "t": "오늘 하루는 가나디 모드 ❕ 은호의 생일 파티 라이브 🎂🎉", "m": "e"}, {"v": "IzyffZZkUMM", "t": "밤비 은호 하민이의 수박 게임 리턴즈 🍉🕹️", "m": "beh"}, {"v": "jAm4LLW6oOU", "t": "최후의 1인은 과연 누구 ❔👀 도전  ❕  아스테룸 골든벨 🔔", "m": "ynbeh"}], "lassgo": [{"v": "8DkKbA1l8SI", "t": "EP.38 | 아스테룸에서 테라까지 🌏💫 테라마블 🎲"}, {"v": "YV1q1HLyByI", "t": "EP.37 | 생일자 우대 콘텐츠 🥳🎂 한노아 2025 💜✨ #2"}, {"v": "m_gX9eiOO2w", "t": "EP.36 | 생일자 우대 콘텐츠 🥳🎂 한노아 2025 💜✨ #1"}, {"v": "x6BtFHztMfQ", "t": "EP.35 | 음악이란 무엇인가? 👑🎶 아스테룸 뮤직 심포지엄 ⛲ #2"}, {"v": "bjBuzurop7U", "t": "EP.34 | 음악이란 무엇인가? 👑🎶 아스테룸 뮤직 심포지엄 ⛲ #1"}, {"v": "paBOnwV-YuY", "t": "EP.33 | 2025 새해맞이 ☀️ 시작이 반이다 📈🤩 #3"}, {"v": "tWSHDO0hF0Y", "t": "EP.32 | 2025 새해맞이 ☀️ 시작이 반이다 📈🤩 #2"}, {"v": "F5qUdRa-Guw", "t": "EP.31 | 2025 새해맞이 ☀️ 시작이 반이다 📈🤩 #1"}, {"v": "9Q70d_kZWdo", "t": "EP.30 | 메리 플리스마스 🎄✨ 산타도 크리스마스 선물이 필요해 🎅🎁 #2"}, {"v": "6m9Sh7P_G58", "t": "EP.29 | 메리 플리스마스 🎄✨ 산타도 크리스마스 선물이 필요해 🎅🎁 #1"}], "stage": [{"v": "9NfORTJF894", "t": "[#MMA2026] PLAVE - Watch Me Woo! + Star Trace + Born Savage (4K) | #PLAVE #플레이브 #20261115"}, {"v": "hxYPZpPZJ7o", "t": "'단독 공개/4K' PLAVE - Star Trace #엠카운트다운 EP.949 | Mnet 261015 방송"}, {"v": "deCRAn1NTuo", "t": "[MPD직캠] 플레이브 직캠 8K 'Star Trace' (PLAVE FanCam) | @MCOUNTDOWN_2026.10.15"}, {"v": "52aEEIAFxh0", "t": "[V+음악중심] PLAVE(플레이브) 2025.ZIP🎬ㅣDash부터 BBUU!까지"}, {"v": "Zzc9Ib9VInQ", "t": "[V+음악중심] PLAVE(플레이브) 2024 무대 모음.ZIP🎬ㅣWAY 4 LUV부터 버추얼 아이돌까지"}, {"v": "Otp_o16qmuw", "t": "[VLF] PLAVE(플레이브) - Dash | MBC 버추얼 라이브 페스티벌 with CoupangPlay"}, {"v": "29aGwMfOkmM", "t": "[VLF] PLAVE(플레이브) - 숨바꼭질(Hide and Seek) | MBC 버추얼 라이브 페스티벌 with CoupangPlay"}, {"v": "-8q9VkwxyOo", "t": "PLAVE(플레이브) '안녕이란 말 대신' (원곡 : RAIN) | 2026 Weverse Con Festival"}, {"v": "ogMDNdBILx8", "t": "PLAVE(플레이브) 'Born Savage' | 2026 Weverse Con Festival"}, {"v": "3zvHS4-C4uo", "t": "PLAVE (플레이브) - Born Savage | Show! MusicCore | MBC260425방송"}, {"v": "jzF16MqTIPk", "t": "'최초 공개/4K' PLAVE(플레이브) - Born Savage #엠카운트다운 EP.924 | Mnet 260416 방송"}, {"v": "FJ8NDGtIsE0", "t": "[#FullZIPcam📂] PLAVE Full Fancam Collection | From 기다릴게 to Born Savage | Show! MusicCore"}, {"v": "MsIfeqMfOpA", "t": "[#직캠보고서🔍] #PLAVE #플레이브 자! 사녹 현장 최초공개 라쓰고합니다🩵음중 사전녹화 비하인드⏯️(ENG/JPN SUB)"}, {"v": "8qu9_pxCs_c", "t": "[2025 MBC 가요대제전] PLAVE (플레이브) - BBUU! + Dash, MBC 251231 방송"}, {"v": "xtJ31uKEugw", "t": "[#MMA2025] PLAVE - Dash + BBUU! (4K) | #PLAVE #플레이브 #20251220"}, {"v": "M8QCOjsxsl4", "t": "PLAVE (플레이브).zip 📂 기다릴게부터 BBUU!까지 | Show! MusicCore"}, {"v": "KNy8Ws7nBBM", "t": "PLAVE(플레이브) 'Island + Chroma Drift' l 2025 PLAVE Asia Tour [DASH: Quantum Leap] in Seoul"}, {"v": "O3ij62WO3Ro", "t": "PLAVE 'かくれんぼ (Hide and Seek)' | PLAVE JP 1st Single Showcase"}, {"v": "bxzmNOFqUW0", "t": "PLAVE(플레이브) Highlight Clip | PLAVE FAN CONCERT 'Hello, Asterum!' ENCORE - MUSIC AWARDS JAPAN 2025"}, {"v": "bYE5o5w2rMk", "t": "(SUB) PLAVE(플레이브) 'WEIBO ACG WORLD' Stage Video"}, {"v": "N5tGU-Lt_do", "t": "예준 'On The Ground' (원곡 : ROSÉ) | PLAVE FAN CONCERT 'Hello, Asterum!' ENCORE"}, {"v": "RLosnREjB-Q", "t": "PLAVE - PLAVE WAVE FESTIVAL【YouTube Music Weekend 12.0】"}], "fancam": {"h": "jJNQPqYI7VM", "e": "ou1xXh5j_Lw", "y": "iwPyIRmk1-s", "b": "FWJtX_yjKnE", "n": "_JkW0EuRBVQ"}, "pop": [{"v": "TBmE7m0yEwY", "n": 1748, "t": "Star Trace M/V"}, {"v": "c_yCRwh97M8", "n": 1641, "t": "여섯 번째 여름 M/V"}, {"v": "EYG4ROejmyI", "n": 1635, "t": "Pump Up The Volume! M/V"}, {"v": "FxB6_qaqHlY", "n": 1613, "t": "WAY 4 LUV M/V"}, {"v": "8L001YT4k6k", "n": 1589, "t": "BBUU! M/V"}, {"v": "K-F7906Jq9U", "n": 1580, "t": "흥흥흥 (feat. SOLE) Special Video"}, {"v": "cFm8fTRW_so", "n": 1442, "t": "기다릴게 M/V"}, {"v": "b3GoZMfHJT4", "n": 1396, "t": "Dash M/V"}, {"v": "5eCFXT6Gnio", "n": 1379, "t": "かくれんぼ M/V"}, {"v": "jDQ4-C4AHmA", "n": 1175, "t": "노아 커버 ベテルギウス"}, {"v": "XukB7ZG8CDQ", "n": 1170, "t": "Born Savage M/V"}, {"v": "Dss64cWKtqA", "n": 967, "t": "숨바꼭질 M/V (Performance)"}, {"v": "KCT3ZagR9-M", "n": 956, "t": "Merry PLLIstmas Special Video"}, {"v": "8DrQDURiYeQ", "n": 899, "t": "플레이브 커버 예뻤어"}, {"v": "Q_TzqcWKz00", "n": 896, "t": "왜요 왜요 왜? Lyric Video"}, {"v": "u1Wp2coFDB4", "n": 757, "t": "노아 & 하민 커버 Love me or Leave me"}, {"v": "YXCYFujG2iU", "n": 648, "t": "Star Trace M/V (Performance)"}, {"v": "F9CzzZfpOlI", "n": 645, "t": "노아 커버 Sugarcoat"}, {"v": "4deMcO_LtrQ", "n": 597, "t": "Island Special Video"}, {"v": "aAdWQr8VOFk", "n": 590, "t": "예준 & 은호 커버 미안해 미워해 사랑해"}]};
+const $=s=>document.querySelector(s);
+const yt=v=>`https://www.youtube.com/watch?v=${v}`;
+const M=[
+ {k:'y',id:'yejun',n:'예준',en:'YEJUN',real:'남예준',bd:'2001.09.12',m:9,d:12,yr:2001,pos:'리더 · 메인보컬',h:183,mbti:'ISTJ',ani:'돌고래',c:'#5b8cff',
+  nick:['남리더','돌고래','범고래','물만두'],role:['작사','작곡','프로듀싱','기타'],
+  q:'단단한 목소리로 중심을 잡는 리더. 노아·은호와 함께 플레이브의 곡을 만들어요.',
+  lore:'웹툰 「오늘, 진료합니다」의 주인공에서 태어났어요.',abil:'입을 열면 동그라미와 하트 모양 물방울이 나와요. 시대마다 모양이 바뀌어 Lowkey 때는 다면체 물방울이 되었어요.',
+  solo:'Close to You',soloD:'라라랜드 같은 감성의 무대',mm:'meymu',mmn:'몌무 MEYMU',sanrio:'시나모롤'},
+ {k:'n',id:'noah',n:'노아',en:'NOAH',real:'한노아',bd:'2001.02.10',m:2,d:10,yr:2001,pos:'메인보컬',h:179,mbti:'ISFJ',ani:'알파카',c:'#a98bff',
+  nick:['공주','스포요정','헬창','개그맨'],role:['작사','작곡','프로듀싱','랩'],
+  q:'맑은 고음의 메인보컬이자 멤버들을 웃기는 분위기 메이커.',
+  lore:'웹툰 「달의 심장」에서 온 마법사. 해와 달의 혼혈로 그림자를 다루고 \'달의 심장\' 브로치를 써요.',abil:'웃으면 얼굴에 반짝이가, 윙크하면 작은 하트가 나타나요.',
+  solo:'Good Boy Gone Bad',soloD:'관에서 일어나는 뱀파이어 콘셉트',mm:'moi',mmn:'뫄 MOI',sanrio:'폼폼푸린'},
+ {k:'b',id:'bamby',n:'밤비',en:'BAMBY',real:'채봉구',bd:'2002.07.15',m:7,d:15,yr:2002,pos:'메인댄서 · 보컬',h:174,mbti:'INTJ',ani:'사슴',c:'#ff7fb8',
+  nick:['채봉구','말티즈','핑크 꼬맹이'],role:['안무','고음','보컬'],
+  q:'하민과 함께 안무를 짜는 메인댄서. 시원한 고음도 맡아요.',
+  lore:'웹툰 「크로마 드리프트」 속 마라카야 중앙수사국의 베테랑 형사. 총을 써요.',abil:'두 눈을 꼭 감으면 얼굴 주위에 꽃이 피어나요.',
+  solo:'Sherlock',soloD:'무대 하나를 홀로 꽉 채운 셜록',mm:'miimu',mmn:'미므 MIIMU',sanrio:'마이멜로디'},
+ {k:'e',id:'eunho',n:'은호',en:'EUNHO',real:'도은호',bd:'2003.05.24',m:5,d:24,yr:2003,pos:'메인래퍼 · 보컬',h:184,mbti:'ENTP',ani:'늑대',c:'#ff6168',
+  nick:['실버호','도우너','두은호'],role:['작사','작곡','프로듀싱','랩'],
+  q:'랩과 곡 작업을 함께 맡는 메인래퍼. 영어와 일본어도 해요.',
+  lore:'「크로마 드리프트」 속 중앙수사국 신입 형사이자 불을 다루는 강화인간. 칼리고의 수장 테리는 그 웹툰 속 친구예요.',abil:'주먹을 쥐었다 펴면 손바닥에서 불꽃이, 눈을 가늘게 뜨면 눈동자가 빛나요.',
+  solo:'Taste',soloD:'욕조에서 등장한 관능적인 댄스 브레이크',mm:'muhmo',mmn:'므모 MUHMO',sanrio:'쿠로미'},
+ {k:'h',id:'hamin',n:'하민',en:'HAMIN',real:'유하민',bd:'11.01',m:11,d:1,yr:null,pos:'메인댄서 · 리드래퍼 · 막내',h:185,mbti:'INFJ',ani:'검은 고양이',c:'#cfd2e6',
+  nick:['비타민','함냥이'],role:['안무','랩','성대모사'],
+  q:'태권도 검은띠의 막내 메인댄서. 밤비와 함께 안무를 만들어요.',
+  lore:'웹툰이 아니라 컴퓨터에서 스스로 태어났어요. 인간과 소통할 수 있는 유일한 소년이자 데이터화 능력으로 아스테룸을 만든 주인공.',abil:'입을 열거나 생각할 때 이진수가 떠올라요. 다른 멤버의 능력을 가져올 수 있는 유일한 멤버예요.',
+  solo:'Spider',soloD:'거미줄을 그리는 포인트 안무',mm:'meowmi',mmn:'먀미 MEOWMI',sanrio:'포차코'}
+];
+const MK=Object.fromEntries(M.map(m=>[m.k,m]));
+const ER=[['asterum','ASTERUM','2023'],['shape','The Shape of Things to Come','2023'],['w4l','ASTERUM : 134-1','2024'],['pump','Pump Up The Volume!','2024'],['caligo1','Caligo Pt.1','2025'],['hidejp','かくれんぼ','2025'],['plbbuu','PLBBUU','2025'],['caligo2','Caligo Pt.2','2026'],['hyper','HYPERDRIVE','2026']];
+const MMM=[['meymu','몌무','MEYMU','y','예의 바르고 감성적인 수집가. 겁이 많지만 정의로우며 소리에 민감해요.','예가박스 화면 속'],['moi','뫄','MOI','n','잠이 많고, 옷과 액세서리로 다른 므메미무를 꾸며요. 야매 마법을 연습 중.','아스테룸 정글의 고대 사원 근처'],['miimu','미므','MIIMU','b','자존심이 세지만 칭찬에 약해요. 밤마다 나갔다 꼬질꼬질해져서 돌아와요.','아스테룸 오락실의 8비트 게임 속'],['muhmo','므모','MUHMO','e','가장 활발한 장난꾸러기. 신호 교란과 글리치를 즐겨요.','아스테룸 설산'],['meowmi','먀미','MEOWMI','h','조용하고 호기심이 많아 혼잣말을 자주 해요. 가장 먼저 도착해 첫째 대우를 원해요.','아스테룸 사막']];
+const U=[
+ ['맏형즈','yn','동갑 01년생. 노래로 친해진 보컬의 중심.'],['노부부즈','yn','노부부 콘셉트. LASSGO PLAVE EP.15 케미왕 게임 1등.'],['노파민즈','yn','예준이 직접 제안한 조합 이름.'],['맛탕즈','yn','두 맏형의 또 다른 별칭.'],
+ ['베리즈','yb','블루베리와 스트로베리. 엉뚱하고 귀여운 조합.'],['쫄보즈','yb','공포게임에서 함께 겁먹는 모습에서 시작.'],
+ ['댕댕즈','ye','주인과 대형견 같던 초기 케미. 듀엣 커버도 여러 곡.'],['먹짱즈','ye','먹는 것에 진심인 두 사람.'],['꾸꾸즈','ye','버블 닉네임 내꾸·너꾸에서 유래.'],['인소즈','ye','인터넷 소설 같은 대사를 주고받아서.'],['사위즈','ye','춤 서열 4위 결정전. 2024 리벤지 매치 끝에 은호가 공식 4위.'],
+ ['예라인','yh','예준의 직속 라인. 하민이 예준 첫인상에 반해 가입.'],['깨붙즈','yh','깨졌다 붙었다를 반복하는 관계.'],
+ ['쁜라인','nb','예쁜 라인. 노아 앞에서는 밤비가 차분해져요.'],['단신즈','nb','키 큰 멤버들 사이에서 상대적으로 작은 두 사람.'],
+ ['노라인','ne','가장 오래된 라인. 개그 코드가 잘 맞아요.'],['헬스즈','ne','헬스에 진심인 두 사람.'],
+ ['냥냥즈','nh','치즈냥이와 깜냥이.'],['파국즈','nh','MBTI 궁합이 파국으로 나와 생긴 장난스러운 혐관.'],
+ ['야타즈','be','기다릴게 MV에서 은호가 밤비를 오토바이에 태운 장면에서. HYPERDRIVE 레이싱 팀 이름이 되기도 했어요.'],
+ ['댄라즈','bh','댄스와 안무 창작 담당.'],['초딩즈','bh','서로를 귀여워하는 두 사람.'],
+ ['댕냥즈','eh','늑대와 고양이의 힐링 조합.'],['막내즈','eh','막내와 바로 위 형.'],['래퍼즈','eh','랩 담당. 은호는 욕을 묵음 처리, 하민은 시원하게.'],['문짝즈','eh','그룹에서 가장 키가 큰 두 사람.'],['안아즈','eh','은호가 하민에게 자주 안겨서.'],['도크루','eh','도라인에서 예라인 소속 크루로.'],['하하호호','eh','하민과 은호의 이름에서 따온 팀 이름.'],
+ ['예노밤','ynb','맏형들 사이에서 밤비가 귀여움받는 조합.'],['수장즈','ynb','예라인·노라인·밤라인 세 라인의 수장.'],
+ ['작곡즈','yne','작곡과 프로듀싱 담당. 플레이브 노래의 뼈대.'],['노예라인','yne','은호의 라인 진상규명 이후 생긴 라인.'],
+ ['예노하','ynh','노아 지각에 대한 예준·하민의 반응 차이가 포인트.'],
+ ['봉준호','ybe','봉구(밤비)·예준·은호. 2024년 라디오에서 언급된 팀명.'],['예밤은','ybe','야타즈의 다툼을 예준이 즐기는 조합.'],
+ ['예밤하','ybh','돌고래의 노래교실 콘텐츠로 유명.'],['밤냥갱','ybh','2024년 방송에서 직접 언급된 조합 이름.'],
+ ['예은하','yeh','중국어·영어·일본어 담당.'],['노은밤','nbe','노래방 콘텐츠에서 나온 이름.'],['노밤하','nbh','댄스 챌린지를 자주 해요.'],['노은하','neh','운동 방송이 많은 조합.'],['동생즈','beh','동갑 맏형즈와 구분되는 동생 셋.'],
+ ['플레이브','ynbeh','다섯 명 모두. Play와 Rêve(꿈)를 합친 이름.']
+];
+const has=(u,k)=>u[1].includes(k);
+const dots=s=>'<span class="dots">'+[...s].map(k=>`<i style="--c:${MK[k].c}" title="${MK[k].n}"></i>`).join('')+'</span>';
+const who=s=>s==='ynbeh'?'플레이브':[...s].map(k=>MK[k].n).join('·');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
+const nextDate=(m,d)=>{const t=today();let x=new Date(t.getFullYear(),m-1,d);if(x<t)x=new Date(t.getFullYear()+1,m-1,d);return x};
+const days=x=>Math.round((x-today())/864e5);
+const vcard=(v,t,sub,badge,rank)=>`<a href="${yt(v)}"><div class="th"><img src="img/yt/${v}.jpg" alt="" loading="lazy">${rank?`<em>${rank}</em>`:''}${badge?`<span>${badge}</span>`:''}</div><b>${esc(t)}</b>${sub?`<small>${sub}</small>`:''}</a>`;
+
+/* 서사 */
+const SAGA=[
+ ['2022.09.15','첫 공개','약 30명','유튜브와 트위치 라이브로 처음 인사했을 때 시청자는 약 30명. 그중 열 명은 회사 직원이었고, 직원들이 채팅창을 채우기도 했어요. 데뷔 무렵에도 시청자는 100명 정도였어요.'],
+ ['2022.10.21','홍대 버스킹','거리에서','연습생 예준과 노아가 홍대 앞 거리 화면 속에서 노래했어요. 지나가던 사람들 앞에서 노래하던 그날을, 멤버들은 4년 뒤 스타디움에서 다시 떠올려요.'],
+ ['2023.03.12','데뷔 「기다릴게」','첫 확신','곡을 주겠다는 작곡가가 없어 데뷔곡을 멤버들이 직접 만들었어요. 음악중심 데뷔 무대를 본 대표는 그때 처음 가능성을 확신했다고 해요.'],
+ ['2023.08 → 2026.10','초동의 계단','20만 → 132만','미니 1집 초동 20만 장, 미니 2집 56만 장, Caligo Pt.1로 버추얼 아이돌 최초 초동 밀리언셀러. 그리고 HYPERDRIVE 132만 장.'],
+ ['2024.03','지상파 1위','버추얼 최초','「WAY 4 LUV」로 음악중심 1위. 첫 팝업에는 약 10만 명, 첫 팬콘 선예매는 동시 접속 7만 명에 10분 만에 매진됐어요.'],
+ ['2025.11.21','고척스카이돔','53만 트래픽','버추얼 아이돌 최초 고척돔 입성. 선예매 오픈 때 약 53만 회 트래픽이 몰렸고, 이틀간 3만 7천 명이 함께했어요.'],
+ ['2026.09.12','인천문학경기장','첫 스타디움','첫 월드투어 첫날, 멤버들이 플리에게 큰절을 했어요.']
+];
+$('#saga').innerHTML=SAGA.map(s=>`<article><i></i><div><time>${s[0]}</time><h3>${s[1]}</h3><p class="num">${s[2]}</p><p>${s[3]}</p></div></article>`).join('');
+
+/* home */
+$('#hpics').innerHTML=['noah','bamby','yejun','eunho','hamin'].map(id=>`<img src="img/e-asterum-${id}.jpg" alt="">`).join('');
+const enc=new Date(2027,0,22);
+$('#stats').innerHTML=[['약 30명','첫 라이브 시청자'],['3만 7천','고척돔 이틀 관객'],['#31','빌보드 200 최고 순위'],['132만','HYPERDRIVE 초동'],['D-'+days(enc),'고척 앙코르까지']].map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+$('#news').innerHTML=[
+ ['2027.01.22–24','월드투어 앙코르','D-'+days(enc),'고척스카이돔에서 사흘. KEEP IT MANIC 마지막 공연이에요.'],
+ ['2026.11.30','PLAVE × RIIZE 「Lowkey」','NEW','라이즈와 함께한 협업 곡. 므메미무 Lowkey 버전 테마도 나왔어요.'],
+ ['2026.10.12','HYPERDRIVE','#31','다섯 번째 미니앨범. 첫 EDM 타이틀 「Star Trace」로 빌보드 200 31위.'],
+ ['2026.11.14','패서디나 공연','8개 도시','월드투어 해외 마지막 도시, 미국 패서디나 시빅 오디토리엄.']
+].map(n=>`<article class="card"><small>${n[0]}</small><h3>${n[1]}</h3><p class="big">${n[2]}</p><p>${n[3]}</p></article>`).join('');
+
+/* 최근 소식 */
+const RN=[
+ ['2026.12.15','월드투어 비하인드 #4','콘텐츠','KEEP IT MANIC 비하인드가 11월 24일부터 매주 올라오고 있어요.','QhOzFOcjuKI'],
+ ['2026.12.14','PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」','콘텐츠','멤버들이 예고 없이 깜짝 선물처럼 올리는 새 콘텐츠 PL:SENT(플레젠트). 첫 회는 플리 투표로 뽑는 MC 선발전이에요.','BaEyXEncerY'],
+ ['2026.12.14','휴식 끝, 활동 재개','소식','11월 23일부터 3주 동안 쉬면서 다음 앨범을 준비했어요. 쉬는 동안에도 멤버별 개인 라이브로 플리를 만났어요.',''],
+ ['2026.12.06','RE:PLAVE 시리즈 시작','콘텐츠','라이브 명장면을 다시 보는 클립 시리즈. 「두두앓이」, 「따따마우스」(12.13)가 올라왔어요.','kPBxsaVX8ek'],
+ ['2026.12.01','고척 앙코르 예매 오픈','공연','2027년 1월 22·23·24일 고척스카이돔 3회. 이번엔 사흘 연속이에요.',''],
+ ['2026.11.30','PLAVE × RIIZE 「Lowkey」','음악','라이즈와 함께한 첫 협업 싱글. MMA 2026에서 뮤직비디오 일부를 먼저 보여 줬어요.',''],
+ ['2026.11.14','월드투어 해외 일정 마무리','공연','인천에서 시작해 8개 도시를 돌고 미국 LA(패서디나)에서 마쳤어요.',''],
+ ['2026.11.08','「Star Trace」 퍼포먼스 버전 MV','콘텐츠','한 달 만에 조회수 648만. 원래 뮤직비디오는 1,700만 회를 넘었어요.','YXCYFujG2iU'],
+ ['2026.10.28','예준, 「별이 빛나는 밤에」 스페셜 DJ','소식','박효신과 함께 별밤 스페셜 DJ로 나섰어요.',''],
+ ['2026.10.22','「The Answer Is Yes」 스페셜 비디오','콘텐츠','수록곡을 위한 특별 영상. 조회수 94만.','ll-Uefui-SI'],
+ ['2026.10.20','HYPERDRIVE 초동 132만 장','기록','Caligo Pt.2(125만)를 넘은 자체 최고 기록. 발매 직후 멜론 차트 1~5위를 모두 차지했어요.',''],
+ ['2026.09.03','「Flame (feat. milet)」','음악','플레이브가 작곡하고 일본 싱어송라이터 milet이 작사한 첫 정식 컬래버 싱글.','pOmJ65UnPEY'],
+ ['2026.08.24','TIMA 해외 인기 무대상 · 유니세프 캠페인','소식','"모든 영광은 플리에게." 같은 날 유니세프 나눔 캠페인 참여 소식도 전했어요.',''],
+ ['2026.05.08','「DASH: Quantum Leap」 극장 개봉','공연','첫 아시아투어 공연이 영화로 극장에 걸렸어요.',''],
+ ['2026.04.21','Caligo Pt.2 초동 125만 장','기록','그리고 4월 29일, 빌보드 200 145위로 버추얼 그룹 첫 진입.',''],
+ ['2025.12.20','MMA 2025 2관왕','기록','TOP10과 밀리언스 TOP10. 이틀 전엔 「BBUU!」가 빌보드코리아 핫100 1위에 올랐어요.',''],
+ ['2025.11.17','PLBBUU 초동 109만 장','기록','역대 남자 그룹 싱글 초동 2위, BTS 다음 기록이에요.','']
+];
+const TC={기록:'#ffe08a',콘텐츠:'#c9b8ff',공연:'#ff8a90',음악:'#9fd0ff',소식:'#bfe8c9'};
+$('#rn').innerHTML=RN.map(r=>`<article><time>${r[0]}</time><div><b>${esc(r[1])}<span class="tg" style="--tc:${TC[r[2]]}">${r[2]}</span></b><p>${esc(r[3])}</p></div>${r[4]?`<a class="th" href="${yt(r[4])}" aria-label="${esc(r[1])} 영상"><img src="img/yt/${r[4]}.jpg" alt="" loading="lazy"></a>`:'<span></span>'}</article>`).join('');
+
+const T=[
+ ['2022','09.15','서사','유튜브·트위치 라이브로 첫 공개, 시청자 약 30명(직원 10명 포함)'],['2022','10.21','서사','연습생 예준·노아의 홍대 거리 버스킹'],
+ ['2023','03.12','음반','싱글 1집 ASTERUM 「기다릴게」로 데뷔'],['2023','05.25','음반','디지털 싱글 「왜요 왜요 왜?」'],['2023','08.24','음반','미니 1집 The Shape of Things to Come 「여섯 번째 여름」, 초동 20만 장'],['2023','12.12','음반','디지털 싱글 Merry PLLIstmas'],
+ ['2024','02.26','음반','미니 2집 ASTERUM : 134-1 「WAY 4 LUV」, 초동 56만 장'],['2024','03','서사','「WAY 4 LUV」 음악중심 1위, 버추얼 아이돌 최초 지상파 1위'],['2024','03','공연','데뷔 1주년 팝업(더현대 서울), 약 10만 명 방문'],['2024','04.13','공연','첫 팬콘서트 Hello, Asterum! 올림픽홀'],['2024','08.20','음반','디지털 싱글 Pump Up The Volume!, 라이브에서 즉석으로 만든 멜로디로 시작'],['2024','08','서사','「Pump Up The Volume!」 멜론 TOP100 1위'],['2024','10.05','공연','Hello, Asterum! 앙코르 잠실실내체육관'],['2024','11.22','공연','MAMA 어워즈 오사카, 이영지와 「Small Girl」 컬래버 무대'],
+ ['2025','02.03','음반','미니 3집 Caligo Pt.1 「Dash」, 초동 100만 장 돌파'],['2025','03.07','공연','2주년 팝업 Happy Plave Day'],['2025','06.16','음반','일본 데뷔 싱글 「かくれんぼ」, 오리콘 1위'],['2025','08.15','공연','첫 아시아투어 DASH: Quantum Leap, KSPO DOME'],['2025','09.15','음반','디지털 싱글 「숨바꼭질」'],['2025','11.10','음반','싱글 2집 PLBBUU 「BBUU!」, 산리오캐릭터즈 협업'],['2025','11.21','서사','버추얼 아이돌 최초 고척스카이돔'],
+ ['2026','03.12','공연','3주년 라이브, 전국 CGV 41개관 라이브 뷰잉'],['2026','04.13','음반','미니 4집 Caligo Pt.2 「Born Savage」, 빌보드 200 첫 진입'],['2026','08.21','공연','유튜브 뮤직 위크엔드 12.0 헤드라이너'],['2026','09.03','서사','일본 싱글 「Flame (feat. milet)」'],['2026','09.12','서사','첫 월드투어 KEEP IT MANIC, 인천문학경기장 첫 스타디움'],['2026','10.12','음반','미니 5집 HYPERDRIVE 「Star Trace」, 빌보드 200 31위'],['2026','11.30','음반','PLAVE × RIIZE 「Lowkey」'],
+ ['2027','01.22','공연','월드투어 앙코르, 고척스카이돔 사흘']
+];
+let tf='전체';
+const drawTL=()=>{
+ $('#tlf').innerHTML=['전체','서사','음반','공연'].map(f=>`<button type="button" aria-pressed="${f===tf}" data-f="${f}">${f}</button>`).join('');
+ $('#tl').innerHTML=[...new Set(T.map(t=>t[0]))].map(y=>{const r=T.filter(t=>t[0]===y&&(tf==='전체'||t[2]===tf));return r.length?`<div class="yr"><h3>${y}</h3><ul>${r.map(t=>`<li class="${t[2]==='서사'?'saga-row':''}"><time>${y}.${t[1]}</time><span><span class="pill ${t[2]}">${t[2]}</span>${t[3]}</span></li>`).join('')}</ul></div>`:''}).join('');
+};
+$('#tlf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tf=b.dataset.f;drawTL()}});
+drawTL();
+
+/* world */
+$('#orbs').innerHTML=[['Caelum','카엘룸','#7a6cff','테라에서 창작된 캐릭터가 사랑을 받으면 생명을 얻는 곳. 잊히면 다시 큐브로 돌아가요.'],['Asterum','아스테룸','#9fd0ff','하민의 데이터화 능력으로 개발자와 소통해 만든 중간계. 균열을 통해 테라의 플리와 이어져요.'],['Terra','테라','#7fe0c0','지구. 플레이브를 사랑하는 플리가 사는 곳.']].map(o=>`<article class="card orb" style="--c:${o[2]}"><div class="ball"></div><small>${o[1]}</small><h3>${o[0]}</h3><p>${o[3]}</p></article>`).join('');
+const CH=[
+ {id:'asterum',no:'Chapter 1 · Prologue',t:'ASTERUM',d:'2023.03.12',ty:'싱글 1집',c:'#9fd0ff',cv:'c-asterum',tr:['기다릴게','그 외 2곡'],ti:[0],mv:'cFm8fTRW_so',st:['카엘룸에서 태어난 다섯 소년이 <b>아스테룸</b>으로 건너오는 여정의 시작이에요. 「기다릴게」 뮤직비디오에 그 길이 담겨 있어요.','제목처럼, 아직 만나지 못한 테라의 누군가를 기다리는 데서 플레이브 세계관이 시작돼요.'],rec:'공식 홈페이지: 음악과 세계관의 시작을 알린 앨범',strip:'asterum'},
+ {id:'why',no:'Interlude',t:'왜요 왜요 왜?',d:'2023.05.25',ty:'디지털 싱글',c:'#ffd27f',cv:null,wide:'g-why',tr:['왜요 왜요 왜?'],ti:[0],mv:'Q_TzqcWKz00',st:['후렴이 한번 들으면 안 빠져요. 세계관 얘기 사이에 잠깐 쉬어 가는 곡이에요.']},
+ {id:'shape',no:'Chapter 2',t:'ASTERUM : The Shape of Things to Come',d:'2023.08.24',ty:'미니 1집',c:'#8fe3a8',cv:'c-shape',tr:['여섯 번째 여름','Dear. PLLI','외계어 송 DEMO (CD 전용)','외 2곡'],ti:[0],mv:'c_yCRwh97M8',st:['「여섯 번째 여름」은 <b>밤비의 꿈속</b>에서 펼쳐지는 평행우주예요. 만약 다섯 명이 테라에서 태어난 평범한 소년들이었다면 어땠을까.','초록 들판에서 찍은 콘셉트 사진이 바로 그 꿈속 풍경이에요. 장르가 다 다른 다섯 곡이 실렸어요.'],rec:'초동 20만 장',strip:'shape'},
+ {id:'merry',no:'Interlude',t:'Merry PLLIstmas',d:'2023.12.12',ty:'디지털 싱글',c:'#ff8a8a',cv:'c-merry',wide:'g-merry',tr:['Merry PLLIstmas'],ti:[0],mv:'KCT3ZagR9-M',st:['플리와 함께하는 크리스마스를 노래한 플레이브의 첫 시즌 송이에요.']},
+ {id:'w4l',no:'Chapter 3 · Finale of the trilogy',t:'ASTERUM : 134-1',d:'2024.02.26',ty:'미니 2집',c:'#ffb38a',cv:'c-w4l',tr:['WAY 4 LUV','우리 영화','버추얼 아이돌','Watch Me Woo!','Pixel world','외 1곡'],ti:[0],mv:'FxB6_qaqHlY',st:['아스테룸 3부작의 마지막. 「WAY 4 LUV」 뮤직비디오에서 멤버들은 <b>플리의 사랑을 상징하는 하트</b>를 따라 테라를 향해 가요. 영상 끝에는 크레이터가 나타나요.','3부작을 관통하는 주제는 <b>사랑</b>. 기다리고(기다릴게), 꿈꾸고(여섯 번째 여름), 마침내 사랑을 따라 길을 나서는 이야기예요.'],rec:'버추얼 아이돌 최초 지상파 음악방송 1위 · 초동 56만 장',strip:'w4l'},
+ {id:'pump',no:'Interlude',t:'Pump Up The Volume!',d:'2024.08.20',ty:'디지털 싱글',c:'#ff9b4a',cv:'c-pump',wide:'g-pump',tr:['Pump Up The Volume!'],ti:[0],mv:'EYG4ROejmyI',st:['<b>라이브 방송에서 즉석으로 만든 멜로디</b>에서 출발한 곡. 플리와 함께 만든 노래가 밴드 사운드로 완성됐어요.'],rec:'멜론 TOP100 1위',strip:'pump'},
+ {id:'caligo1',no:'Chapter 4 · The war begins',t:'Caligo Pt.1',d:'2025.02.03',ty:'미니 3집',c:'#b07cff',cv:'c-caligo1',tr:['Dash','RIZZ','Island','Chroma Drift','외 1곡'],ti:[0],mv:'b3GoZMfHJT4',st:['새로운 챕터의 적, <b>칼리고(Caligo)</b>가 등장해요. 카엘룸이 사라진 캐릭터들을 되살려 만든 자아 없는 군대로, 개발자의 아스테룸 접속을 방해해 왔어요.','「Dash」 뮤직비디오는 칼리고가 아스테룸을 공격하는 이야기. 티저에는 아스테룸어로 "모든 것은 카엘룸의 뜻대로"라는 문구가 숨어 있었어요. 앨범 전체에 깔린 어두운 분위기는 기억나지 않는 먼 과거에서 와요.','「Chroma Drift」는 밤비와 은호가 나온 웹툰 제목이고, 「Island」는 플리에게 부르는 영어 피아노 발라드예요.'],rec:'버추얼 아이돌 최초 초동 밀리언셀러',strip:'caligo1'},
+ {id:'hidejp',no:'Side story · Japan',t:'かくれんぼ (Hide and Seek)',d:'2025.06.16',ty:'일본 싱글 1집',c:'#7fc8ff',cv:'c-hidejp',tr:['かくれんぼ','외 2곡'],ti:[0],mv:'5eCFXT6Gnio',st:['일본 프로듀서 UTA, 작사가 JUN과 함께 만든 첫 일본어 오리지널 곡. 9월 15일에는 한국어 버전 「숨바꼭질」이 나왔어요.'],rec:'오리콘 1위',strip:'hidejp'},
+ {id:'plbbuu',no:'Side story',t:'PLBBUU',d:'2025.11.10',ty:'싱글 2집',c:'#ffa6d8',cv:'c-plbbuu',wide:'g-plbbuu',tr:['BBUU!','숨바꼭질','봉숭아'],ti:[0],mv:'8L001YT4k6k',st:['산리오캐릭터즈와 함께한 앨범. 예준은 시나모롤, 노아는 폼폼푸린, 밤비는 마이멜로디, 은호는 쿠로미, 하민은 포차코와 짝을 이뤘어요.','귀엽고 말랑한 곡 「BBUU!」는 11월 15일 음악중심에서 첫 무대를 가졌고, 일주일 뒤 고척돔 앙코르에서도 불렸어요.'],strip:'plbbuu'},
+ {id:'caligo2',no:'Chapter 5 · Born Savage',t:'Caligo Pt.2',d:'2026.04.13',ty:'미니 4집',c:'#ff5a64',cv:'c-caligo2',tr:['꽃송이들의 퍼레이드','흥흥흥 (feat. SOLE)','Born Savage','Lunar Hearts','그런 것 같아'],ti:[2],mv:'XukB7ZG8CDQ',st:['칼리고가 노리는 것이 <b>스타샤드</b>, 즉 아스테룸을 존재하게 하는 플리의 사랑이라는 사실이 드러나요. 칼리고의 수장은 은호의 웹툰 속 친구 <b>테리</b>, 전기를 다루는 강화인간이에요.','Pt.1이 먼 과거의 어둠을 다뤘다면, Pt.2에서는 지금의 자기 자신을 받아들이고 앞으로 가요. "처음부터 남달랐고, 잿더미 속에서도 불을 붙일 운명"이라는 「Born Savage」의 가사처럼.','2026년 4월 29일 라이브에서 "모든 것은 카엘룸의 뜻대로"라는 문구가 <b>"모든 것은 아스테룸의 뜻대로"</b>로 바뀌었어요. 같은 시기 라이브 「칼리고와 5:1 운명의 결투」도 열렸어요.'],rec:'빌보드 200 첫 진입 145위 · 첫 여성 피처링(SOLE)',strip:'caligo2',extra:'deIPnhyVgiY'},
+ {id:'hyper',no:'Chapter 6 · A new direction',t:'HYPERDRIVE',d:'2026.10.12',ty:'미니 5집',c:'#e8e8ff',cv:'c-hyper',tr:['꾼','푸른 하늘에 단비','Star Trace','The Answer Is Yes','Rewind'],ti:[2],mv:'TBmE7m0yEwY',st:['아스테룸 3부작, 칼리고 연작에 이은 <b>세 번째 챕터</b>. 그냥 빨리 달리는 게 아니라, 안 가 본 쪽으로 가 보는 이야기예요.','레이싱 콘셉트로 멤버들이 <b>YATAZ</b>와 <b>MADBAEZ</b> 두 팀으로 나뉘어 맞붙어요. 「Star Trace」는 아스테룸과 테라 사이의 사랑과 믿음에 대한 노래예요.','발매 전 웹 이벤트 \'Start Race\'에서 플리가 꾸민 배너가 컴백 라이브 배경에 걸렸고, 리듬 게임 \'Rhythm Race\'도 열렸어요.'],rec:'빌보드 200 31위 · 첫 EDM 댄스팝 타이틀',strip:'hyper'}
+];
+const nm={y:'yejun',n:'noah',b:'bamby',e:'eunho',h:'hamin'};
+$('#chf').innerHTML=CH.map((c,i)=>`<button type="button" data-ch="${c.id}"${c.no.startsWith('Inter')?' class="il"':''}}>${esc(c.t.replace('ASTERUM : ',''))}</button>`).join('');
+$('#chf').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showCh(b.dataset.ch)});
+$('#chapters').innerHTML=CH.map(c=>`<article class="ch" id="ch-${c.id}" style="--c:${c.c}"><div class="hd">${c.cv?`<img class="cover" src="img/${c.cv}.jpg" alt="${esc(c.t)} 앨범 재킷">`:`<img class="cover" src="img/${c.wide}.jpg" alt="${esc(c.t)} 단체 사진">`}<div><p class="no">${c.no}</p><h3>${esc(c.t)}</h3><p class="meta">${c.ty} · ${c.d}</p><div class="story">${c.st.map(p=>`<p>${p}</p>`).join('')}</div>${c.rec?`<p class="rec">${c.rec}</p>`:''}<ul class="tl">${c.tr.map((t,i)=>`<li class="${c.ti.includes(i)?'t':''}">${esc(t)}</li>`).join('')}</ul><div class="acts"><a href="${yt(c.mv)}">뮤직비디오</a>${c.extra?`<a href="${yt(c.extra)}">관련 라이브</a>`:''}</div></div></div>${c.strip?`<div class="strip">${['y','n','b','e','h'].map(k=>`<a href="#${nm[k]}"><img src="img/e-${c.strip}-${nm[k]}.jpg" alt="${MK[k].n} ${esc(c.t)} 콘셉트 사진" loading="lazy"><span>${MK[k].n}</span></a>`).join('')}</div>`:''}${c.wide&&c.cv?`<img class="wide" src="img/${c.wide}.jpg" alt="${esc(c.t)} 단체 사진" loading="lazy">`:''}</article>`).join('');
+const showCh=(id,go)=>{document.querySelectorAll('#chapters .ch').forEach(a=>a.hidden=a.id!=='ch-'+id);document.querySelectorAll('#chf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ch===id));const i=CH.findIndex(c=>c.id===id),p=CH[i-1],n=CH[i+1];$('#chnav').innerHTML=(p?`<button type="button" data-ch="${p.id}"><small>이전 이야기</small>‹ ${esc(p.t)}</button>`:'<span></span>')+(n?`<button type="button" class="nx" data-ch="${n.id}"><small>다음 이야기</small>${esc(n.t)} ›</button>`:'');const cb=document.querySelector(`#chf button[data-ch="${id}"]`),cf=$('#chf');if(cb&&cf.scrollWidth>cf.clientWidth)cf.scrollTo({left:cb.offsetLeft-cf.offsetLeft-cf.clientWidth/2+cb.offsetWidth/2,behavior:'smooth'});if(go)cf.scrollIntoView()};
+$('#chnav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showCh(b.dataset.ch,1)});
+showCh(CH[0].id);
+$('#mm').innerHTML=MMM.map(m=>`<article class="card" style="--c:${MK[m[3]].c}"><img src="img/mm-${m[0]}.webp" alt="${m[1]}"><h3>${m[1]} <span class="en" style="font-size:18px;color:var(--soft)">${m[2]}</span></h3><small>${MK[m[3]].n}의 므메미무</small><p>${m[4]}</p><p style="color:var(--dim);font-size:13px">처음 도착한 곳: ${m[5]}</p></article>`).join('');
+$('#abil').innerHTML=M.map(m=>`<article class="card" style="--c:${m.c}"><b style="color:${m.c}">${m.n}</b><p>${m.abil}</p></article>`).join('');
+
+/* members */
+$('#mgrid').innerHTML=M.map(m=>`<a class="mcard" href="#${m.id}" style="--c:${m.c}"><img src="img/m-${m.id}.webp" alt="${m.n} 공식 프로필"><div><b>${m.n}</b><small>${m.pos}</small></div></a>`).join('');
+const mxh=Math.max(...M.map(m=>m.h));
+const mpage=m=>{
+ const i=M.indexOf(m),pv=M[(i+4)%5],nx=M[(i+1)%5];
+ const mine=U.filter(u=>has(u,m.k)&&u[1].length<5);
+ const dd=days(nextDate(m.m,m.d));
+ const covs=VID.cover.filter(c=>c.m.includes(m.k)&&c.m!=='ynbeh');
+ const lives=VID.live.filter(l=>l.m.includes(m.k)&&l.m!=='ynbeh');
+ const fc=VID.fancam[m.k];
+ return `<header class="mhero" style="--c:${m.c}"><div class="w"><div style="padding-bottom:40px"><a class="back" href="#members">‹ 멤버 전체</a><p class="enn">${m.en}</p><h1>${m.n}</h1><p style="color:var(--soft);margin-top:8px">${m.pos} · ${m.ani}</p><p class="q">${m.q}</p><div class="facts">${[['본명',m.real],['생일',m.bd],['키',m.h+'cm'],['MBTI',m.mbti],['생일까지',dd===0?'오늘!':'D-'+dd]].map(f=>`<div class="card"><small>${f[0]}</small><b>${f[1]}</b></div>`).join('')}</div></div><img src="img/m-${m.id}.webp" alt="${m.n} 공식 프로필 사진"></div></header>
+ <section><div class="w">
+  <p class="eye">Through the eras</p><h2>시대별 ${m.n}</h2>
+  <div class="eras" id="eras">${ER.map(e=>`<a href="#world" data-ch="${e[0]}"><img src="img/e-${e[0]}-${m.id}.jpg" alt="${m.n} ${e[1]} 콘셉트 사진" loading="lazy"><b>${e[1]}</b><small>${e[2]}</small></a>`).join('')}</div>
+  <div class="navb"><button type="button" data-sc="-1" aria-label="이전">‹</button><button type="button" data-sc="1" aria-label="다음">›</button></div>
+  <div class="two">
+   <div class="card panel" style="border-top:3px solid ${m.c}"><h3>세계관 속 ${m.n}</h3><p style="color:#d6d4ea">${m.lore}</p><h3 style="margin-top:18px">특수능력</h3><p style="color:#d6d4ea">${m.abil}</p><h3 style="margin-top:18px">반려 므메미무</h3><div style="display:flex;gap:14px;align-items:center"><img src="img/mm-${m.mm}.webp" alt="" style="width:64px;image-rendering:pixelated"><p style="color:#d6d4ea">${m.mmn}<br><span style="color:var(--soft);font-size:14px">PLBBUU 산리오 짝꿍: ${m.sanrio}</span></p></div></div>
+   <div class="card panel"><h3>맡은 일</h3><ul class="chips">${m.role.map(r=>`<li>${r}</li>`).join('')}</ul><h3 style="margin-top:18px">별명</h3><ul class="chips">${m.nick.map(r=>`<li>${r}</li>`).join('')}</ul><h3 style="margin-top:18px">2026 월드투어 솔로 무대</h3><p style="font-size:26px;font-weight:700;color:${m.c}">${m.solo}</p><p style="color:var(--soft)">${m.soloD}</p>${fc?`<p style="margin-top:12px"><a class="lnk" style="min-height:40px" href="${yt(fc)}">「Star Trace」 엠카운트다운 직캠</a></p>`:''}</div>
+  </div>
+ </div></section>
+ <section><div class="w">
+  <p class="eye">Covers</p><h2>${m.n}의 커버곡 ${covs.length}곡</h2>
+  <div class="vrow">${covs.map(c=>vcard(c.v,c.s,(c.m.length>1?dots(c.m)+' ':'')+esc(c.o||c.src))).join('')}</div>
+  ${lives.length?`<h3 style="margin-top:34px">${m.n}이(가) 나온 유닛·생일 라이브</h3><div class="vrow">${lives.map(l=>vcard(l.v,l.t,dots(l.m)+' '+(l.bd?'생일 라이브':who(l.m)))).join('')}</div>`:''}
+ </div></section>
+ <section><div class="w">
+  <h2>${m.n}의 유닛 ${mine.length}개</h2>
+  <div class="two">${[2,3].map(sz=>`<div class="card panel"><h3>${sz}인 조합</h3><ul class="chem">${mine.filter(u=>u[1].length===sz).map(u=>`<li><a href="#units" data-pick="${u[1]}">${dots(u[1])}<b>${u[0]} <small style="color:var(--soft);font-weight:400">${who(u[1])}</small></b><small>${u[2]}</small></a></li>`).join('')}</ul></div>`).join('')}</div>
+  ${GAP.some(g=>g.k.includes(m.k))?`<h2 style="margin-top:60px">${m.n}의 반전 매력</h2><div class="gap">${GAP.filter(g=>g.k.includes(m.k)).map(gapHTML).join('')}</div>`:''}
+  <nav class="mnav" aria-label="다른 멤버"><a href="#${pv.id}">‹ ${pv.n}</a><a href="#${nx.id}">${nx.n} ›</a></nav>
+ </div></section>`;
+};
+
+/* units */
+let sel=new Set(['b','e']),uf=0;
+$('#picker').innerHTML=M.map(m=>`<button type="button" data-k="${m.k}" style="--c:${m.c}" aria-pressed="false"><img src="img/e-asterum-${m.id}.jpg" alt="">${m.n}</button>`).join('');
+const key=()=>'ynbeh'.split('').filter(k=>sel.has(k)).join('');
+const drawU=()=>{
+ document.querySelectorAll('#picker button').forEach(b=>b.setAttribute('aria-pressed',sel.has(b.dataset.k)));
+ const k=key(),ex=U.filter(u=>u[1]===k),inc=U.filter(u=>k.length&&u[1]!==k&&[...k].every(x=>has(u,x)));
+ const lv=VID.live.filter(l=>l.m===k&&!l.bd),cv=VID.cover.filter(c=>c.m===k&&k.length<5);
+ let h;
+ if(k.length<2)h=`<p class="hd">멤버를 두 명 이상 골라 주세요.</p>`;
+ else h=`<p class="hd">${dots(k)} ${who(k)}</p>`+(ex.length?`<div class="names">${ex.map(u=>`<span style="color:${MK[k[0]].c}">${u[0]}</span>`).join('')}</div><ul>${ex.map(u=>`<li><b>${u[0]}</b> ${u[2]}</li>`).join('')}</ul>`:`<div class="names"><span>아직 이름이 없는 조합</span></div><p style="color:var(--soft)">이 조합은 아직 이름이 없어요. 하나 지어 주세요.</p>`)+(inc.length?`<p class="hd" style="margin-top:16px">함께 들어간 더 큰 조합: ${inc.map(u=>`<b style="color:var(--ink)">${u[0]}</b>`).join(', ')}</p>`:'')+((lv.length||cv.length)?`<p class="hd" style="margin-top:20px">이 조합의 라이브·커버</p><div class="vrow" style="margin-top:10px">${lv.map(l=>vcard(l.v,l.t,'유닛 라이브')).join('')}${cv.map(c=>vcard(c.v,c.s,'듀엣 커버 · '+esc(c.o))).join('')}</div>`:'');
+ $('#ures').innerHTML=h;
+};
+$('#picker').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);drawU()});
+const ks='ynbeh'.split('');
+let mx='<div></div>'+ks.map(k=>`<div class="h" style="--c:${MK[k].c}">${MK[k].n}</div>`).join('');
+ks.forEach((a,i)=>{mx+=`<div class="h" style="--c:${MK[a].c}">${MK[a].n}</div>`;ks.forEach((b,j)=>{
+ if(i===j){mx+=`<div class="self" style="--c:${MK[a].c}">${MK[a].ani}</div>`;return}
+ const p=[a,b].sort((x,y)=>ks.indexOf(x)-ks.indexOf(y)).join(''),l=U.filter(u=>u[1]===p);
+ mx+=`<button type="button" data-pick="${p}" style="--p:${Math.min(70,l.length*10)}%" aria-label="${who(p)} 조합 ${l.length}개"><b>${l.length}</b>${l[0]?l[0][0]:''}</button>`})});
+$('#mx').innerHTML=mx;
+$('#mx').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=new Set(b.dataset.pick);drawU();$('#ures').scrollIntoView({block:'center'})}});
+$('#lines').innerHTML=[['예라인','yh','예준과 하민'],['노라인','ne','노아와 은호, 가장 오래된 라인'],['밤라인','b','밤비 홀로 지키는 라인'],['작곡즈','yne','작사·작곡·프로듀싱'],['댄라즈','bh','안무 창작'],['래퍼즈','eh','랩 라인'],['맏형즈','yn','메인보컬 두 사람']].map(l=>`<div class="card">${dots(l[1])}<b>${l[0]}</b><span>${l[2]}</span></div>`).join('');
+const drawUL=()=>{
+ $('#uf').innerHTML=[[0,'전체'],[2,'2인'],[3,'3인']].map(f=>`<button type="button" aria-pressed="${f[0]===uf}" data-f="${f[0]}">${f[1]} ${f[0]?U.filter(u=>u[1].length===f[0]).length:U.length}</button>`).join('');
+ $('#ulist').innerHTML=U.filter(u=>!uf||u[1].length===uf).map(u=>`<article class="card">${dots(u[1])}<h3>${u[0]}</h3><small>${who(u[1])}</small><p>${u[2]}</p></article>`).join('');
+};
+$('#uf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){uf=+b.dataset.f;drawUL()}});
+drawUL();drawU();
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-pick]');if(a){sel=new Set(a.dataset.pick);drawU()}const c=e.target.closest('a[data-ch]');if(c)pendingCh=c.dataset.ch;const s=e.target.closest('[data-sc]');if(s){const r=$('#eras');r.scrollBy({left:+s.dataset.sc*(r.firstElementChild.offsetWidth+12)})}});
+let pendingCh=null;
+
+/* music */
+const A=[['c-hyper','HYPERDRIVE','미니 5집 · 2026.10','hyper','국내 2위 · 일본 2위 · 빌보드 31위'],['c-caligo2','Caligo Pt.2','미니 4집 · 2026.04','caligo2','국내 2위 · 일본 3위 · 빌보드 145위'],['c-plbbuu','PLBBUU','싱글 2집 · 2025.11','plbbuu','국내 1위'],['c-hidekr','숨바꼭질 (Hide and Seek)','디지털 싱글 · 2025.09','hidejp','한국어 버전'],['c-hidejp','かくれんぼ','일본 싱글 1집 · 2025.06','hidejp','오리콘 1위'],['c-caligo1','Caligo Pt.1','미니 3집 · 2025.02','caligo1','국내 2위 · 일본 5위'],['c-pump','Pump Up The Volume!','디지털 싱글 · 2024.08','pump','멜론 TOP100 1위'],['c-w4l','ASTERUM : 134-1','미니 2집 · 2024.02','w4l','국내 1위 · 일본 9위'],['c-merry','Merry PLLIstmas','디지털 싱글 · 2023.12','merry','첫 시즌 송'],['c-shape','ASTERUM : The Shape of Things to Come','미니 1집 · 2023.08','shape','국내 2위'],['g-why','왜요 왜요 왜?','디지털 싱글 · 2023.05','why',''],['c-asterum','ASTERUM','싱글 1집 · 2023.03','asterum','국내 10위']];
+$('#al').innerHTML=A.map(a=>`<a href="#world" data-ch="${a[3]}"><img src="img/${a[0]}.jpg" alt="${esc(a[1])} 재킷" loading="lazy"><b>${esc(a[1])}</b><small>${a[2]}</small>${a[4]?`<span>${a[4]}</span>`:''}</a>`).join('');
+$('#chart').innerHTML=[['c-asterum','ASTERUM','싱글 1집 · 2023.03',10,''],['c-shape','The Shape of Things to Come','미니 1집 · 2023.08',2,'20만'],['c-w4l','ASTERUM : 134-1','미니 2집 · 2024.02',1,'56만'],['c-caligo1','Caligo Pt.1','미니 3집 · 2025.02',2,'100만+'],['c-plbbuu','PLBBUU','싱글 2집 · 2025.11',1,'109만'],['c-caligo2','Caligo Pt.2','미니 4집 · 2026.04',2,'125만'],['c-hyper','HYPERDRIVE','미니 5집 · 2026.10',2,'132만']].map(a=>`<article class="${a[3]===1?'top':''}"><div class="cv"><img src="img/${a[0]}.jpg" alt="" loading="lazy"><em>${a[3]}<small>위</small></em></div><b>${esc(a[1])}</b><small>${a[2]}</small><p>${a[4]?`초동 <strong>${a[4]}</strong>`:'&nbsp;'}</p></article>`).join('');
+$('#ost').innerHTML=[['2024','달랐을까 (What If)','드라마 나의 해리에게 OST'],['2024','멈추지 않아 (We Don\'t Stop)','드라마 열혈사제2 OST'],['2025','이 밤을 빌려 말해요 (with 10CM)','10CM 협업'],['2026','Flame (feat. milet)','일본 싱글 · 09.03'],['2026','Heart Stage OST','09.21'],['2026','Lowkey (PLAVE × RIIZE)','협업 곡 · 11.30']].map(r=>`<tr><td>${r[0]}</td><td><b>${esc(r[1])}</b></td><td>${r[2]}</td></tr>`).join('');
+
+/* video */
+$('#vpop').innerHTML=VID.pop.map((p,i)=>vcard(p.v,p.t,'조회수 '+p.n.toLocaleString()+'만 회','',i+1)).join('');
+$('#vstage').innerHTML=VID.stage.map(s=>vcard(s.v,s.t.replace(/\s*\|\s*#.*$/,''),'')).join('');
+let cvf='all',cvn=12;
+const drawCV=()=>{
+ $('#cvf').innerHTML=[['all','전체'],...M.map(m=>[m.k,m.n]),['duo','듀엣·단체']].map(f=>`<button type="button" aria-pressed="${f[0]===cvf}" data-f="${f[0]}" ${MK[f[0]]?`style="--c:${MK[f[0]].c}"`:''}>${MK[f[0]]?'<i></i>':''}${f[1]}</button>`).join('');
+ const l=VID.cover.filter(c=>cvf==='all'||(cvf==='duo'?c.m.length>1:c.m.includes(cvf)));
+ $('#vcover').innerHTML=l.map(c=>vcard(c.v,c.s,dots(c.m)+' '+esc(c.o?c.o:c.src),c.src.startsWith('생일')?'생일 선물':'')).join('');
+};
+$('#cvf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cvf=b.dataset.f;cvn=12;drawCV()}});
+drawCV();
+let lvf='all';
+const drawLV=()=>{
+ $('#lvf').innerHTML=[['all','전체'],['five','다섯 명'],['unit','유닛'],['bd','생일']].map(f=>`<button type="button" aria-pressed="${f[0]===lvf}" data-f="${f[0]}">${f[1]}</button>`).join('');
+ $('#vlive').innerHTML=VID.live.filter(l=>lvf==='all'||(lvf==='five'?l.m==='ynbeh'&&!l.bd:lvf==='bd'?l.bd:l.m!=='ynbeh'&&!l.bd)).map(l=>vcard(l.v,l.t,dots(l.m)+' '+(l.bd?MK[l.m]?.n+' 생일':who(l.m)))).join('');
+};
+$('#lvf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){lvf=b.dataset.f;drawLV()}});
+drawLV();
+const grid=(id,list)=>{$(id).innerHTML=list.map(h=>vcard(h.v,h.t,'')).join('')};
+grid('#vhl',VID.hl,8);grid('#vlas',VID.lassgo,4);
+/* 한눈에 비교 */
+$('#cmp').innerHTML=`<thead><tr><th scope="col">멤버</th><th scope="col">생일</th><th scope="col">포지션</th><th scope="col">키</th><th scope="col">MBTI</th><th scope="col">맡은 일</th><th scope="col">므메미무</th><th scope="col">산리오 짝꿍</th></tr></thead><tbody>${M.map(m=>`<tr style="--c:${m.c}"><th scope="row"><a href="#${m.id}"><span class="av"><img src="img/m-${m.id}.webp" alt=""></span>${m.n}</a></th><td>${m.m}월 ${m.d}일<small>${m.yr?m.yr+'년생':'출생 연도 비공개'}</small></td><td>${m.pos}</td><td>${m.h}cm</td><td>${m.mbti}</td><td>${m.role.join(' · ')}</td><td><img class="mmi" src="img/mm-${m.mm}.webp" alt="">${m.mmn.split(' ')[0]}</td><td>${m.sanrio||''}</td></tr>`).join('')}</tbody>`;
+
+/* 서사 */
+const ACTS=[
+ {no:'Act I',t:'연습생, 한 명씩 불이 켜지다',sub:'2022.09 – 2023.01',ev:[
+  {d:'2022.09.15',t:'예준의 첫 라이브',p:['"공식 유죄인간 연습생 예준". 플레이브라는 이름이 처음 세상에 나온 방송이에요. 시청자는 약 30명, 그중 열 명은 회사 직원이었어요. 직원들이 채팅창을 채우던 방이었죠.','데뷔할 무렵에도 라이브 시청자는 100명 정도였어요.'],tag:'시작',v:[['2l2nip8yy0g','예준의 첫 번째 라이브 풀버전','공식 · 2022.09.15']]},
+  {d:'2022.09 – 11',t:'노아, 밤비, 은호',p:['2주에서 한 달 간격으로 연습생이 한 명씩 공개됐어요. 노아(9.29), 밤비(10.20), 은호(11.14). 매번 작은 방에서 혼자 노래하고 수다를 떨며 플리를 한 명씩 모았어요.'],v:[['EvtvvsIByvw','노아의 첫 번째 라이브','공식 · 2022.09.29'],['71QMhhhEJdE','밤비의 첫 번째 라이브','공식 · 2022.10.20'],['2QLcpGxzqTY','은호의 첫 번째 라이브','공식 · 2022.11.14']]},
+  {d:'2022.10.21',t:'홍대 거리 버스킹',p:['연습생 예준과 노아가 홍대 앞 거리에서 화면 속 버스킹을 했어요. MBC 뉴스에도 "가상 아이돌, 홍대 앞에서 버스킹"으로 소개됐어요.','지나가던 사람들 앞에서 노래하던 그날을 멤버들은 잊지 않았어요. 2025년 고척돔 앙코르에는 "홍대 버스킹" 코너가 다시 등장했어요.'],tag:'서사',v:[['l-JoNRgSUjU','연습생 예준&노아의 홍대 버스킹 라이브 풀버전','공식 · 2022.10.27'],['Ds_zbGMPnwI','홍대에 나타난 버추얼 아이돌의 버스킹 현장','공식 하이라이트'],['alvaB3zZz70','고척 앙코르의 홍대 버스킹 코너 (팬 영상)','2025.11.22']]},
+  {d:'2023.01.16',t:'마지막 연습생, 하민',p:['"드디어 마지막 연습생 공개". 다섯 번째 멤버 하민이 나타나면서 플레이브가 완성됐어요.'],v:[['g3NjhLOP1Ao','하민의 첫 번째 라이브','공식 · 2023.01.16']]},
+ ]},
+ {no:'Act II',t:'데뷔, 그리고 다섯 명의 방',sub:'2023.03 – 2023.11',ev:[
+  {d:'2023.03.12',t:'「기다릴게」로 데뷔',p:['싱글 1집 ASTERUM으로 정식 데뷔. 버추얼 아이돌에게 곡을 주겠다는 작곡가가 없어 데뷔곡 「기다릴게」는 멤버들이 직접 만들었어요. 예준은 첫 녹음 후 "이건 됐다"는 생각이 들었다고 해요.','안무가들이 장비를 고려해 율동 같은 시안을 내자, 밤비와 하민이 직접 안무를 짜기 시작했어요. 대표는 음악중심 데뷔 무대를 보고서야 가능성을 확신했다고 말했어요.'],tag:'데뷔',v:[['9OkN1ziiB7Q','데뷔 직후 라이브, 모델이 꼬여 살려 달라 외치는 예준 (팬 클립)','2023.03.24']]},
+  {d:'2023.04.25',t:'다섯 명이 한 방송에',p:['"세상에 죽기 전에 플레이브 다섯 명이 같이 방송하는 모습을 보다니". 따로 켜던 방송을 처음으로 다 같이 켠 날이에요.'],v:[['70A1q7oVD7M','플레이브 완전체 라이브 풀버전','공식 · 2023.04.25'],['03saell8Cwc','첫 단체 라이브 요약본','공식 하이라이트']]},
+  {d:'2023.06',t:'다섯 명은 어떻게 모였을까',p:['노아가 직접 풀어 준 영입 비하인드. "알고 보니 지인 추천제"라는 말이 나올 만큼, 서로가 서로를 데려온 이야기예요.'],v:[['e13xADJnxv0','노아가 풀어주는 영입 비하인드 (팬 클립)','2023.06.23']]},
+  {d:'2023.11.03',t:'100번째 라이브, 414일',p:['"너에게로 달려온 414일". 첫 라이브부터 쉬지 않고 켠 방송이 100회를 맞았어요.'],v:[['lzfLVTlGs6g','100회 특집 라이브','공식 · 2023.11.03']]},
+ ]},
+ {no:'Act III',t:'1위, 그리고 처음 만난 플리',sub:'2024',ev:[
+  {d:'2024.03.06',t:'첫 음악방송 1위',p:['「WAY 4 LUV」로 쇼챔피언 1위. 버추얼 아이돌이 음악방송 트로피를 받은 건 이게 처음이었어요. 곧이어 음악중심에서도 1위를 하며 지상파 1위 기록까지 세웠어요.'],tag:'1위',v:[['-sV2PWPFG84','쇼챔피언 1위 수상소감 Full ver.','2024.03.06'],['oZishjwC_YY','버추얼 아이돌의 쇼챔 1위 실제로 일어나다 (팬 클립)','2024.03.06']]},
+  {d:'2024.03.12',t:'1주년, 1년 전의 나에게',p:['데뷔 1주년 라이브에서 다섯 명이 1년 전의 자신에게 편지를 읽었어요. 지금도 데뷔일만 되면 다시 보게 되는 영상이에요.'],v:[['bbbZBEA-v7Y','데뷔 1주년 라이브 풀버전','공식 · 2024.03.12'],['_3Y1GZOLWHw','플레이브가 1년 전의 나에게 쓰는 편지 (팬 클립)','2024.03.12']]},
+  {d:'2024.04.13',t:'첫 팬콘서트 Hello, Asterum!',p:['선예매에만 약 7만 명이 몰려 10분 만에 매진. 처음으로 플리를 눈앞에서 만난 날, 예준은 "무서웠다"며 울음을 터뜨렸어요.'],v:[['0exqEvQ_u8M','무서웠다고 우는 예준 (팬 직캠)','2024.04.13'],['YlTe6mgfCos','첫 팬콘서트 비하인드 라이브','공식 · 2024.04.18']]},
+  {d:'2024.05.16',t:'가장 오래된 팬의 편지',p:['가정의 달 특집. 몰래 준비한 부모님의 편지가 라이브에 도착했어요. "플레이브의 가장 오래된 팬"이 보낸 편지를 읽는 내내 울컥한 장면이 이어졌어요.'],v:[['b78oQ1BwYtM','가장 오래된 팬으로부터 편지가 도착했습니다','공식 · 2024.05.16'],['MkucEK2uzuw','부모님의 깜짝 편지 읽기 하이라이트','공식 · 2024.05.29']]},
+ ]},
+ {no:'Act IV',t:'돔으로, 스타디움으로',sub:'2025 – 2027',ev:[
+  {d:'2025.02',t:'초동 100만, 「Dash」 1위',p:['미니 3집 Caligo Pt.1로 버추얼 아이돌 최초 초동 밀리언셀러.'],tag:'기록',v:[['39XLe7JNgy0','Dash 음악중심 1위 소감 직캠','MBC · 2025.02.15']]},
+  {d:'2025.11.21 – 22',t:'고척스카이돔',p:['버추얼 아이돌 최초의 고척돔, 이틀간 3만 7천 명. 첫날 오프닝 곡 전주에서 전광판이 꺼지는 송출 사고가 났지만, 화면이 돌아오자 멤버들은 "이번이 진짜다"라고 외치고 무대를 이어 갔어요.','100일 라이브 때 "고척돔에 서고 싶다"던 꿈을 이룬 날, 마지막 공연에서 밤비가 끝내 눈물을 보였어요.'],quote:'"중요한 건 이게 꿈이 아닌 현실이라는 겁니다." 하민',v:[['_onVbIQGuR8','고척 막콘, 밤비의 눈물 (팬 영상)','2025.11.22']]},
+  {d:'2025.12.05',t:'데뷔 1000일',p:['"플리! 영원히 널 사랑할게". 서른 명이 보던 방송이 천 일째가 됐어요.'],v:[['rUZ7bexo_v4','데뷔 1000일 라이브','공식 · 2025.12.05']]},
+  {d:'2026.09.12 – 13',t:'인천문학경기장, 큰절',p:['첫 월드투어 KEEP IT MANIC의 시작이자 첫 스타디움. 멤버들은 무대 위에서 플리에게 큰절을 올렸어요.'],quote:'"홍대에서 버스킹할 때만 해도 상상도 못 했던 일이에요."',tag:'서사',v:[['GNFWXFalCag','문학 콘서트 마지막 멘트 (팬 직캠)','2026.09.13'],['9q_T5JHv0po','월드 투어 비하인드 #1','공식 · 2026.11.24']]},
+  {d:'2027.01.22 – 24',t:'다시, 고척',p:['월드투어 앙코르. 그다음은 아직 아무도 몰라요.'],tag:'예정'},
+ ]},
+];
+const sv=v=>`<a href="${yt(v[0])}"><div class="th"><img src="img/yt/${v[0]}.jpg" alt="" loading="lazy"></div><div><b>${esc(v[1])}</b><small>${v[2]}</small></div></a>`;
+$('#acts').innerHTML=ACTS.map(a=>`<section class="act"><div class="w"><p class="eye">${a.no}</p><h2><small>${a.sub}</small>${a.t}</h2><div class="tl2">${a.ev.map(e=>`<article class="st"><div><time>${e.d}</time><h3>${e.t}${e.tag?`<span class="tag">${e.tag}</span>`:''}</h3>${e.p.map(x=>`<p>${x}</p>`).join('')}${e.quote?`<blockquote>${e.quote}</blockquote>`:''}</div>${e.v?`<div class="vids">${e.v.map(sv).join('')}</div>`:'<div></div>'}</article>`).join('')}</div>${a.no==='Act I'?`<h3 style="margin-top:10px">다섯 개의 첫 라이브</h3><div class="five">${[['y','2l2nip8yy0g','2022.09.15'],['n','EvtvvsIByvw','2022.09.29'],['b','71QMhhhEJdE','2022.10.20'],['e','2QLcpGxzqTY','2022.11.14'],['h','g3NjhLOP1Ao','2023.01.16']].map(f=>`<a href="${yt(f[1])}" style="--c:${MK[f[0]].c}"><div class="th"><img src="img/yt/${f[1]}.jpg" alt="" loading="lazy"></div><b>${MK[f[0]].n}</b><small>${f[2]} 첫 방송</small></a>`).join('')}</div>`:''}</div></section>`).join('');
+const TEAR=[['F2YpDS9HBO8','누구보다 간절히 꿈을 좇았던 버추얼 아이돌 [슬픈 영상 모음]','팬 편집 · 조회수 24만'],['b78oQ1BwYtM','가장 오래된 팬(부모님)의 편지','공식 라이브'],['Pqo61q8yA44','1주년, 과거의 나에게 쓰는 편지','팬 클립 · 영어 자막'],['0exqEvQ_u8M','첫 팬콘, 무서웠다며 우는 예준','팬 직캠'],['-i5qeCIhBXc','우는 예준 모음집','팬 편집'],['OOmgcyy6tj8','서프라이즈에 우는 댄라즈','팬 클립'],['_onVbIQGuR8','고척 막콘, 밤비의 눈물','팬 영상'],['GNFWXFalCag','인천문학경기장 마지막 멘트','팬 직캠']];
+$('#vtear').innerHTML=TEAR.map(x=>vcard(x[0],x[1],x[2])).join('');
+const BUG=[['srlbue3glVs','플레이브 오류났음, 멤버별 렉 대처법','팬 편집 · 조회수 148만'],['9OkN1ziiB7Q','모델이 꼬여서 살려 달라 외치는 예준','팬 클립 · 2023'],['Z1F3BzQZsRE','플리라면 다 아는 오류 모음집 1탄','팬 편집'],['MCZTLNSqaNE','오류 모음집 2탄','팬 편집'],['nn0rWISFn00','이 정도는 돼야 외계인이지 [오류 모음]','팬 편집'],['QJjZOWhhcxo','오류 맛집','팬 쇼츠 · 조회수 11만'],['NirPDdltnMs','버추얼 아이돌로 살아남기','팬 편집']];
+$('#vbug').innerHTML=BUG.map(x=>vcard(x[0],x[1],x[2])).join('');
+$('#vbug2').innerHTML=BUG.map(x=>vcard(x[0],x[1],x[2])).join('');
+const BEH=[['YFlyLHfyB9c','음방 1위까지 한 버추얼 아이돌 플레이브 실체','문명특급 · 조회수 72만'],['wyN27CxIkx8','플레이브 사람이에요!!! AI 아니에요!!!!','팬 클립 · 조회수 22만'],['HWd0Zt23Fos','Dash 작곡 & 안무 비하인드 라이브','공식 · 2025.02.06'],['CkLIawvLNeE','밤비·하민이 직접 알려주는 Dash 안무 비하인드','팬 편집'],['dI8fA5I7dvw',"'Star Trace' M/V 퍼포먼스 비하인드",'공식 · 2026.11'],['f6RAF9u5jxc','플레이브 팀이 버추얼 기술 국내 TOP인 이유 (Dash VFX 리뷰)','CG 전문가 리뷰']];
+$('#vbeh').innerHTML=BEH.map(x=>vcard(x[0],x[1],x[2])).join('');
+const CAFE=[['pkawd_UE6qQ','Hello, ASTERUM 433-10 cafe 다녀오기','팬 브이로그 · 2024.09'],['sAZJDDXp4tg','아스테룸 433-10 카페 방문기 (feat. 십카페)','팬 브이로그 · 2024.10'],['D53e2g0DIv4','Asterum 433-10 cafe in 2025 (March)','팬 브이로그 · 2025.03'],['A6qeZkyGBVU','12월 십카페 라쓰고, 크리스마스 테마','팬 브이로그 · 2025.12'],['L1-dkM-GN3U','PLAVE x Sanrio, 하민 생일 달 첫 방문','팬 브이로그 · 2025.12'],['3cqsm2qxwIU','HYPERDRIVE 테마 십카페 탐방, 럭드와 신메뉴','팬 브이로그 · 2026.10']];
+$('#vcafe').innerHTML=CAFE.map(x=>vcard(x[0],x[1],x[2])).join('');
+const LS=[['arnn1l7QF48','공식 응원봉 사용 안내','공식 · 2024.04.12'],['TqqmWlfPtew',"결국 공식 응원봉이 덤벨이 된 '그 팬덤'",'팬 편집 · 2023.11'],['2fjkJbQZvFE','현실이 된 플레이브 덤벨 응원봉 언박싱','팬 브이로그 · 2024.04'],['F_3wrUT409c','공식 응원봉 도색일기, 라쓰봉 덤벨봉 응꾸','팬 브이로그 · 2024.04'],['r6k7VqSyInE','응원봉 꾸미기는 화려해야 제맛','팬 브이로그 · 2024.08'],['TkcXxIG3nmM','첫 팬콘과 첫 응꾸','팬 브이로그 · 2024.05'],['DSwTwBrt6Vk','아시아 투어 MD, 응원봉 키링 사용법','팬 브이로그 · 2025.08'],['rI6ROCG73PE','2026 투어 MD, 므메미무 응원봉 파츠','팬 브이로그 · 2026.09'],['SPt9bQzw65E','응원봉 개봉, 파츠 바꿔 꾸미기','팬 영상 · 2026.09'],['7_FeAdcpwB4','응원봉 아뵹 커스텀 도색','도색 공방 · 2026.08'],['hVoF5Zcn6r0','인천 콘서트 공연장 모드 연동하는 법','팬 브이로그 · 2026.09']];
+$('#vls').innerHTML=LS.map(x=>vcard(x[0],x[1],x[2])).join('');
+
+
+
+
+/* live */
+$('#cd').innerHTML=[['2022','홍대 거리','첫 버스킹'],['2024','올림픽홀','첫 팬콘서트'],['2025','고척스카이돔','버추얼 최초'],['2026','인천문학경기장','첫 스타디움']].map(c=>`<div class="card"><small>${c[0]}</small><b style="font-size:30px">${c[1]}</b><span style="color:var(--soft)">${c[2]}</span></div>`).join('');
+const TR=[
+ {y:'2024',c:'#9fd0ff',t:'Hello, Asterum!',s:'첫 팬콘서트',p:'선예매에 동시 접속 7만 명, 10분 만에 매진. 예준이 솔로로 부른 「On The Ground」 커버도 화제가 됐어요.',r:[['서울','04.13–14 올림픽홀'],['서울 앙코르','10.05–06 잠실실내체육관']]},
+ {y:'2025',c:'#b07cff',t:'DASH: Quantum Leap',s:'첫 아시아투어',p:'KSPO DOME에서 시작해 6개 도시를 돌았어요. 고척 앙코르에는 연습생 시절을 떠올리게 하는 버스킹 코너가 있었고, 신곡 「BBUU!」도 불렀어요. 첫날엔 송출 사고를 딛고 무대를 이어 갔어요.',r:[['서울','08.15–17 KSPO DOME'],['타이베이','08.23–24 NTSU Arena'],['홍콩','10.01 AsiaWorld-Summit'],['자카르타','10.18 Beach City'],['방콕','10.25 UOB LIVE'],['지바','11.01–02 마쿠하리 메세'],['서울 앙코르','11.21–22 고척스카이돔']]},
+ {y:'2026',c:'#ff5a64',t:'KEEP IT MANIC',s:'첫 월드투어',p:'인천문학경기장 첫 스타디움에서 출발해 아시아와 미국을 돌고, 2027년 1월 고척돔 사흘 공연으로 막을 내려요.',r:[['인천','09.12–13 문학경기장'],['가나가와','09.26–27 PIA ARENA MM'],['가오슝','10.03 Kaohsiung Arena'],['방콕','10.10 IMPACT Arena'],['싱가포르','10.17 APEX @ EXPO'],['타이베이','10.23–24 NTSU Arena'],['마카오','10.31–11.01 The Londoner Arena'],['패서디나','11.14 Civic Auditorium'],['서울 앙코르','2027.01.22–24 고척스카이돔']]}
+];
+$('#tour').innerHTML=TR.map(t=>`<article class="card" style="--c:${t.c}"><div class="y">${t.y}<small>${t.s}</small></div><div><h3>${t.t}</h3><p>${t.p}</p><ol class="route">${t.r.map(r=>`<li><b>${r[0]}</b><small>${r[1]}</small></li>`).join('')}</ol></div></article>`).join('');
+$('#solo').innerHTML=M.map(m=>`<div class="card" style="--c:${m.c}"><small>${m.n}</small><b>${m.solo}</b><small>${m.soloD}</small></div>`).join('');
+$('#fest').innerHTML=[['2024.06.16','위버스콘 페스티벌','인스파이어 아레나'],['2024.11.22','MAMA 어워즈','오사카 교세라돔'],['2024.11.30','멜론뮤직어워드','인스파이어 아레나'],['2025.05.03','웨이보 ACG 월드','베이징'],['2025.10.19','MBC 버추얼 라이브 페스티벌','상암 문화광장'],['2025.12.20','멜론뮤직어워드','고척스카이돔'],['2025.12.31','MBC 가요대제전','MBC'],['2026.06.06','위버스콘 페스티벌','KSPO DOME'],['2026.08.21','유튜브 뮤직 위크엔드 12.0','온라인 · 헤드라이너'],['2026.08.23','TIMA 시상식','홍콩 카이탁 스타디움'],['2026.11.15','멜론뮤직어워드','고척스카이돔']].map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td></tr>`).join('');
+$('#award').innerHTML=[['2024','한터뮤직어워즈','올해의 아티스트'],['2024','서울가요대상','본상'],['2024','골든디스크어워즈','남자 인기상'],['2024','멜론뮤직어워드','TOP 10'],['2025','한터뮤직어워즈','올해의 아티스트 · 버추얼 특별상'],['2025','멜론뮤직어워드','TOP 10'],['2025','아시아스타엔터테이너어워즈','베스트 그룹(남자)'],['2026','더팩트뮤직어워즈','TMA 베스트 뮤직 가을 (「숨바꼭질」)']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><b>${r[2]}</b></td></tr>`).join('');
+
+/* fan */
+const AN=[...M.map(m=>({m:m.m,d:m.d,t:m.n+' 생일',c:m.c})),{m:3,d:12,t:'데뷔 기념일',c:'#9fd0ff'},{m:6,d:19,t:'플리 생일',c:'#ffe08a'},{m:9,d:15,t:'첫 공개일',c:'#c9b8ff'}];
+const up=AN.map(a=>({...a,x:nextDate(a.m,a.d)})).sort((a,b)=>a.x-b.x).slice(0,3);
+$('#ann').innerHTML=up.map(a=>`<div class="card"><small>${a.m}월 ${a.d}일</small><b>${days(a.x)===0?'오늘':'D-'+days(a.x)}</b><span>${a.t}</span></div>`).join('');
+const cm=today().getMonth()+1;
+$('#cal').innerHTML=Array.from({length:12},(_,i)=>i+1).map(mo=>`<div class="card ${mo===cm?'cur':''}"><b>${mo}월</b>${AN.filter(a=>a.m===mo).map(a=>`<span style="--c:${a.c}">${a.d}일 ${a.t}</span>`).join('')}</div>`).join('');
+const Q=[
+ ['플레이브 첫 공개 라이브의 시청자는 대략 몇 명이었을까? (직원 포함)',['약 30명','약 3,000명','약 3만 명','약 30만 명'],0],
+ ['캐릭터가 사랑받으면 생명을 얻는 세계는?',['테라','아스테룸','카엘룸','마라카야'],2],
+ ['아스테룸을 존재하게 하는 원천, 플리의 사랑을 뜻하는 것은?',['큐브','스타샤드','달의 심장','크레이터'],1],
+ ['「여섯 번째 여름」은 누구의 꿈속 평행우주일까?',['예준','노아','밤비','하민'],2],
+ ['칼리고의 수장 테리는 누구의 웹툰 속 친구?',['은호','밤비','노아','예준'],0],
+ ['노아의 므메미무 이름은?',['먀미','뫄','몌무','므모'],1],
+ ['버추얼 아이돌 최초로 지상파 음악방송 1위를 한 곡은?',['기다릴게','WAY 4 LUV','Dash','여섯 번째 여름'],1],
+ ['HYPERDRIVE에서 레이싱 팀 이름이 된 유닛은?',['댄라즈','작곡즈','야타즈','맏형즈'],2],
+ ['라이브 방송에서 즉석으로 만든 멜로디로 시작된 곡은?',['BBUU!','Pump Up The Volume!','Star Trace','Island'],1],
+ ['첫 스타디움 공연 장소는?',['고척스카이돔','KSPO DOME','인천문학경기장','올림픽홀'],2]
+];
+let qi=0,qs=0,qa=false;
+const drawQ=()=>{
+ const el=$('#quiz');
+ if(qi>=Q.length){el.innerHTML=`<p class="q">${Q.length}문제 중 ${qs}개 정답!</p><p style="color:var(--soft)">${qs>=9?'아스테룸 주민 인증 완료.':qs>=6?'플레이브를 꽤 잘 아시네요.':'세계관 화면을 둘러보고 다시 도전해 보세요.'}</p><div class="cta" style="justify-content:flex-start"><button class="btn" type="button" id="qr">다시 풀기</button></div>`;$('#qr').onclick=()=>{qi=0;qs=0;drawQ()};return}
+ const q=Q[qi];qa=false;
+ el.innerHTML=`<div class="prog"><i style="--w:${qi/Q.length*100}%"></i></div><p style="color:var(--dim);margin-top:12px;font-size:14px">${qi+1} / ${Q.length} · 맞힌 개수 ${qs}</p><p class="q">${q[0]}</p><div class="opts">${q[1].map((o,i)=>`<button type="button" data-i="${i}">${o}</button>`).join('')}</div>`;
+};
+$('#quiz').addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b||qa)return;qa=true;const q=Q[qi],i=+b.dataset.i;if(i===q[2])qs++;b.classList.add(i===q[2]?'ok':'no');$('#quiz').querySelectorAll('.opts button')[q[2]].classList.add('ok');setTimeout(()=>{qi++;drawQ()},900)});
+drawQ();
+const TS=[
+ ['쉬는 날 가장 하고 싶은 것은?',[['기타 치면서 카페 가기','y'],['헬스장에서 운동하기','n'],['넷플릭스 정주행','b'],['수영하고 게임하기','e'],['그림 그리기','h']]],
+ ['노래방에서 나는?',[['차분하게 발라드','y'],['고음으로 분위기 띄우기','n'],['춤추면서 아이돌 노래','b'],['랩 파트 전담','e'],['성대모사로 웃기기','h']]],
+ ['세계관에서 갖고 싶은 능력은?',[['물방울 만들기','y'],['그림자 다루기','n'],['꽃 피우기','b'],['불꽃 쏘기','e'],['데이터화','h']]],
+ ['좋아하는 동물은?',[['돌고래','y'],['알파카','n'],['사슴','b'],['늑대','e'],['고양이','h']]],
+ ['가장 끌리는 색은?',[['파랑','y'],['보라','n'],['분홍','b'],['빨강','e'],['검정','h']]]
+];
+let ti=0,tsc={};
+const drawT=()=>{
+ const el=$('#test');
+ if(ti>=TS.length){const best=Object.entries(tsc).sort((a,b)=>b[1]-a[1])[0][0],m=MK[best];el.innerHTML=`<div class="res" style="--c:${m.c}"><img src="img/e-asterum-${m.id}.jpg" alt="${m.n}"><div><p style="color:var(--soft)">나와 닮은 멤버는</p><p class="q" style="margin:4px 0;color:${m.c}">${m.n}</p><p>${m.q}</p><div class="cta" style="justify-content:flex-start;margin-top:12px"><a class="btn" href="#${m.id}">${m.n} 페이지 보기</a><button class="lnk" type="button" id="tr2">다시 하기</button></div></div></div>`;$('#tr2').onclick=()=>{ti=0;tsc={};drawT()};return}
+ const q=TS[ti];
+ el.innerHTML=`<div class="prog"><i style="--w:${ti/TS.length*100}%"></i></div><p class="q">${q[0]}</p><div class="opts">${q[1].map(o=>`<button type="button" data-k="${o[1]}">${o[0]}</button>`).join('')}</div>`;
+};
+$('#test').addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;tsc[b.dataset.k]=(tsc[b.dataset.k]||0)+1;ti++;drawT()});
+drawT();
+
+
+/* ===== 입덕 ===== */
+const GM={y:['💙','물방울','몌무','리더, 단단한 중저음 보컬','짙은 남색'],n:['💜','반짝이·하트','뫄','맑은 고음, 분위기 메이커. 상징은 보라 하트와 레몬','노란 금발'],b:['🩷','꽃','미므','안무 창작, 시원한 고음','분홍'],e:['❤️','불꽃','므모','랩, 장난기 많은 막내 라인','은발(별명 실버호)'],h:['🖤','이진수','먀미','막내, 태권도 검은띠 댄서','흑발']};
+$('#gm').innerHTML=M.map(m=>{const g=GM[m.k];return `<a href="#${m.id}" style="--c:${m.c}"><div class="av"><img src="img/m-${m.id}.webp" alt=""></div><b>${m.n}<i style="color:${m.c}">♥</i></b><ul><li><span>머리색</span>${g[4]}</li><li><span>동물</span>${m.ani}</li><li><span>능력</span>${g[1]}</li><li><span>므메미무</span>${g[2]}</li><li><span>포인트</span>${g[3]}</li></ul></a>`}).join('');
+const FIRST=[['T_gJpnjJsnk','「기다릴게」 음악중심 데뷔 무대','2023.03.18 · 시작점','멤버들이 직접 만든 데뷔곡 무대예요. 조회수 400만이 넘었어요. 여기서부터 시작이에요.'],['c_yCRwh97M8','「여섯 번째 여름」 뮤직비디오','2023.08 · 대표곡','플리들한테 명곡 하나만 꼽으라면 이 곡이 제일 많이 나와요. 밤비의 꿈속 평행우주 이야기라 세계관 입문용으로도 좋아요.'],['srlbue3glVs','플레이브 오류났음, 멤버별 렉 대처법','팬 편집 · 버추얼 이해하기','화면이 깨져도 웃으며 넘기는 모습에서 "뒤에 진짜 사람이 있구나"를 느끼게 돼요.'],['F2YpDS9HBO8','누구보다 간절히 꿈을 좇았던 버추얼 아이돌','팬 편집 · 서사','플리들이 이 팀 얘기만 나오면 왜 우는지 이 영상 보면 알아요.'],['9NfORTJF894','MMA 2026 무대','2026.11.15 · 지금의 플레이브','Watch Me Woo!, Star Trace, Born Savage를 이어서 한 무대예요. 요즘 플레이브는 이래요.']];
+$('#first').innerHTML=FIRST.map(f=>`<a href="${yt(f[0])}"><div class="th"><img src="img/yt/${f[0]}.jpg" alt="" loading="lazy"></div><div><small>${f[2]}</small><b>${f[1]}</b><p>${f[3]}</p></div></a>`).join('');
+const GL=[
+ ['플리 PLLI','팬덤','플레이브 공식 팬덤명이에요. Play와 Reality를 합친 말이고, 2023년 6월 19일에 정해졌어요.'],
+ ['플둥','팬덤','팬덤 이름이 정해지기 전 노아가 지어 준 임시 애칭. 지금도 귀엽게 불려요.'],
+ ['양갈래 플리','팬덤','멤버들이 방송에서 그린 그림에서 태어난 팬덤 캐릭터. 반쯤 공식처럼 쓰여요.'],
+ ['공카','팬덤','다음 공식 팬카페(cafe.daum.net/plave). 공지와 멤버 글이 올라와요.'],
+ ['멤버 색 하트','팬덤','파랑 예준, 보라 노아, 분홍 밤비, 빨강 은호, 검정 하민. 공식 라이브 제목에도 💙💜🩷❤️🖤 순서로 붙어요.'],
+ ['아스테룸 ASTERUM','세계관','하민이 데이터화 능력으로 만든 세계예요. 플레이브가 여기 살아요.'],
+ ['카엘룸 Caelum','세계관','캐릭터가 사랑받으면 생명을 얻는 세계. 멤버들의 고향이에요.'],
+ ['테라 Terra','세계관','플리가 사는 곳, 곧 지구를 부르는 말.'],
+ ['스타샤드','세계관','플리의 사랑이 모여서 생긴 빛. 이게 있어야 아스테룸이 유지돼요.'],
+ ['칼리고 Caligo','세계관','Caligo 시리즈에 등장하는 세력. 수장 테리는 은호의 웹툰 속 친구예요.'],
+ ['므메미무','캐릭터','멤버들의 작은 분신 캐릭터. 몌무·뫄·미므·므모·먀미.'],
+ ['맏형즈','유닛','01년생 동갑 예준·노아.'],
+ ['작곡즈','유닛','예준·노아·은호. 곡 작업과 프로듀싱 담당.'],
+ ['댄라즈','유닛','밤비·하민. 댄스 라인이자 안무 창작 담당.'],
+ ['야타즈','유닛','밤비·은호. 기다릴게 MV 오토바이 장면에서 나온 이름이고, HYPERDRIVE 레이싱 팀 이름이 됐어요.'],
+ ['라쓰고','콘텐츠','공식 자체 예능 LASSGO PLAVE(라쓰고 플레이브)의 줄임말.'],
+ ['위라','콘텐츠','위버스 라이브. 데뷔 전부터 플레이브는 라이브로 플리를 만났어요.'],
+ ['오류·버그','콘텐츠','모션캡처가 꼬여서 팔이 꺾이거나 화면이 멈추는 것. 플리들은 이걸 보면 웃어요.'],
+ ['6여름','줄임말','「여섯 번째 여름」의 줄임말.'],
+ ['앙콘','줄임말','앙코르 콘서트. 2024 잠실, 2025 고척, 2027 고척이 있어요.'],
+ ['플평플만','줄임말','하민이 위버스에 쓴 "오늘의 사자성어". 플레이브와 평생 함께하고 플리만 있으면 됨.'],
+ ['덤벨봉 · 아뵹','굿즈','아령 모양 공식 응원봉. 팬 투표로 정해졌어요.'],
+ ['응꾸','굿즈','응원봉 꾸미기. 공연 전에 다들 한 번씩 해요.'],
+ ['플리랩 PLLI-LAB','굿즈','2025년 10월 나온 공식 커스텀 굿즈 제작 앱.'],
+ ['십카페','장소','공식 상설 카페 ASTERUM 433-10. 이름 끝자리를 따서 불러요.']
+];
+const drawGL=q=>{q=(q||'').trim().toLowerCase();const l=GL.filter(g=>!q||g.join(' ').toLowerCase().includes(q));$('#gl').innerHTML=l.length?l.map(g=>`<div><dt>${g[0]}<small>${g[1]}</small></dt><dd>${g[2]}</dd></div>`).join(''):'<p style="color:var(--dim)">찾는 말이 없어요.</p>'};
+drawGL();$('#gsr').addEventListener('input',e=>drawGL(e.target.value));
+
+/* ===== 크레딧 ===== */
+const CR=[
+ ['ASTERUM','2023.03',[['기다릴게',1,'PLAVE, EL CAPITXN','PLAVE, EL CAPITXN','작곡가를 못 구해 직접 만든 데뷔곡'],['Pixel world',0,'PLAVE, Arte, PRNCE, Fascinador','같음','']]],
+ ['ASTERUM : The Shape of Things to Come','2023.08',[['왜요 왜요 왜?',0,'PLAVE, EL CAPITXN, 이동완','같음',''],['여섯 번째 여름',1,'PLAVE, EL CAPITXN, kyaku, 이동완','같음',''],['I Just Love Ya',0,'PLAVE, HANGANG, Ryan Shin, Green Elephant','같음',''],['Dear. PLLI',0,'PLAVE, YEZI','같음','플리에게 쓰는 편지 같은 곡'],['외계어 송 DEMO',0,'PLAVE, GC','같음','CD에만 수록']]],
+ ['Merry PLLIstmas','2023.12',[['Merry PLLIstmas',1,'PLAVE, WWW, Arte, Louis, Fascinador','같음','']]],
+ ['ASTERUM : 134-1','2024.02',[['WAY 4 LUV',1,'PLAVE, EL CAPITXN','같음','버추얼 최초 지상파 음악방송 1위'],['Watch Me Woo!',0,'PLAVE, Arte, Revin, YEZI, Fascinador','같음',''],['버추얼 아이돌',0,'PLAVE, SAKAZAN','같음','편견에 대한 정면 답장'],['From',0,'PLAVE, EL CAPITXN, Abim, Owl, Zenur, 조인우','같음',''],['우리 영화',0,'PLAVE, yeol, viewhorse','같음','']]],
+ ['Pump Up The Volume!','2024.08',[['Pump Up The Volume!',1,'PLAVE, viewhorse, yeol, DOHY','같음','라이브 중 즉석 멜로디에서 출발']]],
+ ['Caligo Pt.1','2025.02',[['Dash',1,'PLAVE','PLAVE, EL CAPITXN, ZENUR',''],['Chroma Drift',0,'PLAVE','PLAVE, SAKAZAN, Abim, Collin',''],['RIZZ',0,'PLAVE','PLAVE, yeol, viewhorse, 이동완, Arte, Revin, Owl',''],['Island',0,'Adrian Mckinnon, PLAVE','PLAVE, SAKAZAN, SKINNER BOX, 이동완, Green Elephant',''],['12:32 (A to T)',0,'PLAVE','PLAVE, WWW, YEZI','']]],
+ ['かくれんぼ · 숨바꼭질','2025.06 · 09',[['かくれんぼ',1,'UTA, JUN','PLAVE, SAKAZAN, Green Elephant','일본어 가사는 일본 작사가'],['숨바꼭질 (Hide and Seek)',0,'PLAVE','PLAVE, SAKAZAN, Green Elephant','']]],
+ ['PLBBUU','2025.11',[['BBUU!',1,'PLAVE','PLAVE, viewhorse, yeol',''],['봉숭아',0,'PLAVE','PLAVE, 1Hz, WWW, 차준환','고척 떼창 곡']]],
+ ['Caligo Pt.2','2026.04',[['Born Savage',1,'PLAVE','PLAVE, HANGANG, WWW, MeQue',''],['흥흥흥 (feat. SOLE)',0,'PLAVE','PLAVE, viewhorse, yeol',''],['꽃송이들의 퍼레이드',0,'PLAVE','PLAVE, YEZI, DBLV',''],['Lunar Hearts',0,'PLAVE','PLAVE, 1Hz, SKINNER BOX, GPLP',''],['그런 것 같아',0,'PLAVE','PLAVE, Revin, Arte, HARA, SKINNER BOX, Siu','']]],
+ ['HYPERDRIVE','2026.10',[['Star Trace',1,'PLAVE 외 영어 작사진','PLAVE, HANGANG, MeQue, viewhorse, yeol','인천에서 처음 공개된 곡'],['꾼',0,'PLAVE','PLAVE, viewhorse, yeol, ADORA',''],['푸른 하늘에 단비',0,'PLAVE','PLAVE, HANGANG, MeQue, Cleanwater',''],['The Answer Is Yes',0,'PLAVE','PLAVE, WWW, ryukki, MeQue',''],['Rewind',0,'PLAVE','KENZIE, no2zcat, JSONG, Rouno','작곡엔 참여하지 않은 곡']]]
+];
+$('#cred').innerHTML=`<thead><tr><th scope="col">곡</th><th scope="col">앨범</th><th scope="col">작사</th><th scope="col">작곡</th></tr></thead><tbody>${CR.flatMap(a=>a[2].map(s=>`<tr><td data-l="곡"><b>${esc(s[0])}</b>${s[1]?'<span class="tt">타이틀</span>':''}${s[4]?`<small>${s[4]}</small>`:''}</td><td data-l="앨범"><span class="al2">${esc(a[0])}</span><small>${a[1]}</small></td><td data-l="작사">${esc(s[2])}</td><td data-l="작곡">${s[3]==='같음'?esc(s[2]):esc(s[3])}</td></tr>`)).join('')}</tbody>`;
+
+/* ===== 셋리스트 ===== */
+const SET=[
+ ['Hello, Asterum!','첫 팬콘서트 · 2024.04.13 올림픽홀 (첫날)',['h:Opening','기다릴게','h:Talk','I Just Love Ya','왜요 왜요 왜?','버추얼 아이돌','h:유닛·솔로','내 손을 잡아|밤비 솔로 · 아이유','Lit|은호 솔로','Next Level|밤비·은호 · aespa','The Search|하민 솔로 · NF','h:VCR','여섯 번째 여름|밴드 ver.','Drowning|노아 솔로 · WOODZ','Watch Me Woo!','On The Ground|예준 솔로 · ROSÉ','From','Dear. PLLI','WAY 4 LUV','h:Encore','Merry PLLIstmas|오케스트라 ver.','우리 영화','Pixel world']],
+ ['DASH: Quantum Leap','첫 아시아투어 · 2025.08 서울 KSPO DOME',['h:Zero Gravity','Watch Me Woo!','버추얼 아이돌','RIZZ|안무 첫 공개','h:One Gravity','Island','12:32 (A to T)','여섯 번째 여름','From','Dear. PLLI','h:Two Gravity','WAY 4 LUV|밴드 소개','Dash|댄서 소개','Chroma Drift','Pink Venom|BLACKPINK 커버','h:챌린지 코너','날마다 다른 유닛 커버|Pookie 밤비·은호 / TOO BAD 예준·밤비 / I WANT IT 예준·노아','I Just Love Ya','Pump Up The Volume!','기다릴게','Pixel World','h:Encore','왜요 왜요 왜?','Merry PLLIstmas','우리 영화']],
+ ['DASH: Quantum Leap 앙코르','2025.11.21–22 고척스카이돔',['h:Zero Gravity','Watch Me Woo!','버추얼 아이돌','RIZZ','h:One Gravity','Island','12:32 (A to T)','여섯 번째 여름','From','Dear. PLLI','h:Two Gravity','WAY 4 LUV','Dash','Chroma Drift','주문-MIROTIC|동방신기 커버','h:홍대 버스킹 코너','잊혀지다|밤비','Hello|하민','자작곡|예준','ベテルギウス|노아','But Your Idol|은호 자작곡','I Just Love Ya','Pump Up The Volume!','숨바꼭질 (Hide and Seek)','기다릴게','Pixel World','h:Encore','BBUU!|신곡','왜요 왜요 왜?','봉숭아','Merry PLLIstmas','우리 영화']],
+ ['KEEP IT MANIC','첫 월드투어 · 2026.09.12–13 인천문학경기장',['h:Opening','여섯 번째 여름','숨바꼭질 (Hide and Seek)','WAY 4 LUV','h:Talk','꽃송이들의 퍼레이드','흥흥흥','Chroma Drift|재즈 ver.','Close To You|예준 솔로 · 카펜터스','TASTE|은호 솔로 · JUNNY','Spider|하민 솔로 · 호시','h:VCR','Watch Me Woo!|국악 ver.','RIZZ|국악 ver.','Good Boy Gone Bad|노아 솔로 · TXT','Sherlock|밤비 솔로 · SHINee','h:Talk','버추얼 아이돌 + But Your Idol|록 ver.','Dash','Born Savage','Pump Up The Volume!','그런 것 같아|안무 첫 공개','Pixel World','우리 영화','h:Encore','떼창|첫날 봉숭아 / 둘째 날 I Just Love Ya','Star Trace|발매 전 첫 공개','Lunar Hearts','기다릴게|발라드 ver.']]
+];
+$('#sets').innerHTML=SET.map((s,i)=>{let n=0;return `<details${i===SET.length-1?' open':''}><summary><b>${s[0]}</b><small>${s[1]}</small></summary><ol>${s[2].map(x=>{if(x.startsWith('h:'))return `<li class="h">${x.slice(2)}</li>`;const [a,b]=x.split('|');return `<li><span class="n">${++n}</span>${esc(a)}${b?`<em>${esc(b)}</em>`:''}</li>`}).join('')}</ol></details>`}).join('');
+const CHANT=[['T_gJpnjJsnk','기다릴게','데뷔곡 · 무대로 익히기'],['KhPe6jC-jaQ','여섯 번째 여름','공식 응원법'],['jF4B7Yvct-c','왜요 왜요 왜?','예준·하민이 알려 주는 공식 응원법'],['tRSvtYMjsxw','WAY 4 LUV','공식 가이드'],['zLLHEZp_gbM','Pump Up The Volume!','공식 가이드'],['9FopMGItmOw','Dash','공식 가이드 · 조회수 30만'],['lSNygjXQ8fc','かくれんぼ','공식 가이드 (일본어)'],['mGqYMma_YIk','숨바꼭질 (Hide and Seek)','공식 가이드'],['ma3evv4vnW0','BBUU!','공식 가이드'],['fVH5atHZtys','Born Savage','공식 가이드'],['2UZ4MLjFDG0','Star Trace','공식 가이드'],['IYojNEdcvbg','기다릴게 비공식 응원법 by 댄라즈','2024.03.21 밤비·하민 라이브']];
+$('#vchant').innerHTML=CHANT.map(c=>vcard(c[0],c[1],c[2])).join('');
+
+/* ===== D-day ===== */
+const EV=[{y:2027,m:1,d:22,t:'월드투어 앙코르 고척돔',c:'#ff5a64'},{y:2027,m:3,d:12,t:'데뷔 4주년',c:'#9fd0ff'}];
+const DD=[...AN.map(a=>({...a,x:nextDate(a.m,a.d)})),...EV.map(e=>({...e,x:new Date(e.y,e.m-1,e.d)}))].filter((a,i,arr)=>days(a.x)>=0&&!(a.t==='데뷔 기념일'&&arr.some(b=>b.t==='데뷔 4주년'&&+b.x===+a.x))).sort((a,b)=>a.x-b.x);
+$('#dd').innerHTML=DD.map(a=>`<div style="--c:${a.c}"><b>${days(a.x)===0?'D-DAY':'D-'+days(a.x)}</b><span>${a.t}</span><small>${a.x.getFullYear()}.${String(a.m).padStart(2,'0')}.${String(a.d).padStart(2,'0')}</small></div>`).join('');
+
+/* ===== 어록 ===== */
+const WQ=[
+ ['y','여러분 덕분에 제 인생에 불가능이란 단어는 없어졌다.','2024.10 Hello, Asterum! 앙코르 마지막 인사','https://www.wikitree.co.kr/articles/989458'],
+ ['e','플리와 함께 버추얼이라는 편견과 섣부른 판단들을 하나씩 깨부수고 있는게 너무 자랑스럽다','2024.10 Hello, Asterum! 앙코르','https://www.wikitree.co.kr/articles/989458'],
+ ['n','주시는 사랑 절대 당연하게 생각하지 않는다','2024.10 Hello, Asterum! 앙코르','https://www.wikitree.co.kr/articles/989458'],
+ ['n','한쪽만 커지면 비대칭 되니까 눈 위까지 올려야 정확하게 먹는다','2024.10 앙코르, 플리와 함께한 사이드 레터럴 레이즈 시간','https://www.wikitree.co.kr/articles/989458'],
+ ['e','너 말이야 너','2024.10 앙코르, 가까이 다가간 무대에서','https://www.wikitree.co.kr/articles/989458'],
+ ['h','중요한 건 이게 꿈이 아닌 현실이라는 겁니다.','2025.11 고척돔 앙코르',''],
+ ['e','이거 라이브예요','2025.11 고척돔, 「Dear. PLLI」 휘파람 뒤에','https://www.newsis.com/view/NISX20251120_0003411341'],
+ ['b','트루먼쇼가 아니냐','2025.11 고척돔, 꽉 찬 객석을 보고','https://www.newsis.com/view/NISX20251120_0003411341'],
+ ['y','수상할 정도로 응원법을 잘 안다','2025.11 고척돔, 커버곡 응원법을 척척 따라 하는 플리에게','https://www.newsis.com/view/NISX20251120_0003411341'],
+ ['y','살면서 생일에 콘서트를 해볼 일이 있을까 생각했는데 이렇게 큰 콘서트를 열 수 있게 돼 감격스럽다','2026.09.12 인천문학경기장, 예준 생일','https://www.wikitree.co.kr/articles/1159055'],
+ ['e','말도 안 되는 기적을 선물해줘서 고맙다','2026.09 인천문학경기장','https://www.wikitree.co.kr/articles/1159055'],
+ ['b','이렇게 넓은 곳에서 플리들을 한눈에 볼 수 있어 감격스럽다','2026.09 인천문학경기장','https://www.wikitree.co.kr/articles/1159055'],
+ ['n','믿어줘서 고맙다는 말을 하고 싶고, 보답할 수 있는 사람이 되겠다. 내 삶의 이유들, 너무 사랑한다','2026.09 인천문학경기장','https://www.wikitree.co.kr/articles/1159055'],
+ ['h','이런 행복한 표정을 보려고 무대에 서는 것 같다','2026.09 인천문학경기장','https://www.wikitree.co.kr/articles/1159055'],
+ ['h','오늘의 사자성어. 플평플만. 플레이브와 평생 함께하고 플리만 있으면 됨.','위버스 포스트','https://weverse.io/plave/artist/4-208367282'],
+ ['y','1000번째 행복한 순간 끝. 지금 1001번째의 행복한 순간에도 부디 잘 부탁드립니다.','위버스 포스트, 데뷔 1000일','https://weverse.io/plave/artist/3-215392533'],
+ ['n','아름답네요 우리 플리들 (나 시력 10.0이라 온콘 플리도 다 보임)','위버스 포스트','https://weverse.io/plave/artist/4-214618548'],
+ ['y','작곡즈 진심 찢었다. 이제 댄라즈가 찢어주세요.','위버스 포스트','https://weverse.io/plave/artist/4-169662525']
+];
+let wk='';
+const drawWQ=()=>{$('#qf').innerHTML=`<button type="button" data-k="" aria-pressed="${!wk}">전체</button>`+M.map(m=>`<button type="button" data-k="${m.k}" style="--c:${m.c}" aria-pressed="${wk===m.k}">${m.n}</button>`).join('');$('#qg').innerHTML=WQ.filter(q=>!wk||q[0]===wk).map(q=>{const m=MK[q[0]];return `<figure style="--c:${m.c}"><blockquote>${esc(q[1])}</blockquote><figcaption><b>${m.n}</b>${q[3]?`<a href="${q[3]}">${q[2]}</a>`:q[2]}</figcaption></figure>`}).join('')};
+$('#qf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;wk=b.dataset.k;drawWQ()});drawWQ();
+
+
+/* ===== 반전 매력 ===== */
+const GAP=[
+ {g:1,k:'e',n:'은호',from:'메인래퍼',to:'발라드 장인',p:'랩 담당인데, 커버곡을 올렸다 하면 조회수가 몇백만씩 나와요. 「Loving You Girl」은 467만 회, 생일 선물 「Rewrite The Stars」는 331만 회. 팬들 사이 별명이 "발라드 지배자, 메인래퍼"예요.',v:[['6t76i9ksZJE','Loving You Girl 커버','공식 · 2023.10 · 조회수 467만'],['VNz4afgxVhA','Rewrite The Stars','공식 생일 선물 · 2024.06 · 331만'],['RGcia0MYEKE','은호의 한 소절만, 발라드 지배자 메인래퍼','팬 편집 · 2025.09']]},
+ {g:1,k:'n',n:'노아',from:'메인보컬',to:'랩하는 보컬',p:'맑은 고음의 메인보컬이 랩도 찢어요. 랩 커버 「붕붕」은 462만 회, 「걘 아니야 Pt.2」는 428만 회. 은호와의 노라인 오토튠 노래방은 "랩하는 보컬과 노래하는 래퍼"로 불렸어요.',v:[['4XYieoC_WeM','붕붕 (원곡 김하온)','공식 · 2024.04 · 462만'],['aUw8wfmuKPY','걘 아니야 Pt.2 (원곡 페노메코)','공식 · 2024.04 · 428만'],['mbRCYS4bJl4','노라인 오토튠 무한 제공 노래방','공식 라이브 · 2023.12.06 · 26만'],['ydWPTZKCowQ','랩노아 모음','팬 편집 · 2024.09']]},
+ {g:1,k:'b',n:'밤비',from:'메인댄서',to:'고음 담당 보컬',p:'안무를 짜는 메인댄서인데 팀의 시원한 고음도 맡아요. 생일 선물로 부른 「Pretender」는 564만 회로 멤버 개인 커버 중에서도 손꼽혀요. 고척 앙코르 버스킹 코너에선 「잊혀지다」를 불렀어요.',v:[['9SA6degN604','Pretender','공식 생일 선물 · 2024.07 · 564만'],['AklIOnuLFVA','메인댄서인데요 고음 담당입니다','팬 편집 · 2025.02'],['qwwMpS0vBz8','고척 앙코르 「잊혀지다」','팬 직캠 · 2025.11.22']]},
+ {g:1,k:'h',n:'하민',from:'메인댄서 · 막내',to:'트로트 신동',p:'태권도 검은띠 막내 댄서가 라이브만 켜면 꺾기 신공을 보여 줘요. 「진또배기」 「막걸리 한잔」으로 "효자가수 유하민"이 됐고, 노아와는 진또배기 트로트 대전까지 벌였어요.',v:[['NXaROBpKRjc','노아&하민의 진또배기 트로트 대전','공식 라이브 · 2023.05.19'],['L1Kz0W3dKPI','설날 재롱잔치, 트로트 한 사발','공식 라이브 · 2026.02.19'],['qWQbhENdfgo','하마터면 트롯계에 유하민 뺏길 뻔','팬 편집 · 2024.05'],['BJjSgXVqSSI','효자가수 유하민, 진또배기 외 3곡','팬 편집 · 2023.06']]},
+ {g:2,k:'ye',n:'예준 · 은호',from:'작곡즈',to:'춤은 좀…',p:'곡은 기가 막히게 만드는데 춤은 영 쉽지 않은 두 사람. 안무를 배울 때마다 막내 하민이 "하민쌤"이 되고, 은호는 춤 놀림 모음이 따로 있을 정도예요. 그래도 무대에선 결국 해내는 게 포인트.',v:[['7tdztf1b7ns','하민쌤 도와줘요! 대환상쇼 댄스 예라인','팬 편집 · 2023.05 · 31만'],['OMkMXHdJVGI','은호 놀리기 모음 (춤 편)','팬 편집 · 2023.10 · 11만'],['W_EzQ_PVOME','가비걸 웃음버튼 도은호','팬 클립 · 2024.07 · 37만']]},
+ {g:2,k:'y',n:'예준',from:'리더 · 메인보컬',to:'래퍼 남갱갱',p:'메인보컬 예준이 랩을 하면 이상하게 귀여워져요. 데뷔 전 은호 "도선생"에게 랩 수업을 받던 라이브부터 자작랩 「잠깐 기다리면」, 즉석 푸드랩까지. 이때 래퍼 이름이 남갱갱이에요.',v:[['nVN7D592AHQ','도선생과 남갱갱의 랩 클래스','공식 라이브 · 2023.01.27 · 데뷔 전'],['HyQyd6czf7I','잠깐 기다리면, 메보는 랩을 찢어','공식 라이브 · 2024.01.19 · 40만'],['vKuK4DryZmY','예주니 자작랩 「잠깐 기다리면」 하이라이트','팬 편집 · 2024.01'],['Cqv5-xgMsW4','푸드랩 (Free style)','팬 클립 · 2024.01']]}
+];
+const gapHTML=g=>`<article style="--c:${MK[g.k[0]].c}"><header>${dots(g.k)}<b>${g.n}</b><span class="sw"><s>${g.from}</s>→<strong>${g.to}</strong></span></header><p>${g.p}</p><div class="vg">${g.v.map(v=>vcard(v[0],v[1],v[2])).join('')}</div></article>`;
+$('#gap1').innerHTML=GAP.filter(g=>g.g===1).map(gapHTML).join('');
+$('#gap2').innerHTML=GAP.filter(g=>g.g===2).map(gapHTML).join('');
+
+
+/* 소개 */
+$('#kp').innerHTML=[['12','화면'],['5','멤버 개인 페이지'],['300+','영상 카드'],['120','사실 확인 항목']].map(k=>`<div class="card"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+$('#proc').innerHTML=[['자료 조사','공식 홈페이지, 나무위키, 기사로 데뷔부터 지금까지 정리'],['첫 구성','연대기·멤버·유닛·음악·공연·팬 화면과 유닛 조합기'],['고화질 사진','작은 앨범 커버 대신 공식 홈페이지 원본 사진으로 교체'],['신비로운 디자인','어두운 우주와 별빛 톤으로 전체 리디자인'],['영상 모음','라이브, 커버곡, 인기 영상, 공개방송 따로 모으기'],['세계관 중심 음악','앨범마다 세계관 이야기를 먼저, 므메미무까지'],['데뷔 서사','서른 명의 라이브부터 스타디움까지 Act I~IV, 울컥 모먼트'],['버추얼 탭','오류 모음, AI 오해, 차별성, 결국 사람이 한다'],['팬 문화','십카페, 응원봉 히스토리와 응꾸, 응원봉 사진'],['사실 확인','약 120개 항목을 공식 자료·기사와 대조해 수정'],['팬 콘텐츠 7종','입덕 가이드, 크레딧, 셋리스트, 응원법, D-day, 어록, 용어 사전'],['반전 매력','래퍼의 발라드, 보컬의 랩, 댄서의 트로트'],['최근 소식과 정리','최근 소식 몰아보기, 음반 기록 카드, 하단과 사이트 소개']].map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
+
+$('#vtalk').innerHTML=[['shmNJpwi-DY','기술이 만들어낸 이야기, 플레이브','2023.11 · K-POP RADAR 콘퍼런스 · 박다겸 블래스트 CSO'],['NAmnD-8NXvI','버추얼 아이돌 그룹 플레이브의 탄생 과정과 기술 이야기','2023 · 언리얼 페스트 서울 · 이현우 · 조회수 18만'],['i0KWoUjH28o','플레이브의 WAY 4 LUV 뮤직비디오 제작기','2024.10 · 언리얼 페스트 서울 · 이현우, 이예송'],['Mc-exBEJ2Og','언리얼 엔진으로 전례 없는 경험을 제공하는 PLAVE','2024.12 · 언리얼 엔진 공식 사례 영상'],['SD-LM4fOLPY','언리얼 엔진으로 확장하는 버추얼 아이돌의 세계','2026 · 언리얼 페스트 서울 · 이현우']].map(v=>vcard(v[0],v[1],v[2])).join('');
+$('#vcrew').innerHTML=[['KZCv57FUT9s','아시아 투어 비하인드 #5','공식 · 2025.12.26 · 56분'],['9q_T5JHv0po','월드 투어 비하인드 #1','공식 · 2026.11.24'],['zpdq8cdYxD0','월드 투어 비하인드 #2','공식 · 2026.12'],['YlTe6mgfCos','첫 팬콘서트 비하인드 라이브','공식 라이브 · 2024.04'],['MsIfeqMfOpA','음악중심 사전녹화 현장 최초 공개','MBCkpop · 2026.04.23']].map(v=>vcard(v[0],v[1],v[2])).join('');
+/* routing */
+const VIEWS=['home','guide','story','world','virtual','members','units','music','video','live','fan','about'];
+const route=()=>{
+ const h=location.hash.slice(1)||'home',mm=M.find(m=>m.id===h),sub=h.startsWith('about-')?h:null,v=mm?'members':sub?'about':(VIEWS.includes(h)?h:'home');
+ VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);
+ document.querySelectorAll('#tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $('#mlist').hidden=!!mm;$('#mpage').hidden=!mm;
+ if(mm)$('#mpage').innerHTML=mpage(mm);
+ if(v==='world'&&pendingCh){const c=pendingCh;pendingCh=null;if(document.getElementById('ch-'+c)){showCh(c);requestAnimationFrame(()=>$('#chf').scrollIntoView());return}}
+ if(sub){const s=document.getElementById(sub);if(s){requestAnimationFrame(()=>s.scrollIntoView());return}}
+ window.scrollTo(0,0);
+};
+addEventListener('hashchange',route);route();
+}
+
+/* 가로 줄 화살표 */
+const rowUI=()=>{document.querySelectorAll('.vrow').forEach(r=>{if(r.parentElement.classList.contains('rw'))return;const w=document.createElement('div');w.className='rw';w.style.marginTop=getComputedStyle(r).marginTop;r.before(w);w.append(r);w.insertAdjacentHTML('beforeend','<button type="button" class="rb p" aria-label="이전">‹</button><button type="button" class="rb n" aria-label="다음">›</button>');const upd=()=>{const max=r.scrollWidth-r.clientWidth;w.classList.toggle('nos',max<4);w.classList.toggle('l',r.scrollLeft>4);w.classList.toggle('l0',r.scrollLeft<=4);w.classList.toggle('r',r.scrollLeft>=max-4)};r.addEventListener('scroll',upd,{passive:true});new ResizeObserver(upd).observe(r);upd();w.querySelector('.p').onclick=()=>r.scrollBy({left:-r.clientWidth*.9});w.querySelector('.n').onclick=()=>r.scrollBy({left:r.clientWidth*.9})})};
+new MutationObserver(()=>rowUI()).observe(document.body,{childList:true,subtree:true});
+rowUI();
+{const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* 긴 목록 접기 */
+const mq=matchMedia('(max-width:600px)');
+const CL=[['#vcover',4,12,'곡'],['.vg',4,8,'편'],['#gl',8,14,'개'],['#qg',4,6,'개'],['#rn',5,8,'개'],['#ulist',6,12,'개'],['#cred tbody',8,14,'곡'],['ul.chem',4,8,'개'],['#tl',2,3,'년'],['#fest',5,8,'개'],['#award',5,8,'개']];
+const clampEl=(el,nm,nd,u)=>{const kids=[...el.children];const n=mq.matches?nm:nd;const fresh=kids.length&&!kids[0]._ck;const sig=kids.length+':'+n+':'+(el.dataset.open||'');if(!fresh&&el.dataset.cs===sig)return;el.dataset.cs=sig;kids.forEach(k=>k._ck=1);
+ const anchor=el.tagName==='TBODY'?(el.closest('.scroll')||el.closest('table')):el;let b=anchor.nextElementSibling;if(!(b&&b.classList.contains('clb')))b=null;
+ const need=kids.length>n+1,open=el.dataset.open==='1';
+ kids.forEach((k,i)=>k.classList.toggle('cut',need&&!open&&i>=n));
+ if(!need){b&&b.remove();return}
+ if(!b){anchor.insertAdjacentHTML('afterend','<div class="clb"><button type="button"></button></div>');b=anchor.nextElementSibling;b.firstChild.onclick=()=>{const o=el.dataset.open==='1';el.dataset.open=o?'':'1';clampEl(el,nm,nd,u);if(o){const s=el.closest('section')||el;const y=s.getBoundingClientRect().top;if(y<0)s.scrollIntoView()}}}
+ b.firstChild.textContent=open?'접기':`${kids.length-n}${u} 더 보기`;
+};
+const clampAll=()=>{const seen=new Set();CL.forEach(([s,a,d,u])=>document.querySelectorAll(s).forEach(el=>{if(seen.has(el)||el.closest('.gap'))return;seen.add(el);clampEl(el,a,d,u)}))};
+mq.addEventListener('change',()=>{document.querySelectorAll('[data-cs]').forEach(e=>e.dataset.cs='');clampAll()});
+
+/* 섹션 바로가기 */
+const JL=[['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
+const jl=t=>(JL.find(([k])=>t.includes(k))||[0,t.split(',')[0]])[1];
+const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage').forEach(c=>{
+ if(c.querySelector('.jump'))return;
+ const secs=[...c.querySelectorAll(':scope>section,:scope>#acts>section')].filter(s=>!s.matches('.hero,.hero2,.vh')&&s.querySelector('h2'));
+ if(secs.length<3)return;
+ const nav=document.createElement('nav');nav.className='jump';nav.setAttribute('aria-label','이 페이지 바로가기');
+ nav.innerHTML='<div class="w">'+secs.map((s,i)=>`<button type="button" data-i="${i}">${esc(jl(s.querySelector('h2').textContent.replace(/\s+/g,' ')))}</button>`).join('')+'</div>';
+ let an=secs[0];while(an.parentElement!==c)an=an.parentElement;an.before(nav);nav._secs=secs;
+ nav.onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=secs[+b.dataset.i];window.scrollTo({top:s.getBoundingClientRect().top+scrollY-$('.bar').offsetHeight-nav.offsetHeight+2})};
+});
+const jumpSpy=()=>{const bh=$('.bar').offsetHeight;document.documentElement.style.setProperty('--bh',bh+'px');document.querySelectorAll('.jump').forEach(nav=>{if(!nav.offsetParent)return;let k=-1;nav._secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<bh+nav.offsetHeight+120)k=i});nav.querySelectorAll('button').forEach((b,i)=>{const on=i===k;if((b.getAttribute('aria-current')==='true')!==on){b.setAttribute('aria-current',on);if(on){const w=nav.firstChild;w.scrollTo({left:b.offsetLeft-w.clientWidth/2+b.offsetWidth/2,behavior:'smooth'})}}})})};
+addEventListener('scroll',jumpSpy,{passive:true});addEventListener('resize',jumpSpy);
+let mqf=0;const tidy=()=>{if(mqf)return;mqf=requestAnimationFrame(()=>{mqf=0;clampAll();jumps();jumpSpy()})};
+new MutationObserver(tidy).observe(document.body,{childList:true,subtree:true});
+document.querySelectorAll('table.vs,table.cmp').forEach(tb=>{const h=[...tb.querySelectorAll('thead th')].map(x=>x.textContent.trim());tb.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=(h[i]||'').replace('일반 K-pop 아이돌','일반 아이돌')}))});
+document.querySelectorAll('#tabs a').forEach(a=>{const e={home:'Home',guide:'Start here',story:'Our story',world:'Universe',virtual:'Behind the screen',members:'Members',units:'Units',music:'Music',video:'Videos',live:'Stage',fan:'For PLLI',about:'About'}[a.getAttribute('href').slice(1)];if(e)a.dataset.en=e});
+const bar=$('.bar'),mb=$('#mbtn');
+const setMenu=o=>{bar.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+mb.onclick=e=>{e.stopPropagation();setMenu(!bar.classList.contains('open'))};
+document.addEventListener('click',e=>{if(bar.classList.contains('open')&&(!bar.contains(e.target)||e.target.closest('#tabs a')))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const curT=()=>{const a=document.querySelector('#tabs a[aria-current=page]');$('#curtab').textContent=a?a.textContent:''};
+addEventListener('hashchange',curT);curT();
+clampAll();jumps();jumpSpy();
+addEventListener('hashchange',()=>requestAnimationFrame(()=>{const a=document.querySelector('#tabs a[aria-current=page]');if(a){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}}));
+}
+</script>
+</body>
+</html>
