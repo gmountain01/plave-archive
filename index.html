@@ -584,6 +584,24 @@ footer .src2>p{margin-top:12px}
 @media(min-width:601px){#v-virtual .tips{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .flt,.qf{margin-bottom:30px}
 #chf{margin-bottom:36px}
+/* 새 소식 팝업 */
+.newsp{position:fixed;right:24px;bottom:24px;z-index:60;width:350px;max-width:calc(100vw - 32px);background:linear-gradient(160deg,#17172e,#0c0c1c);border:1px solid rgba(200,195,255,.3);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 40px rgba(140,150,255,.18);padding:20px 22px 0;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s;pointer-events:none;color:var(--ink)}
+.newsp.on{opacity:1;transform:none;pointer-events:auto}
+.np-h{display:flex;align-items:center;gap:9px}
+.np-h b{font-size:17px;font-weight:700}
+.np-h small{font-size:12px;color:var(--dim)}
+.np-dot{width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow);animation:npd 2s ease-in-out infinite}
+@keyframes npd{50%{opacity:.4}}
+.np-x{margin-left:auto;border:0;background:#ffffff14;width:30px;height:30px;border-radius:50%;font-size:18px;line-height:1;cursor:pointer;color:var(--ink)}
+.newsp ul{list-style:none;margin:14px 0 0;padding:0}
+.newsp li{display:grid;grid-template-columns:78px 1fr;gap:10px;font-size:14px;line-height:1.5;padding:9px 0;border-top:1px solid var(--line)}
+.newsp li time{color:var(--glow);font-weight:600;font-size:13px}
+.np-go{display:block;margin-top:10px;font-size:14px;font-weight:600;color:var(--glow);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;font-family:inherit}
+.np-f{display:flex;margin:14px -22px 0;border-top:1px solid var(--line)}
+.np-f button{flex:1;border:0;background:none;padding:13px 0;font:inherit;font-size:13px;color:var(--soft);cursor:pointer}
+.np-f button+button{border-left:1px solid var(--line);color:var(--ink);font-weight:600}
+@media(max-width:600px){.newsp{left:16px;right:16px;width:auto;bottom:calc(16px + env(safe-area-inset-bottom));padding:18px 18px 0}.np-f{margin:14px -18px 0}}
+@media(prefers-reduced-motion:reduce){.np-dot{animation:none}}
 /* 접기·바로가기·모바일 */
 .cut{display:none!important}
 .clb{margin-top:18px;display:flex;justify-content:center}
@@ -1479,6 +1497,7 @@ $('#news').innerHTML=[
 
 /* 최근 소식 */
 const RN=[
+ ['2026.12.19','RE:PLAVE 「태권도」','콘텐츠','라이브 명장면 다시 보기 세 번째 편. 이번엔 태권도 하던 그 장면이에요.','w-NFZ3Mu7rE'],
  ['2026.12.15','월드투어 비하인드 #4','콘텐츠','KEEP IT MANIC 비하인드가 11월 24일부터 매주 올라오고 있어요.','QhOzFOcjuKI'],
  ['2026.12.14','PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」','콘텐츠','멤버들이 예고 없이 깜짝 선물처럼 올리는 새 콘텐츠 PL:SENT(플레젠트). 첫 회는 플리 투표로 뽑는 MC 선발전이에요.','BaEyXEncerY'],
  ['2026.12.14','휴식 끝, 활동 재개','소식','11월 23일부터 3주 동안 쉬면서 다음 앨범을 준비했어요. 쉬는 동안에도 멤버별 개인 라이브로 플리를 만났어요.',''],
@@ -1908,6 +1927,17 @@ document.addEventListener('click',e=>{if(bar.classList.contains('open')&&(!bar.c
 addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 const curT=()=>{const a=document.querySelector('#tabs a[aria-current=page]');$('#curtab').textContent=a?a.textContent:''};
 addEventListener('hashchange',curT);curT();
+/* 새 소식 팝업: 새 소식이 생기면 NEWS_ID 날짜와 NEWS 목록만 바꾸면 다시 떠요 */
+{const NEWS_ID='2026-12-20',NEWS=[['12월 19일','RE:PLAVE 「태권도」 공개'],['12월 15일','월드투어 비하인드 #4 공개'],['12월 14일','휴식 끝, PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」'],['1월 22–24일','고척스카이돔 앙코르 콘서트']];
+ const today=new Date().toLocaleDateString('sv');let hide='';try{hide=localStorage.getItem('plave-news-hide')||''}catch(e){}
+ if(hide!==today){const d=document.createElement('aside');d.className='newsp';d.setAttribute('role','dialog');d.setAttribute('aria-label','새 소식');
+  d.innerHTML=`<div class="np-h"><span class="np-dot"></span><b>새 소식</b><small>${+NEWS_ID.slice(5,7)}월 ${+NEWS_ID.slice(8)}일 업데이트</small><button type="button" class="np-x" aria-label="닫기">×</button></div><ul>${NEWS.map(([a,b])=>`<li><time>${esc(a)}</time><span>${esc(b)}</span></li>`).join('')}</ul><button type="button" class="np-go">최근 소식 전체 보기 →</button><div class="np-f"><button type="button" class="np-today">오늘 하루 보지 않기</button><button type="button" class="np-close">닫기</button></div>`;
+  const close=()=>{d.classList.remove('on');setTimeout(()=>d.remove(),300)};
+  d.querySelector('.np-today').addEventListener('click',()=>{try{localStorage.setItem('plave-news-hide',today)}catch(e){}close()});
+  for(const q of ['.np-x','.np-close'])d.querySelector(q).addEventListener('click',close);
+  d.querySelector('.np-go').addEventListener('click',()=>{close();const go=()=>{const r=document.getElementById('rn');if(r){const s=r.closest('section')||r;window.scrollTo({top:s.getBoundingClientRect().top+scrollY-($('.bar').offsetHeight+52)})}};if((location.hash.slice(1)||'home')!=='home'){location.hash='home';setTimeout(go,80)}else go()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&d.isConnected)close()});
+  document.body.append(d);setTimeout(()=>d.classList.add('on'),1200)}}
 clampAll();jumps();jumpSpy();
 addEventListener('hashchange',()=>requestAnimationFrame(()=>{const a=document.querySelector('#tabs a[aria-current=page]');if(a){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}}));
 }
