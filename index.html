@@ -836,6 +836,8 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 #v-note .fk .br{display:block;width:100%;height:auto;margin:2px 0 6px}
 #v-note details.more{margin:6px 0 4px}#v-note details.more summary{cursor:pointer;color:var(--glow);font-size:14px;min-height:40px;display:flex;align-items:center}
 @media(max-width:760px){#v-note .vs2{grid-template-columns:minmax(0,1fr)}#v-note .vsarrow .a{display:inline-block;transform:rotate(90deg)}#v-note .team{grid-template-columns:repeat(2,minmax(0,1fr))}#v-note .nflow li{flex:1 1 33%;min-width:0}#v-note .nflow li:nth-child(3n)::after{display:none}}
+#v-note .opbadge{display:inline-block;margin:0 0 12px;padding:5px 12px;border-radius:999px;background:linear-gradient(135deg,#dfeaff,#e9dcff);color:#0a0a17;font-size:13px;font-weight:700}
+#v-note .opnote{margin:14px 0 0;padding:12px 16px;border-radius:14px;border:1px solid #ffffff2e;background:#ffffff0d;color:#eceaf7;font-size:14.5px;max-width:60ch}
 </style>
 </head>
 <body>
@@ -965,10 +967,12 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
  <section class="hero2" style="padding-top:90px">
   <div class="w ncover">
    <div>
-    <p class="eye">Design notes · 0</p>
+    <p class="eye">Operator's note · 0</p>
+    <p class="opbadge">운영자가 정리해 본 노트</p>
     <h2 style="font-size:clamp(40px,6vw,72px);letter-spacing:-.04em">왜 버추얼<br>이었을까</h2>
-    <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
-    <div class="nleg"><span class="f">파랑 글씨 = 기사·공식 자료로 확인</span><span class="g">노란 메모 = 추측</span><span class="m">초록 메모 = 내 생각</span></div>
+    <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 아카이브 운영자가 혼자 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
+    <p class="opnote">공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
+    <div class="nleg"><span class="f">파랑 글씨 = 기사·공식 자료로 확인</span><span class="g">노란 메모 = 운영자 추측</span><span class="m">초록 메모 = 운영자 생각</span></div>
    </div>
    <div class="np sk" id="n-cover"></div>
   </div>
@@ -997,8 +1001,8 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <p class="f" style="margin-top:12px">대표는 이 일을 하면서 "게임 엔진으로 소통할 수 있겠다"고 봤고, 자체 IP를 만들려고 사내벤처를 시작했다고 말했어요. <span class="src">뉴시스</span></p>
    <div class="dg" id="n-d1"></div>
    <div class="g2">
-    <div class="pi"><b>추측</b>이 다큐가 증명한 건 "그림이어도 사람이 운다"였어요. 그런데 나연이는 정해진 대사만 할 수 있었어요. 그렇다면 다음 질문은 자연스럽게 이거예요. "화면 속 존재가 실시간으로 대답하면 어떨까?"</div>
-    <div class="pi"><b>추측</b>VFX 하는 사람 눈엔 기술보다 "누가 그 안에 들어가느냐"가 더 큰 문제로 보였을 거예요. 나연이는 엄마의 기억으로 만들었지만, 아이돌은 매일 새로운 말을 해야 하니까요.</div>
+    <div class="pi"><b>운영자 추측</b>이 다큐가 증명한 건 "그림이어도 사람이 운다"였어요. 그런데 나연이는 정해진 대사만 할 수 있었어요. 그렇다면 다음 질문은 자연스럽게 이거예요. "화면 속 존재가 실시간으로 대답하면 어떨까?"</div>
+    <div class="pi"><b>운영자 추측</b>VFX 하는 사람 눈엔 기술보다 "누가 그 안에 들어가느냐"가 더 큰 문제로 보였을 거예요. 나연이는 엄마의 기억으로 만들었지만, 아이돌은 매일 새로운 말을 해야 하니까요.</div>
    </div>
   </div>
   <div class="np">
@@ -1008,7 +1012,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
     <li class="f">"버추얼 아이돌로 오리지널 IP를 만들겠다는 생각으로 회사를 차렸다." <span class="src">스포츠경향</span></li>
     <li class="f">"어쩌다 보니 버추얼 아이돌 그룹을 제작하게 됐다." <span class="src">텐아시아</span></li>
    </ul>
-   <div class="pi"><b>추측</b>"처음부터 버추얼 아이돌"과 "어쩌다 보니"가 같이 나와요. 회사는 IP를 만들려고 차렸고, 그 IP가 아이돌이 된 건 하다 보니였다는 뜻 같아요. 그 "하다 보니"에 그때 세상 분위기가 끼어 있었다고 봐요.</div>
+   <div class="pi"><b>운영자 추측</b>"처음부터 버추얼 아이돌"과 "어쩌다 보니"가 같이 나와요. 회사는 IP를 만들려고 차렸고, 그 IP가 아이돌이 된 건 하다 보니였다는 뜻 같아요. 그 "하다 보니"에 그때 세상 분위기가 끼어 있었다고 봐요.</div>
   </div>
   <p class="bridge">그럼 "하다 보니"는 어떤 분위기였을까요. 대표가 회사를 시작한 2021년 무렵, 세상은 이미 그림 캐릭터와 이야기하는 데 꽤 익숙해져 있었어요.</p>
  </div></section>
@@ -1020,8 +1024,8 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <h3>같이 놓고 본 시간표</h3>
    <p class="src" style="margin-top:-4px">파란 줄이 블래스트, 나머지는 바깥 세상이에요. 바깥 세상 날짜는 널리 알려진 시점 기준이에요.</p>
    <div class="tl" id="n-tl"></div>
-   <div class="pi me"><b>내 생각</b>해외에선 버추얼의 성공이 눈에 보였을 거예요. 대표적으로 일본. 그리고 사람들이 실제로 만나는 대신 유튜브나 온라인으로 소통하잖아요. 그걸 생각한 것도 있었을 것 같아요.</div>
-   <div class="pi"><b>추측</b>블래스트가 버추얼 라이브 시스템을 만든 2021년 8월은 한국에서 이세계아이돌이 데뷔한 바로 그달이에요. "한국에서도 된다"는 신호를 같은 시기에 봤을 거예요.</div>
+   <div class="pi me"><b>운영자 생각</b>해외에선 버추얼의 성공이 눈에 보였을 거예요. 대표적으로 일본. 그리고 사람들이 실제로 만나는 대신 유튜브나 온라인으로 소통하잖아요. 그걸 생각한 것도 있었을 것 같아요.</div>
+   <div class="pi"><b>운영자 추측</b>블래스트가 버추얼 라이브 시스템을 만든 2021년 8월은 한국에서 이세계아이돌이 데뷔한 바로 그달이에요. "한국에서도 된다"는 신호를 같은 시기에 봤을 거예요.</div>
   </div>
   <div class="np">
    <h3>이미 있던 것들, 그리고 비어 있던 자리</h3>
@@ -1036,8 +1040,8 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
     <div class="tr" role="row"><b role="rowheader">이터니티</b><span>AI로 만든 얼굴</span><span>아이돌 활동</span></div>
     <div class="tr hi" role="row"><b role="rowheader">플레이브</b><span>실제 사람 5명</span><span>라이브 방송 + 자작곡 + 음방 무대</span></div>
    </div></details>
-   <div class="pi me"><b>내 생각</b>버튜버는 일본 말고 한국에도 있으니까, 다만 일본 버튜버나 미쿠 같은 것과는 차별화가 있는 거지.</div>
-   <div class="pi"><b>추측</b>미쿠와 이터니티는 "사람이 없어도 된다"를 보여 주려 했고, 플레이브는 반대로 "사람이 있다"를 계속 증명하는 쪽을 골랐어요. 일본 버튜버에게서 매일 소통하는 방식을 빌리고, 한국 아이돌에게서 그룹과 무대를 빌린 셈이에요.</div>
+   <div class="pi me"><b>운영자 생각</b>버튜버는 일본 말고 한국에도 있으니까, 다만 일본 버튜버나 미쿠 같은 것과는 차별화가 있는 거지.</div>
+   <div class="pi"><b>운영자 추측</b>미쿠와 이터니티는 "사람이 없어도 된다"를 보여 주려 했고, 플레이브는 반대로 "사람이 있다"를 계속 증명하는 쪽을 골랐어요. 일본 버튜버에게서 매일 소통하는 방식을 빌리고, 한국 아이돌에게서 그룹과 무대를 빌린 셈이에요.</div>
   </div>
   <div class="np">
    <h3>블래스트가 생기기까지</h3>
@@ -1045,7 +1049,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <p class="f">이름은 blast의 b를 virtual의 v로 바꾼 것. 버추얼 붐을 일으키겠다는 뜻이래요.</p>
    <div class="team" id="n-team"></div>
    <p class="src">나무위키 VLAST · 언리얼 페스트 서울 발표 영상</p>
-   <div class="pi"><b>추측</b>멤버 구성이 아이돌 회사가 아니라 게임 회사 같아요. CG, 캐릭터, 엔진. 음악과 매니지먼트를 할 줄 아는 사람은 처음엔 거의 없었다고 봐요. 그래서 더 큰 도박이었어요.</div>
+   <div class="pi"><b>운영자 추측</b>멤버 구성이 아이돌 회사가 아니라 게임 회사 같아요. CG, 캐릭터, 엔진. 음악과 매니지먼트를 할 줄 아는 사람은 처음엔 거의 없었다고 봐요. 그래서 더 큰 도박이었어요.</div>
   </div>
   <p class="bridge">사람도 장비도 게임 회사에 가까운 팀이, 방송만 하는 버튜버가 아니라 아이돌을 하겠다고 나선 거예요. 쉬운 길은 아니었어요.</p>
  </div></section>
@@ -1061,7 +1065,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
     <div><b>생계</b><span class="f">독립 초기엔 먹고살려고 외주 일을 주로 했어요. 그다음 "마음먹고 제작하게 된 것이 플레이브".</span><br><span class="src">스포츠경향</span></div>
     <div><b>닫힌 문</b><span class="f">유통사는 "버추얼 아이돌이 뭔데 음반을 내려고 하냐"며 거절, 공연장 대관도 어렵고, 광고주는 시스템을 이해 못 했어요.</span><br><span class="src">스포츠경향, 텐아시아</span></div>
    </div>
-   <div class="pi me"><b>내 생각</b>솔직히 도박이었다고 봐요. 쉽지 않은 투자와 쉽지 않은 사업이었다고 생각해요.</div>
+   <div class="pi me"><b>운영자 생각</b>솔직히 도박이었다고 봐요. 쉽지 않은 투자와 쉽지 않은 사업이었다고 생각해요.</div>
    <p class="f">대표 본인도 "성공을 장담할 수 없는 상황이었다"고 했어요. <span class="src">텐아시아</span></p>
   </div>
   <div class="np">
@@ -1081,11 +1085,11 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
       <div><time>2023.03.12</time><span class="f">5명이 다 모인 뒤 데뷔 싱글 ASTERUM.</span></div>
       <div><time>2023.03.18</time><span class="f">데뷔 6일 만에 MBC 음악중심 첫 무대.</span></div>
      </div>
-     <div class="pi"><b>추측</b>방송만 할 거면 상반신만 잡아도 충분해요. 연습생 공개 전에 몸 전체를 잡는 스튜디오부터 지었다는 건, 처음부터 춤추는 무대를 생각했다는 뜻으로 읽혀요.</div>
+     <div class="pi"><b>운영자 추측</b>방송만 할 거면 상반신만 잡아도 충분해요. 연습생 공개 전에 몸 전체를 잡는 스튜디오부터 지었다는 건, 처음부터 춤추는 무대를 생각했다는 뜻으로 읽혀요.</div>
     </div>
    </div>
-   <div class="pi me"><b>내 생각</b>음반이 5명이 다 공개된 뒤에 나왔고, 대표가 MBC 출신이니까 음악방송을 염두에 두긴 했을 것 같아요. 뮤직비디오나 춤도 준비하고 있었을 테니까.</div>
-   <div class="pi"><b>추측</b>첫 음방이 하필 MBC였던 건 인연이 있었을 거라고 짐작만 해요. 확인된 건 없어요. 그리고 방송에 "나가는 것"은 계획했어도, 거기서 "통할지"는 몰랐던 것 같아요. 대표도 그걸 직접 말했어요.</div>
+   <div class="pi me"><b>운영자 생각</b>음반이 5명이 다 공개된 뒤에 나왔고, 대표가 MBC 출신이니까 음악방송을 염두에 두긴 했을 것 같아요. 뮤직비디오나 춤도 준비하고 있었을 테니까.</div>
+   <div class="pi"><b>운영자 추측</b>첫 음방이 하필 MBC였던 건 인연이 있었을 거라고 짐작만 해요. 확인된 건 없어요. 그리고 방송에 "나가는 것"은 계획했어도, 거기서 "통할지"는 몰랐던 것 같아요. 대표도 그걸 직접 말했어요.</div>
   </div>
   <p class="bridge">이렇게 판을 깔아 두고도, 정말 될지는 아무도 몰랐어요. 대표 본인도요.</p>
  </div></section>
@@ -1099,7 +1103,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
     <li class="f">"'음악중심' 데뷔 했을 때가 가능성 있겠다고 생각한 시점이었습니다." 무대 뒤 유튜브 구독자가 빠르게 늘었다고 해요.</li>
    </ul>
    <p class="src">뉴시스 2024.04 간담회</p>
-   <div class="pi"><b>추측</b>처음 질문이 "화면 속 존재가 마음을 움직일 수 있을까"였잖아요. 팬아트는 그 답이 처음 눈에 보인 증거였을 거예요. 누가 시키지 않았는데 그림 속 사람을 또 그려 주는 거니까요.</div>
+   <div class="pi"><b>운영자 추측</b>처음 질문이 "화면 속 존재가 마음을 움직일 수 있을까"였잖아요. 팬아트는 그 답이 처음 눈에 보인 증거였을 거예요. 누가 시키지 않았는데 그림 속 사람을 또 그려 주는 거니까요.</div>
   </div>
   <div class="np">
    <h3>그 뒤로</h3>
@@ -2225,7 +2229,7 @@ const NFK=[
  ['곡을 받아서 부르기','멤버가 쓰는 곡','데뷔곡 「기다릴게」 크레딧부터 PLAVE. 곡을 주겠다는 제안이 많아진 뒤에도 멤버들은 "우리가 직접 곡을 만들겠다"는 쪽.','텐아시아','곡을 주는 사람이 없어서 시작된 일이 팀의 색이 됐다고 봐요.'],
  ['다섯 명 한꺼번에 데뷔','한 명씩 라이브로 공개','2022년 9월 예준부터 2023년 1월 하민까지 한 명씩 라이브로 나온 뒤, 2023년 3월 데뷔.','공식 유튜브','노래보다 사람을 먼저 알게 하는 순서. 버튜버의 방식을 아이돌 데뷔 앞에 붙였어요.']];
 const nbr=(a,b)=>`<svg class="br" viewBox="0 0 430 96" role="img" aria-label="버린 안: ${a}. 고른 안: ${b}"><g fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 48h70" stroke="#c9b8ff"/><path d="M90 48C120 48 130 22 160 22h20" stroke="#9492ae" stroke-dasharray="4 6"/><path d="M90 48C120 48 130 74 160 74h20" stroke="#9fd0ff" stroke-width="3"/><path d="M172 16l12 12M184 16l-12 12" stroke="#ff8a9a"/><path d="M171 74l5 5 9-10" stroke="#9fd0ff"/></g><circle cx="20" cy="48" r="5" fill="#c9b8ff"/><text x="194" y="27" font-size="13" fill="#9492ae" text-decoration="line-through">${a}</text><text x="194" y="79" font-size="13.5" font-weight="700" fill="#eaf4ff">${b}</text></svg>`;
-$('#n-forks').innerHTML=NFK.map((f,i)=>`<div class="fk"><span class="n">${i+1}</span>${nbr(f[0],f[1])}<p class="f">${f[2]} <span class="src">${f[3]}</span></p><p class="gs">추측 · ${f[4]}</p></div>`).join('');
+$('#n-forks').innerHTML=NFK.map((f,i)=>`<div class="fk"><span class="n">${i+1}</span>${nbr(f[0],f[1])}<p class="f">${f[2]} <span class="src">${f[3]}</span></p><p class="gs">운영자 추측 · ${f[4]}</p></div>`).join('');
 
 /* 결 시간표 */
 const NTL3=[
