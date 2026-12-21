@@ -929,6 +929,45 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 @media(max-width:420px){#v-note .silh{height:150px}#v-note .screen{width:116px;height:150px}#v-note .bub.b1{top:30px}#v-note .bub.b2{top:60px}}
 #v-note .vs2{align-items:stretch}#v-note .vs2 .vsarrow{align-self:center}#v-note .vs2 figure{display:flex;flex-direction:column}#v-note .vs2 figure>p{margin-top:auto!important;padding-top:12px}
 #v-note .nsec>.w>h2{margin-bottom:28px}#v-note .nsec>.w>h2+.lede{margin-top:-8px}
+
+/* 줄바꿈·모바일 */
+#v-note p,#v-note li,#v-note dd,#v-note .pi,#v-note .lede{text-wrap:pretty}
+#v-note h2,#v-note h3,#v-note .vs2 figure>p,#v-note .nflow b{text-wrap:balance}
+#v-note .nw{white-space:nowrap}
+#v-note .nh{font-size:clamp(40px,5.4vw,72px)}
+#v-note .dg svg.qm{display:none}
+#v-note .brw{display:flex;align-items:center;gap:10px;margin:2px 0 10px}
+#v-note .brw svg{width:84px;flex:none}
+#v-note .bl{display:flex;flex-direction:column;gap:22px;min-width:0}
+#v-note .bl span{display:flex;gap:8px;align-items:baseline;line-height:1.35}
+#v-note .bl i{font-style:normal;font-weight:700;flex:none}
+#v-note .bl .no{color:#a9a7c4;text-decoration:line-through;font-size:14.5px}
+#v-note .bl .no i{color:#ff8a9a;text-decoration:none}
+#v-note .bl .ok{color:#eaf4ff;font-weight:700;font-size:15.5px;background:none;padding:0;transform:none}
+#v-note .bl .ok i{color:var(--glow)}
+@media(max-width:560px){
+ #v-note .dg svg.qd{display:none}#v-note .dg svg.qm{display:block}
+ #v-note .nh{font-size:clamp(38px,11vw,48px)}
+ #v-note .ncover{gap:22px}
+ #v-note .np{padding:20px 18px;font-size:15.5px}
+ #v-note .np h3{font-size:19px}
+ #v-note .kv{grid-template-columns:56px minmax(0,1fr);gap:8px 12px}
+ #v-note .pi{padding:14px 16px;font-size:15px}
+ #v-note .rule div{padding:14px}
+ #v-note .fk{padding:16px 16px 12px}
+ #v-note .brw svg{width:64px}#v-note .bl{gap:16px}
+ #v-note .team{grid-template-columns:minmax(0,1fr)}
+ #v-note .nflow li{flex:1 1 50%}#v-note .nflow li:nth-child(3n)::after{display:block}#v-note .nflow li:nth-child(2n)::after{display:none}
+ #v-note .tl time{font-size:17px}
+ #v-note .bridge{font-size:16px;padding:12px 14px 12px 18px}
+ #v-note .vs2 figure{padding:14px}
+ #v-note .mo{min-height:260px}
+ #v-note blockquote.q{font-size:17px}
+ #v-note .nsec{padding:56px 0 8px}
+ #v-note .nsec>.w>h2{font-size:28px}
+}
+#v-note .tl div{border-left:0;margin-left:0;padding-left:0}
+@media(max-width:560px){#v-note .team{grid-template-columns:repeat(2,minmax(0,1fr))}#v-note .team div{grid-template-columns:minmax(0,1fr)}#v-note .team .ic{grid-row:auto;margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -1059,7 +1098,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <div class="w ncover">
    <div>
     <p class="eye">Operator's note · 0</p>
-    <h2 class="nh">왜 <span>버추얼</span><br>이었을까</h2>
+    <h2 class="nh">왜 <span class="nw"><span>버추얼</span>이었을까</span></h2>
     <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 아카이브 운영자가 혼자 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
     <p class="opnote"><span class="sp" aria-hidden="true">✦</span>공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
     <div class="nleg"><span class="f">파랑 글씨 = 기사·공식 자료로 확인</span><span class="g">노란 메모 = 운영자 추측</span><span class="m">초록 메모 = 운영자 생각</span></div>
@@ -1168,7 +1207,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <div class="g2">
     <div class="sk" id="n-mocap"></div>
     <div>
-     <div class="tl tl2">
+     <div class="tl">
       <div><time>2021.08</time><span class="f">버추얼 라이브 시스템. 방송용.</span></div>
       <div><time>2022.08</time><span class="f">광학식 버추얼 스튜디오 완성. 여러 대의 카메라가 몸 전체에 붙은 마커를 읽는 방식.</span></div>
       <div><time>2022.09</time><span class="f">예준 연습생 첫 라이브. 시청자 약 30명, 그중 10명은 직원.</span></div>
@@ -2338,10 +2377,10 @@ $('#n-tl').innerHTML=NTL.map(r=>`<div class="${r[2]?'v':''}"><time>${r[0]}</time
 /* 갈림길 */
 const NFK=[
  ['노래·춤 담당 따로','한 사람이 노래도 춤도','개발 초기엔 나눠서 리스크를 줄이자는 안도 있었지만, 팬이 매력을 느낄지 의문이라 접었대요.','스포츠경향','목소리와 몸이 다른 사람이면 "그 사람"을 좋아하기 어려워요. 캐릭터 하나에 사람 하나.'],
- ['미리 만든 영상','실시간 라이브, 사고도 그대로','"라이브도 멤버들이 직접 하고요." 대표가 꼽은 인기 비결.','뉴시스','라이브에서 모델이 꼬이는 장면이, 오히려 "사람이 있다"는 가장 센 증거가 됐어요.'],
+ ['미리 만든 영상','실시간 라이브','"라이브도 멤버들이 직접 하고요." 대표가 꼽은 인기 비결.','뉴시스','라이브에서 모델이 꼬이는 장면이, 오히려 "사람이 있다"는 가장 센 증거가 됐어요.'],
  ['곡을 받아서 부르기','멤버가 쓰는 곡','데뷔곡 「기다릴게」 크레딧부터 PLAVE. 곡을 주겠다는 제안이 많아진 뒤에도 멤버들은 "우리가 직접 곡을 만들겠다"는 쪽.','텐아시아','곡을 주는 사람이 없어서 시작된 일이 팀의 색이 됐다고 봐요.'],
  ['다섯 명 한꺼번에 데뷔','한 명씩 라이브로 공개','2022년 9월 예준부터 2023년 1월 하민까지 한 명씩 라이브로 나온 뒤, 2023년 3월 데뷔.','공식 유튜브','노래보다 사람을 먼저 알게 하는 순서. 버튜버의 방식을 아이돌 데뷔 앞에 붙였어요.']];
-const nbr=(a,b)=>`<svg class="br" viewBox="0 0 430 96" role="img" aria-label="버린 안: ${a}. 고른 안: ${b}"><g fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 48h70" stroke="#c9b8ff"/><path d="M90 48C120 48 130 22 160 22h20" stroke="#9492ae" stroke-dasharray="4 6"/><path d="M90 48C120 48 130 74 160 74h20" stroke="#9fd0ff" stroke-width="3"/><path d="M172 16l12 12M184 16l-12 12" stroke="#ff8a9a"/><path d="M171 74l5 5 9-10" stroke="#9fd0ff"/></g><circle cx="20" cy="48" r="5" fill="#c9b8ff"/><text x="194" y="27" font-size="13" fill="#9492ae" text-decoration="line-through">${a}</text><text x="194" y="79" font-size="13.5" font-weight="700" fill="#eaf4ff">${b}</text></svg>`;
+const nbr=(a,b)=>`<div class="brw"><svg viewBox="0 0 110 96" aria-hidden="true"><g fill="none" stroke-width="2" stroke-linecap="round"><path d="M8 48h30" stroke="#c9b8ff"/><path d="M38 48C64 48 70 22 96 22h8" stroke="#9492ae" stroke-dasharray="4 6"/><path d="M38 48C64 48 70 74 96 74h8" stroke="#9fd0ff" stroke-width="3"/></g><circle cx="8" cy="48" r="5" fill="#c9b8ff"/></svg><div class="bl"><span class="no"><i>✕</i>${a}</span><span class="ok"><i>✓</i>${b}</span></div></div>`;
 $('#n-forks').innerHTML=NFK.map((f,i)=>`<div class="fk"><span class="n">${i+1}</span>${nbr(f[0],f[1])}<p class="f">${f[2]} <span class="src">${f[3]}</span></p><p class="gs">운영자 추측 · ${f[4]}</p></div>`).join('');
 
 /* 결 시간표 */
@@ -2406,13 +2445,14 @@ $('#n-d1').innerHTML=`<div class="vs2">
 
 /* 2. 버추얼 지도 */
 const QP=[['일본 버튜버',70,52,0],['한국 버튜버',150,80,0],['플레이브',470,58,1],['하츠네 미쿠',440,232,0],['이터니티',370,262,0],['에스파 ae',250,205,0]];
-$('#n-d2').innerHTML=`<svg viewBox="0 0 560 320" role="img" aria-label="버추얼 지도. 가로는 방송 중심에서 무대와 음반 중심으로, 세로는 사람이 직접 움직이는지 아닌지. 버튜버는 사람이 움직이지만 방송 중심, 미쿠와 이터니티는 무대 쪽이지만 사람이 없다. 사람이 직접 움직이면서 무대에 서는 오른쪽 위 자리에 플레이브만 있다.">
- <rect x="300" y="14" width="246" height="136" rx="14" fill="#9fd0ff14" stroke="#9fd0ff66" stroke-dasharray="5 5"/>
- <text x="536" y="142" fill="#9fd0ff" font-size="12" text-anchor="end">비어 있던 자리</text>
- <g stroke="currentColor" stroke-width="1.4" opacity=".7"><path d="M20 160h520M280 12v296"/><path d="M532 154l8 6-8 6M274 20l6-8 6 8"/></g>
- <g fill="currentColor" font-size="12" opacity=".85"><text x="24" y="182">방송·잡담 중심</text><text x="536" y="182" text-anchor="end">무대·음반 중심</text><text x="272" y="26" text-anchor="end">사람이 직접 움직임</text><text x="272" y="304" text-anchor="end">사람 없음 · 따로</text></g>
- ${QP.map(([n,x,y,h])=>h?`<g><circle cx="${x}" cy="${y}" r="30" fill="#9fd0ff22" stroke="#9fd0ff"/><path transform="translate(${x-12} ${y-14})" d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z" fill="#9fd0ff"/><text x="${x}" y="${y+50}" fill="#eaf4ff" font-size="15" font-weight="700" text-anchor="middle">${n}</text></g>`:`<g><circle cx="${x}" cy="${y}" r="7" fill="#c9b8ff"/><text x="${x}" y="${y+24}" fill="currentColor" font-size="13" text-anchor="middle">${n}</text></g>`).join('')}
+const QD=(W,H,cx,cy,pts,fs,box)=>`<svg class="${W<500?'qm':'qd'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="버추얼 지도. 가로는 방송 중심에서 무대와 음반 중심으로, 세로는 사람이 직접 움직이는지 아닌지. 버튜버는 사람이 움직이지만 방송 중심, 미쿠와 이터니티는 무대 쪽이지만 사람이 없다. 사람이 직접 움직이면서 무대에 서는 오른쪽 위 자리에 플레이브만 있다.">
+ <rect x="${box[0]}" y="${box[1]}" width="${box[2]}" height="${box[3]}" rx="14" fill="#9fd0ff14" stroke="#9fd0ff66" stroke-dasharray="5 5"/>
+ <text x="${box[0]+box[2]-10}" y="${box[1]+box[3]-10}" fill="#9fd0ff" font-size="${fs}" text-anchor="end">비어 있던 자리</text>
+ <g stroke="currentColor" stroke-width="1.4" opacity=".7"><path d="M14 ${cy}h${W-28}M${cx} 12v${H-24}"/><path d="M${W-20} ${cy-6}l8 6-8 6M${cx-6} 20l6-8 6 8"/></g>
+ <g fill="currentColor" font-size="${fs}" opacity=".9"><text x="16" y="${cy+fs+8}">방송 중심</text><text x="${W-16}" y="${cy+fs+8}" text-anchor="end">무대·음반 중심</text><text x="${cx-8}" y="${12+fs}" text-anchor="end">사람이 직접</text><text x="${cx-8}" y="${H-14}" text-anchor="end">사람 없음·따로</text></g>
+ ${pts.map(([n,x,y,h])=>h?`<g><circle cx="${x}" cy="${y}" r="${fs*2.3}" fill="#9fd0ff22" stroke="#9fd0ff"/><path transform="translate(${x-12} ${y-14})" d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z" fill="#9fd0ff"/><text x="${x}" y="${y+fs*2.3+fs+6}" fill="#eaf4ff" font-size="${fs+3}" font-weight="700" text-anchor="middle">${n}</text></g>`:`<g><circle cx="${x}" cy="${y}" r="7" fill="#c9b8ff"/><text x="${x}" y="${y+fs+12}" fill="currentColor" font-size="${fs+1}" text-anchor="middle">${n}</text></g>`).join('')}
 </svg>`;
+$('#n-d2').innerHTML=QD(560,320,280,160,[['일본 버튜버',70,52,0],['한국 버튜버',150,90,0],['플레이브',470,58,1],['하츠네 미쿠',440,232,0],['이터니티',370,262,0],['에스파 ae',230,205,0]],12,[300,14,246,136])+QD(340,440,170,220,[['일본 버튜버',70,60,0],['한국 버튜버',90,140,0],['플레이브',262,86,1],['하츠네 미쿠',270,300,0],['이터니티',220,370,0],['에스파 ae',110,300,0]],14,[182,18,146,190]);
 
 /* 3. 블래스트 탄생 흐름 + 팀 */
 $('#n-d3').innerHTML=nflow([['bld','2002~','MBC CG실',1],['vr','2020.02','너를 만났다',1],['sprout','2021.02','사내벤처 바이트일레븐',1],['live','2021.08','라이브 시스템',1],['flag','2022.02','블래스트 독립',1],['cam','2022.08','광학식 스튜디오',1],['star','2023.03','플레이브 데뷔',1]],6);
