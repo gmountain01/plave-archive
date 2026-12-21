@@ -971,7 +971,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 </style>
 </head>
 <body>
-<nav class="bar" aria-label="주요 화면"><div class="w"><a class="brand" href="#home">PLAVE</a><span class="cur" id="curtab"></span><button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="tabs"><i aria-hidden="true"><b></b><b></b><b></b></i>전체 메뉴</button><div class="tabs" id="tabs"><a href="#home">홈</a><a href="#guide">입덕</a><a href="#story">서사</a><a href="#world">세계관</a><a href="#virtual">버추얼</a><a href="#members">멤버</a><a href="#units">유닛</a><a href="#music">음악</a><a href="#video">영상</a><a href="#live">콘서트</a><a href="#fan">팬</a><a href="#note">설계 노트</a></div></div></nav>
+<nav class="bar" aria-label="주요 화면"><div class="w"><a class="brand" href="#home">PLAVE</a><span class="cur" id="curtab"></span><button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="tabs"><i aria-hidden="true"><b></b><b></b><b></b></i>전체 메뉴</button><div class="tabs" id="tabs"><a href="#home">홈</a><a href="#guide">입덕</a><a href="#story">서사</a><a href="#world">세계관</a><a href="#virtual">버추얼</a><a href="#members">멤버</a><a href="#units">유닛</a><a href="#music">음악</a><a href="#video">영상</a><a href="#live">콘서트</a><a href="#fan">팬</a><a href="#note">운영자 노트</a></div></div></nav>
 
 <!-- 홈 -->
 <main class="view" id="v-home">
@@ -2278,7 +2278,7 @@ $('#gap2').innerHTML=GAP.filter(g=>g.g===2).map(gapHTML).join('');
 
 /* 소개 */
 $('#kp').innerHTML=[['12','화면'],['5','멤버 개인 페이지'],['300+','영상 카드'],['120','사실 확인 항목']].map(k=>`<div class="card"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
-$('#proc').innerHTML=[['자료 조사','공식 홈페이지, 나무위키, 기사로 데뷔부터 지금까지 정리'],['첫 구성','연대기·멤버·유닛·음악·공연·팬 화면과 유닛 조합기'],['고화질 사진','작은 앨범 커버 대신 공식 홈페이지 원본 사진으로 교체'],['신비로운 디자인','어두운 우주와 별빛 톤으로 전체 리디자인'],['영상 모음','라이브, 커버곡, 인기 영상, 공개방송 따로 모으기'],['세계관 중심 음악','앨범마다 세계관 이야기를 먼저, 므메미무까지'],['데뷔 서사','서른 명의 라이브부터 스타디움까지 Act I~IV, 울컥 모먼트'],['버추얼 탭','오류 모음, AI 오해, 차별성, 결국 사람이 한다'],['팬 문화','십카페, 응원봉 히스토리와 응꾸, 응원봉 사진'],['사실 확인','약 120개 항목을 공식 자료·기사와 대조해 수정'],['설계 노트','왜 버추얼이었을까: 블래스트 대표 이야기, 그 무렵 세상, 블래스트가 건 판'],['팬 콘텐츠 7종','입덕 가이드, 크레딧, 셋리스트, 응원법, D-day, 어록, 용어 사전'],['반전 매력','래퍼의 발라드, 보컬의 랩, 댄서의 트로트'],['최근 소식과 정리','최근 소식 몰아보기, 음반 기록 카드, 하단과 사이트 소개']].map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
+$('#proc').innerHTML=[['자료 조사','공식 홈페이지, 나무위키, 기사로 데뷔부터 지금까지 정리'],['첫 구성','연대기·멤버·유닛·음악·공연·팬 화면과 유닛 조합기'],['고화질 사진','작은 앨범 커버 대신 공식 홈페이지 원본 사진으로 교체'],['신비로운 디자인','어두운 우주와 별빛 톤으로 전체 리디자인'],['영상 모음','라이브, 커버곡, 인기 영상, 공개방송 따로 모으기'],['세계관 중심 음악','앨범마다 세계관 이야기를 먼저, 므메미무까지'],['데뷔 서사','서른 명의 라이브부터 스타디움까지 Act I~IV, 울컥 모먼트'],['버추얼 탭','오류 모음, AI 오해, 차별성, 결국 사람이 한다'],['팬 문화','십카페, 응원봉 히스토리와 응꾸, 응원봉 사진'],['사실 확인','약 120개 항목을 공식 자료·기사와 대조해 수정'],['운영자 노트','왜 버추얼이었을까: 블래스트 대표 이야기, 그 무렵 세상, 블래스트가 건 판'],['팬 콘텐츠 7종','입덕 가이드, 크레딧, 셋리스트, 응원법, D-day, 어록, 용어 사전'],['반전 매력','래퍼의 발라드, 보컬의 랩, 댄서의 트로트'],['최근 소식과 정리','최근 소식 몰아보기, 음반 기록 카드, 하단과 사이트 소개']].map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
 
 $('#vtalk').innerHTML=[['shmNJpwi-DY','기술이 만들어낸 이야기, 플레이브','2023.11 · K-POP RADAR 콘퍼런스 · 박다겸 블래스트 CSO'],['NAmnD-8NXvI','버추얼 아이돌 그룹 플레이브의 탄생 과정과 기술 이야기','2023 · 언리얼 페스트 서울 · 이현우 · 조회수 18만'],['i0KWoUjH28o','플레이브의 WAY 4 LUV 뮤직비디오 제작기','2024.10 · 언리얼 페스트 서울 · 이현우, 이예송'],['Mc-exBEJ2Og','언리얼 엔진으로 전례 없는 경험을 제공하는 PLAVE','2024.12 · 언리얼 엔진 공식 사례 영상'],['SD-LM4fOLPY','언리얼 엔진으로 확장하는 버추얼 아이돌의 세계','2026 · 언리얼 페스트 서울 · 이현우']].map(v=>vcard(v[0],v[1],v[2])).join('');
 $('#vcrew').innerHTML=[['KZCv57FUT9s','아시아 투어 비하인드 #5','공식 · 2025.12.26 · 56분'],['9q_T5JHv0po','월드 투어 비하인드 #1','공식 · 2026.11.24'],['zpdq8cdYxD0','월드 투어 비하인드 #2','공식 · 2026.12'],['YlTe6mgfCos','첫 팬콘서트 비하인드 라이브','공식 라이브 · 2024.04'],['MsIfeqMfOpA','음악중심 사전녹화 현장 최초 공개','MBCkpop · 2026.04.23']].map(v=>vcard(v[0],v[1],v[2])).join('');
@@ -2515,7 +2515,7 @@ addEventListener('scroll',jumpSpy,{passive:true});addEventListener('resize',jump
 let mqf=0;const tidy=()=>{if(mqf)return;mqf=requestAnimationFrame(()=>{mqf=0;clampAll();jumps();jumpSpy()})};
 new MutationObserver(tidy).observe(document.body,{childList:true,subtree:true});
 document.querySelectorAll('table.vs,table.cmp').forEach(tb=>{const h=[...tb.querySelectorAll('thead th')].map(x=>x.textContent.trim());tb.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=(h[i]||'').replace('일반 K-pop 아이돌','일반 아이돌')}))});
-document.querySelectorAll('#tabs a').forEach(a=>{const e={home:'Home',guide:'Start here',story:'Our story',note:'Design notes',world:'Universe',virtual:'Behind the screen',members:'Members',units:'Units',music:'Music',video:'Videos',live:'Concert',fan:'For PLLI',about:'About'}[a.getAttribute('href').slice(1)];if(e)a.dataset.en=e});
+document.querySelectorAll('#tabs a').forEach(a=>{const e={home:'Home',guide:'Start here',story:'Our story',note:"Operator's note",world:'Universe',virtual:'Behind the screen',members:'Members',units:'Units',music:'Music',video:'Videos',live:'Concert',fan:'For PLLI',about:'About'}[a.getAttribute('href').slice(1)];if(e)a.dataset.en=e});
 const bar=$('.bar'),mb=$('#mbtn');
 const setMenu=o=>{bar.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
 mb.onclick=e=>{e.stopPropagation();setMenu(!bar.classList.contains('open'))};
