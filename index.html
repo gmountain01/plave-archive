@@ -149,6 +149,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offse
 .ch .wide{width:100%;border-radius:16px;margin-top:24px;max-height:520px;object-fit:cover}
 .ch .rec{display:inline-block;margin-top:12px;font-size:14px;padding:4px 12px;border-radius:8px;background:#ffe08a1f;color:#ffe9b0}
 @media(max-width:760px){.ch .hd{grid-template-columns:1fr}.ch .cover{max-width:300px}}
+.mmv{display:flex;gap:28px;align-items:center;margin-top:26px;padding:20px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,rgba(60,40,150,.18),rgba(10,10,25,.6))}
+.mmv-box{position:relative;flex:0 0 260px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#05050c;box-shadow:0 0 40px rgba(140,110,255,.25)}
+.mmv-box button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.mmv-box img,.mmv-box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mmv-box button span{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(10,10,25,.6);border:1px solid rgba(220,210,255,.6);display:grid;place-items:center;font-size:22px;color:#fff;backdrop-filter:blur(4px)}
+.mmv-box button:hover span,.mmv-box button:focus-visible span{background:rgba(120,90,255,.6)}
+.mmv-box .alt{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:18px;font-size:14px;color:var(--soft);background:rgba(5,5,12,.85)}
+.mmv-box .alt a{color:var(--shard)}
+.mmv-t h3{font-size:22px}.mmv-t p{color:var(--soft);font-size:15px;margin-top:8px;line-height:1.6}.mmv-t small{display:block;color:var(--dim);font-size:13px;margin-top:10px}
+@media(max-width:640px){.mmv{flex-direction:column;align-items:stretch;padding:16px}.mmv-box{flex:none;width:min(100%,300px);margin:0 auto}}
 .mm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:26px}
 .mm article{padding:18px;text-align:center}
 .mm img{width:110px;height:auto;margin:0 auto 10px;image-rendering:pixelated;filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c) 70%,transparent))}
@@ -878,6 +888,10 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <p class="eye">MMMM</p>
    <h2>므메미무</h2>
    <p class="lede">멤버들을 닮았지만 따로 자아가 있는 반려 외계생물. 데이터와 픽셀, 스타샤드로 이루어져 통신 설비가 있는 곳이면 어디든 나타났다 사라져요. 2025년 1월 라이브에서 처음 모습을 드러냈어요.</p>
+   <div class="mmv">
+    <div class="mmv-box" id="mmvb"><button type="button" aria-label="므메미무 소개 영상 재생"><img src="img/mmmm-reel-cover.jpg" alt="므메미무 소개 영상 첫 화면" loading="lazy"><span>▶</span></button></div>
+    <div class="mmv-t"><h3>42초 만에 만나는 므메미무</h3><p>몌무, 뫄, 미므, 므모, 먀미를 한 마리씩 소개하는 짧은 영상이에요. 누구의 므메미무인지, 성격이 어떤지, 처음 어디에 도착했는지 담았어요.</p><small>팬 제작 영상 · 소리 없음 · 2026.12</small></div>
+   </div>
    <div class="mm" id="mm"></div>
    <p class="note">이름과 성격은 나무위키 '므메미무' 문서, 이미지는 공식 홈페이지(plave.global) 기준이에요.</p>
   </div>
@@ -1557,6 +1571,10 @@ $('#chapters').innerHTML=CH.map(c=>`<article class="ch" id="ch-${c.id}" style="-
 const showCh=(id,go)=>{document.querySelectorAll('#chapters .ch').forEach(a=>a.hidden=a.id!=='ch-'+id);document.querySelectorAll('#chf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ch===id));const i=CH.findIndex(c=>c.id===id),p=CH[i-1],n=CH[i+1];$('#chnav').innerHTML=(p?`<button type="button" data-ch="${p.id}"><small>이전 이야기</small>‹ ${esc(p.t)}</button>`:'<span></span>')+(n?`<button type="button" class="nx" data-ch="${n.id}"><small>다음 이야기</small>${esc(n.t)} ›</button>`:'');const cb=document.querySelector(`#chf button[data-ch="${id}"]`),cf=$('#chf');if(cb&&cf.scrollWidth>cf.clientWidth)cf.scrollTo({left:cb.offsetLeft-cf.offsetLeft-cf.clientWidth/2+cb.offsetWidth/2,behavior:'smooth'});if(go)cf.scrollIntoView()};
 $('#chnav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showCh(b.dataset.ch,1)});
 showCh(CH[0].id);
+(function(){const b=document.getElementById('mmvb');if(!b)return;const SRC='vid/mmmm-reel.mp4',WEB='https://gmountain01.github.io/plave-archive/vid/mmmm-reel.mp4';
+b.querySelector('button').addEventListener('click',()=>{const v=document.createElement('video');v.controls=true;v.playsInline=true;v.autoplay=true;v.preload='auto';
+ v.addEventListener('error',()=>{b.innerHTML='<div class="alt"><p>이 파일에서는 영상을 바로 재생할 수 없어요.<br><a href="'+WEB+'" target="_blank" rel="noopener">웹에서 보기 ↗</a></p></div>'},{once:true});
+ v.src=SRC;b.innerHTML='';b.appendChild(v);v.play().catch(()=>{})});})();
 $('#mm').innerHTML=MMM.map(m=>`<article class="card" style="--c:${MK[m[3]].c}"><img src="img/mm-${m[0]}.webp" alt="${m[1]}"><h3>${m[1]} <span class="en" style="font-size:18px;color:var(--soft)">${m[2]}</span></h3><small>${MK[m[3]].n}의 므메미무</small><p>${m[4]}</p><p style="color:var(--dim);font-size:13px">처음 도착한 곳: ${m[5]}</p></article>`).join('');
 $('#abil').innerHTML=M.map(m=>`<article class="card" style="--c:${m.c}"><b style="color:${m.c}">${m.n}</b><p>${m.abil}</p></article>`).join('');
 
