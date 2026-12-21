@@ -6,7 +6,7 @@
 <title>플레이브 아카이브 2023–2027</title>
 <meta name="claude:search" content="버추얼 보이그룹 플레이브(PLAVE)의 팬 아카이브. 카엘룸·아스테룸·테라 세계관과 앨범별 이야기, 므메미무, 멤버 다섯 명의 개인 페이지와 시대별 콘셉트 사진, 유닛 조합기, 커버곡·라이브·음악방송 영상 모음, 공연 기록과 첫 라이브 시청자 30명에서 스타디움까지의 성장 서사를 담았다. 별이 뜬 밤하늘 같은 어두운 우주 분위기의 사진 중심 페이지.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Dodum&family=Nanum+Pen+Script&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{color-scheme:dark;--f:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;--s:"Cormorant Garamond","Times New Roman",serif;
@@ -745,10 +745,70 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
  .ch .wide{max-height:200px;margin-top:12px;border-radius:12px}
  .ch .tl li{font-size:12.5px;padding:3px 10px}
 }
+/* 설계 노트 */
+#v-note{--pen:#2346b8;--pink:#3b3410;--paper:#fffdf6;--pgrid:#e7e9f0;--pink2:#20242f;--psoft:#5d6373;--note:#fff0a0;--mebg:#dff5e6;--me:#1d8a4e}
+#v-note .hand,#v-note .bridge,#v-note .pi,#v-note .np h3,#v-note .cap{font-family:"Nanum Pen Script",cursive}
+#v-note .ncover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:30px;align-items:center}
+#v-note .nleg{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:14px}
+#v-note .nleg span{padding:5px 11px;border-radius:6px;border:1px solid var(--line)}
+#v-note .nleg .f{color:#9fc0ff;border-color:#9fc0ff66}
+#v-note .nleg .g{background:var(--note);color:#3b3410;border-color:transparent}
+#v-note .nleg .m{background:var(--mebg);color:#10432a;border-color:transparent}
+#v-note .nsec{padding:56px 0 10px}
+#v-note .nsec .lede{margin-bottom:22px}
+#v-note .np{background:var(--paper);color:var(--pink2);border-radius:6px;padding:24px;margin-bottom:16px;box-shadow:0 14px 40px rgba(0,0,0,.45);
+ background-image:linear-gradient(var(--pgrid) 1px,transparent 1px),linear-gradient(90deg,var(--pgrid) 1px,transparent 1px);background-size:26px 26px;font-size:16px;line-height:1.7;font-family:"Gowun Dodum",var(--f)}
+#v-note .np.sk{padding:10px}
+#v-note .np a{color:var(--pen)}
+#v-note .np h3{font-size:31px;font-weight:400;color:var(--pen);margin:0 0 8px;line-height:1.1}
+#v-note .np p{margin:0 0 9px}
+#v-note .np ul{margin:0 0 8px;padding-left:0;list-style:none}
+#v-note .np li{margin:4px 0}
+#v-note .f{color:var(--pen)}
+#v-note .np p.f::before,#v-note .np span.f::before,#v-note .np li.f::before{content:"✓ ";font-size:12px}
+#v-note .src{font-size:13px;color:var(--psoft)}
+#v-note .sk{background:var(--paper)}
+#v-note .sk svg{display:block;width:100%;height:auto}
+#v-note .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+#v-note .kv{display:grid;grid-template-columns:76px minmax(0,1fr);gap:5px 10px;margin:0 0 10px}
+#v-note .kv dt{color:var(--psoft);font-size:13px;padding-top:3px}#v-note .kv dd{margin:0}
+#v-note .pi{background:var(--note);color:#3b3410;padding:12px 16px 10px;font-size:23px;line-height:1.32;box-shadow:0 6px 14px rgba(0,0,0,.14);transform:rotate(-.6deg);margin:12px 0}
+#v-note .pi:nth-of-type(even){transform:rotate(.6deg)}
+#v-note .pi b{display:block;font:400 13px/1.3 "Gowun Dodum",var(--f);opacity:.7;margin-bottom:3px}
+#v-note .pi.me{background:var(--mebg);color:#10432a;border-left:4px solid var(--me)}
+#v-note .tl{display:grid}
+#v-note .tl div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:7px 0;border-bottom:1px dashed #d5d8e0}
+#v-note .tl time{font:22px/1.3 "Nanum Pen Script";color:var(--psoft)}
+#v-note .tl .v time{color:var(--pen)}
+#v-note .tl .v{background:linear-gradient(90deg,#2346b812,transparent)}
+#v-note .tbl{display:grid;border:1px solid #d5d8e0;border-radius:6px;overflow:hidden;margin:8px 0 12px;font-size:15px;background:#fff}
+#v-note .tr{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr);gap:10px;padding:9px 12px;border-top:1px dashed #d5d8e0}
+#v-note .tr:first-child{border-top:0}
+#v-note .tr b{font:400 22px/1.1 "Nanum Pen Script"}
+#v-note .tr.th{background:#eef0f5;font-size:13px;color:var(--psoft)}
+#v-note .tr.hi{background:#ffe46b55}#v-note .tr.hi b{color:var(--pen)}
+#v-note .rule{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:4px}
+#v-note .rule div{background:#fff;border:1px solid #d5d8e0;border-radius:6px;padding:12px;font-size:15px}
+#v-note .rule b{display:block;font:400 23px/1.1 "Nanum Pen Script";color:var(--pen);margin-bottom:4px}
+#v-note .fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#v-note .fk{background:#fff;border:1px solid #d5d8e0;border-radius:6px;padding:14px 14px 10px;position:relative}
+#v-note .fk .n{position:absolute;top:-10px;left:-8px;width:30px;height:30px;border-radius:50%;background:var(--pen);color:#fff;display:grid;place-items:center;font:20px/1 "Nanum Pen Script"}
+#v-note .fk .ab{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 0 10px}
+#v-note .fk .arrow{font:24px "Nanum Pen Script";color:var(--psoft)}
+#v-note .fk .no{font:21px "Nanum Pen Script";color:var(--psoft);text-decoration:line-through}
+#v-note .fk .ok{font:21px "Nanum Pen Script";color:var(--me);border:2px solid var(--me);border-radius:999px;padding:0 10px;transform:rotate(-3deg);display:inline-block}
+#v-note .fk .gs{font:21px/1.3 "Nanum Pen Script";color:#3b3410;background:var(--note);padding:6px 10px;margin:8px 0 0;border-radius:3px}
+#v-note blockquote.q{max-width:none;color:#20242f;font-weight:400;border-radius:0;margin:0 0 10px;padding:10px 16px;border-left:4px solid var(--pen);font:400 clamp(22px,3vw,27px)/1.35 "Nanum Pen Script";background:#fff}
+#v-note .bridge{font:400 26px/1.4 "Nanum Pen Script";color:var(--glow);max-width:40em;margin:18px 4px 0;padding-left:14px;border-left:3px dashed var(--glow)}
+#v-note .bridge:not(.nd)::after{content:" ↓"}
+#v-note .bridge.nd{color:var(--dim);border-color:var(--dim)}
+#v-note .nsrc{color:var(--soft);font-size:14px}#v-note .nsrc summary{cursor:pointer;min-height:44px;display:flex;align-items:center}#v-note .nsrc a{color:var(--soft)}
+@media(max-width:900px){#v-note .rule{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#v-note .ncover,#v-note .g2,#v-note .fork,#v-note .rule{grid-template-columns:minmax(0,1fr)}#v-note .np{padding:18px 15px}#v-note .tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#v-note .tr b{grid-column:1/-1}#v-note .tr.th span:first-child{display:none}#v-note .tl div{grid-template-columns:minmax(0,1fr);gap:0}}
 </style>
 </head>
 <body>
-<nav class="bar" aria-label="주요 화면"><div class="w"><a class="brand" href="#home">PLAVE</a><span class="cur" id="curtab"></span><button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="tabs"><i aria-hidden="true"><b></b><b></b><b></b></i>전체 메뉴</button><div class="tabs" id="tabs"><a href="#home">홈</a><a href="#guide">입덕</a><a href="#story">서사</a><a href="#world">세계관</a><a href="#virtual">버추얼</a><a href="#members">멤버</a><a href="#units">유닛</a><a href="#music">음악</a><a href="#video">영상</a><a href="#live">콘서트</a><a href="#fan">팬</a></div></div></nav>
+<nav class="bar" aria-label="주요 화면"><div class="w"><a class="brand" href="#home">PLAVE</a><span class="cur" id="curtab"></span><button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="tabs"><i aria-hidden="true"><b></b><b></b><b></b></i>전체 메뉴</button><div class="tabs" id="tabs"><a href="#home">홈</a><a href="#guide">입덕</a><a href="#story">서사</a><a href="#note">설계 노트</a><a href="#world">세계관</a><a href="#virtual">버추얼</a><a href="#members">멤버</a><a href="#units">유닛</a><a href="#music">음악</a><a href="#video">영상</a><a href="#live">콘서트</a><a href="#fan">팬</a></div></div></nav>
 
 <!-- 홈 -->
 <main class="view" id="v-home">
@@ -865,6 +925,175 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <div class="vg" id="vtear"></div>
   </div>
  </section>
+</main>
+
+<main class="view" id="v-note" hidden>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <filter id="pen" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter>
+ <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2b2f3a" stroke-width=".6" opacity=".35"/></pattern>
+</defs></svg>
+ <section class="hero2" style="padding-top:90px">
+  <div class="w ncover">
+   <div>
+    <p class="eye">Design notes · 0</p>
+    <h2 style="font-size:clamp(40px,6vw,72px);letter-spacing:-.04em">왜 버추얼<br>이었을까</h2>
+    <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
+    <div class="nleg"><span class="f">파랑 글씨 = 기사·공식 자료로 확인</span><span class="g">노란 메모 = 추측</span><span class="m">초록 메모 = 내 생각</span></div>
+   </div>
+   <div class="np sk" id="n-cover"></div>
+  </div>
+ </section>
+<section class="nsec"><div class="w">
+  <p class="eye">Where it started</p>
+  <h2>시작은 방송국 CG실이었어요</h2>
+  <p class="lede">플레이브를 만든 사람은 아이돌 회사 출신이 아니에요. 블래스트 이성구 대표는 방송국에서 CG를 하던 사람이었고, 거기서 한 작업 하나가 지금까지 이어져요.</p>
+  <div class="np">
+   <h3>이성구라는 사람</h3>
+   <div class="g2">
+    <div>
+     <dl class="kv"><dt>경력</dt><dd class="f">2002년부터 약 20년, MBC 영상미술국 VFX(시각특수효과) 슈퍼바이저. 나중엔 CG 팀장.</dd>
+     <dt>대표작</dt><dd class="f">2020년 MBC VR 다큐 「너를 만났다」 기술 작업.</dd>
+     <dt>그다음</dt><dd class="f">2021년 MBC 사내벤처 1기로 회사를 시작.</dd></dl>
+     <p class="src">스포츠경향, 뉴시스 2024.04 간담회 · 나무위키 VLAST</p>
+    </div>
+    <div class="sk" id="n-vr"></div>
+   </div>
+  </div>
+  <div class="np">
+   <h3>「너를 만났다」가 뭐였냐면</h3>
+   <p class="f">2016년 가을 병으로 세상을 떠난 셋째 딸 나연이를, 엄마가 VR 안에서 다시 만나는 다큐예요. 제작에 7개월이 걸렸고, 게임 엔진(언리얼)으로 만들었어요.</p>
+   <p class="f">나연이는 엄마와 생일상을 차리고 소원을 빈 다음 "엄마 사랑해"라고 말하고, 하얀 나비가 되어 떠나요. 방송 당시 이 장면을 보고 운 사람이 정말 많았어요.</p>
+   <p class="src">언리얼 엔진 개발자 인터뷰 2020.04 · 실제 VR 제작은 비브스튜디오스</p>
+   <p class="f" style="margin-top:12px">대표는 이 일을 하면서 "게임 엔진으로 소통할 수 있겠다"고 봤고, 자체 IP를 만들려고 사내벤처를 시작했다고 말했어요. <span class="src">뉴시스</span></p>
+   <div class="g2">
+    <div class="pi"><b>추측</b>이 다큐가 증명한 건 "그림이어도 사람이 운다"였어요. 그런데 나연이는 정해진 대사만 할 수 있었어요. 그렇다면 다음 질문은 자연스럽게 이거예요. "화면 속 존재가 실시간으로 대답하면 어떨까?"</div>
+    <div class="pi"><b>추측</b>VFX 하는 사람 눈엔 기술보다 "누가 그 안에 들어가느냐"가 더 큰 문제로 보였을 거예요. 나연이는 엄마의 기억으로 만들었지만, 아이돌은 매일 새로운 말을 해야 하니까요.</div>
+   </div>
+  </div>
+  <div class="np">
+   <h3>대표가 직접 한 말</h3>
+   <ul>
+    <li class="f">"우리만의 IP를 만들기 위해 회사를 설립했다." <span class="src">텐아시아</span></li>
+    <li class="f">"버추얼 아이돌로 오리지널 IP를 만들겠다는 생각으로 회사를 차렸다." <span class="src">스포츠경향</span></li>
+    <li class="f">"어쩌다 보니 버추얼 아이돌 그룹을 제작하게 됐다." <span class="src">텐아시아</span></li>
+   </ul>
+   <div class="pi"><b>추측</b>"처음부터 버추얼 아이돌"과 "어쩌다 보니"가 같이 나와요. 회사는 IP를 만들려고 차렸고, 그 IP가 아이돌이 된 건 하다 보니였다는 뜻 같아요. 그 "하다 보니"에 그때 세상 분위기가 끼어 있었다고 봐요.</div>
+  </div>
+  <p class="bridge">그럼 "하다 보니"는 어떤 분위기였을까요. 대표가 회사를 시작한 2021년 무렵, 세상은 이미 그림 캐릭터와 이야기하는 데 꽤 익숙해져 있었어요.</p>
+ </div></section>
+<section class="nsec"><div class="w">
+  <p class="eye">Around 2020</p>
+  <h2>그 무렵 세상은</h2>
+  <p class="lede">사람들은 이미 화면 너머로 마음을 주고 있었다. 2020년 전후로 "그림 캐릭터랑 실시간으로 수다 떠는 것"이 이상한 일이 아니게 됐어요. 일본에서 먼저 커졌고, 한국에도 들어와 있었어요. 블래스트가 출발한 시점을 그 흐름 위에 같이 놓아 보면 이래요.</p>
+  <div class="np">
+   <h3>같이 놓고 본 시간표</h3>
+   <p class="src" style="margin-top:-4px">파란 줄이 블래스트, 나머지는 바깥 세상이에요. 바깥 세상 날짜는 널리 알려진 시점 기준이에요.</p>
+   <div class="tl" id="n-tl"></div>
+   <div class="pi me"><b>내 생각</b>해외에선 버추얼의 성공이 눈에 보였을 거예요. 대표적으로 일본. 그리고 사람들이 실제로 만나는 대신 유튜브나 온라인으로 소통하잖아요. 그걸 생각한 것도 있었을 것 같아요.</div>
+   <div class="pi"><b>추측</b>블래스트가 버추얼 라이브 시스템을 만든 2021년 8월은 한국에서 이세계아이돌이 데뷔한 바로 그달이에요. "한국에서도 된다"는 신호를 같은 시기에 봤을 거예요.</div>
+  </div>
+  <div class="np">
+   <h3>이미 있던 것들, 그리고 비어 있던 자리</h3>
+   <p class="src" style="margin-top:-4px">버추얼은 새롭지 않았어요. 다른 건 "안에 누가 있고, 무엇을 하느냐"였어요.</p>
+   <div class="tbl" role="table">
+    <div class="tr th" role="row"><span role="columnheader"></span><span role="columnheader">안에 누가</span><span role="columnheader">주로 하는 것</span></div>
+    <div class="tr" role="row"><b role="rowheader">하츠네 미쿠</b><span>사람 없음, 합성 목소리</span><span>팬과 작곡가가 곡을 만들어 줌</span></div>
+    <div class="tr" role="row"><b role="rowheader">일본 버튜버</b><span>실제 사람, 대개 혼자</span><span>게임 방송과 잡담, 노래는 덤</span></div>
+    <div class="tr" role="row"><b role="rowheader">한국 버튜버</b><span>실제 사람</span><span>방송 중심, 노래도 함</span></div>
+    <div class="tr" role="row"><b role="rowheader">에스파 ae</b><span>그림만, 실제 멤버는 따로</span><span>세계관 속 분신</span></div>
+    <div class="tr" role="row"><b role="rowheader">이터니티</b><span>AI로 만든 얼굴</span><span>아이돌 활동</span></div>
+    <div class="tr hi" role="row"><b role="rowheader">플레이브</b><span>실제 사람 5명</span><span>라이브 방송 + 자작곡 + 음방 무대</span></div>
+   </div>
+   <div class="pi me"><b>내 생각</b>버튜버는 일본 말고 한국에도 있으니까, 다만 일본 버튜버나 미쿠 같은 것과는 차별화가 있는 거지.</div>
+   <div class="pi"><b>추측</b>미쿠와 이터니티는 "사람이 없어도 된다"를 보여 주려 했고, 플레이브는 반대로 "사람이 있다"를 계속 증명하는 쪽을 골랐어요. 일본 버튜버에게서 매일 소통하는 방식을 빌리고, 한국 아이돌에게서 그룹과 무대를 빌린 셈이에요.</div>
+  </div>
+  <div class="np">
+   <h3>블래스트가 생기기까지</h3>
+   <div class="g2">
+    <dl class="kv"><dt>2021.02</dt><dd class="f">MBC 사내벤처 '바이트일레븐'으로 출발</dd>
+    <dt>2021.08</dt><dd class="f">자체 버추얼 라이브 시스템 개발</dd>
+    <dt>2022.02</dt><dd class="f">독립 법인 블래스트(VLAST)</dd>
+    <dt>이름</dt><dd class="f">blast의 b를 virtual의 v로. 버추얼 붐을 일으키겠다는 뜻.</dd></dl>
+    <dl class="kv"><dt>대표</dt><dd class="f">이성구 · MBC VFX</dd>
+    <dt>부대표</dt><dd class="f">윤창희 · 캐릭터 총괄. 캡콤코리아 출신 애니메이션 전문가, MBC에서 대표와 함께 일함.</dd>
+    <dt>CTO</dt><dd class="f">이현우 · 게임 엔진 총괄. 언리얼 페스트에서 플레이브 제작기를 해마다 발표.</dd>
+    <dt>CSO</dt><dd class="f">박다겸 · K-POP RADAR 2023 발표.</dd></dl>
+   </div>
+   <p class="src">나무위키 VLAST · 언리얼 페스트 서울 발표 영상</p>
+   <div class="pi"><b>추측</b>멤버 구성이 아이돌 회사가 아니라 게임 회사 같아요. CG, 캐릭터, 엔진. 음악과 매니지먼트를 할 줄 아는 사람은 처음엔 거의 없었다고 봐요. 그래서 더 큰 도박이었어요.</div>
+  </div>
+  <p class="bridge">사람도 장비도 게임 회사에 가까운 팀이, 방송만 하는 버튜버가 아니라 아이돌을 하겠다고 나선 거예요. 쉬운 길은 아니었어요.</p>
+ </div></section>
+<section class="nsec"><div class="w">
+  <p class="eye">The bet</p>
+  <h2>그래서 건 판</h2>
+  <p class="lede"><b>버추얼인데, 아이돌 정식 코스를 밟는다.</b> 버튜버처럼 방송만 했으면 훨씬 쉬웠을 거예요. 블래스트는 거기에 음반, 뮤직비디오, 음악방송이라는 한국 아이돌의 정식 코스를 붙였어요. 그 코스는 버추얼을 받아 줄 준비가 안 돼 있었고요.</p>
+  <div class="np">
+   <h3>걸었던 것</h3>
+   <div class="rule r4">
+    <div><b>돈</b><span class="f">2022년 5월 시드 투자 24억 원(IPX). 여기서 스튜디오와 기술까지 만들어야 했어요.</span><br><span class="src">나무위키 VLAST</span></div>
+    <div><b>사람</b><span class="f">데뷔 무렵 직원 약 20명.</span><br><span class="src">텐아시아</span></div>
+    <div><b>생계</b><span class="f">독립 초기엔 먹고살려고 외주 일을 주로 했어요. 그다음 "마음먹고 제작하게 된 것이 플레이브".</span><br><span class="src">스포츠경향</span></div>
+    <div><b>닫힌 문</b><span class="f">유통사는 "버추얼 아이돌이 뭔데 음반을 내려고 하냐"며 거절, 공연장 대관도 어렵고, 광고주는 시스템을 이해 못 했어요.</span><br><span class="src">스포츠경향, 텐아시아</span></div>
+   </div>
+   <div class="pi me"><b>내 생각</b>솔직히 도박이었다고 봐요. 쉽지 않은 투자와 쉽지 않은 사업이었다고 생각해요.</div>
+   <p class="f">대표 본인도 "성공을 장담할 수 없는 상황이었다"고 했어요. <span class="src">텐아시아</span></p>
+  </div>
+  <div class="np">
+   <h3>갈림길 네 개</h3>
+   <p class="src" style="margin-top:-4px">도박을 하면서도 판돈을 어디에 걸지는 골랐어요. 버린 안과 고른 안을 나란히 놓아 봤어요.</p>
+   <div class="fork" id="n-forks"></div>
+  </div>
+  <div class="np">
+   <h3>장비가 말해 주는 계획</h3>
+   <div class="g2">
+    <div class="sk" id="n-mocap"></div>
+    <div>
+     <div class="tl tl2">
+      <div><time>2021.08</time><span class="f">버추얼 라이브 시스템. 방송용.</span></div>
+      <div><time>2022.08</time><span class="f">광학식 버추얼 스튜디오 완성. 여러 대의 카메라가 몸 전체에 붙은 마커를 읽는 방식.</span></div>
+      <div><time>2022.09</time><span class="f">예준 연습생 첫 라이브. 시청자 약 30명, 그중 10명은 직원.</span></div>
+      <div><time>2023.03.12</time><span class="f">5명이 다 모인 뒤 데뷔 싱글 ASTERUM.</span></div>
+      <div><time>2023.03.18</time><span class="f">데뷔 6일 만에 MBC 음악중심 첫 무대.</span></div>
+     </div>
+     <div class="pi"><b>추측</b>방송만 할 거면 상반신만 잡아도 충분해요. 연습생 공개 전에 몸 전체를 잡는 스튜디오부터 지었다는 건, 처음부터 춤추는 무대를 생각했다는 뜻으로 읽혀요.</div>
+    </div>
+   </div>
+   <div class="pi me"><b>내 생각</b>음반이 5명이 다 공개된 뒤에 나왔고, 대표가 MBC 출신이니까 음악방송을 염두에 두긴 했을 것 같아요. 뮤직비디오나 춤도 준비하고 있었을 테니까.</div>
+   <div class="pi"><b>추측</b>첫 음방이 하필 MBC였던 건 인연이 있었을 거라고 짐작만 해요. 확인된 건 없어요. 그리고 방송에 "나가는 것"은 계획했어도, 거기서 "통할지"는 몰랐던 것 같아요. 대표도 그걸 직접 말했어요.</div>
+  </div>
+  <p class="bridge">이렇게 판을 깔아 두고도, 정말 될지는 아무도 몰랐어요. 대표 본인도요.</p>
+ </div></section>
+<section class="nsec"><div class="w">
+  <p class="eye">What happened next</p>
+  <h2>그 판이 어떻게 됐냐면</h2>
+  <div class="np">
+   <h3>대표가 "되겠다" 싶었던 두 순간</h3>
+   <ul>
+    <li class="f">연습생 공개 때 시청자는 20명 정도, 데뷔 때도 100명 안팎. 그런데 팬아트가 조금씩 늘어나는 게 보였대요.</li>
+    <li class="f">"'음악중심' 데뷔 했을 때가 가능성 있겠다고 생각한 시점이었습니다." 무대 뒤 유튜브 구독자가 빠르게 늘었다고 해요.</li>
+   </ul>
+   <p class="src">뉴시스 2024.04 간담회</p>
+   <div class="pi"><b>추측</b>처음 질문이 "화면 속 존재가 마음을 움직일 수 있을까"였잖아요. 팬아트는 그 답이 처음 눈에 보인 증거였을 거예요. 누가 시키지 않았는데 그림 속 사람을 또 그려 주는 거니까요.</div>
+  </div>
+  <div class="np">
+   <h3>그 뒤로</h3>
+   <div class="tl" id="n-tl3"></div>
+   <p class="src">아카이브 정리 기사 · 공식 홈페이지 · 텐아시아 · 뉴시스</p>
+  </div>
+  <div class="np"><h3>블래스트가 계속 지킨 것</h3><p>사고를 숨기지 않고, 곡은 멤버 손에 맡기고, 적자여도 첫 팬콘을 크게 하고, 만드는 법을 공개하는 것. 자세한 얘기는 <a href="#virtual">버추얼 탭의 블래스트 이야기</a>에 모아 뒀어요.</p></div>
+  <div class="np">
+   <h3>대표의 말 세 줄</h3>
+   <blockquote class="q">"저랑 저희 직원들은 어쨌든 사람의 매력으로 사랑을 받아야 한다고 생각했어요."</blockquote>
+   <blockquote class="q">"기술은 복잡하지만 그 안의 내용은 사람 냄새가 풍기도록 준비했습니다."</blockquote>
+   <blockquote class="q">"지금은 캐릭터와 아티스트들이 하나가 됐다고 생각해요."</blockquote>
+   <p class="src">이성구 블래스트 대표, 2024년 4월 간담회 (뉴시스)</p>
+   <p style="margin-top:14px">나연이는 엄마의 기억으로 만든 아이라 정해진 말밖에 못 했어요. 플레이브는 그 반대로 갔어요. 라이브를 켜서 직접 말하고, 직접 곡을 쓰고, 버그가 나면 같이 웃었어요. 서른 명이 보던 방에서 시작해서 고척돔과 인천문학경기장까지 왔고요.</p>
+   <p class="hand" style="font-size:27px;margin:12px 0 0">CG실에서 본 눈물 한 장면이, 여기까지 왔네요.</p>
+  </div>
+  <p class="bridge nd">다음 노트 · 그럼 왜 하필 다른 별에서 온 다섯 명이었을까 (준비 중)</p>
+ </div></section>
+<section class="nsec"><div class="w"><details class="nsrc"><summary>이 노트의 자료 출처</summary><ul id="n-srcs"></ul></details></div></section>
 </main>
 
 <!-- 세계관 -->
@@ -1890,12 +2119,114 @@ $('#gap2').innerHTML=GAP.filter(g=>g.g===2).map(gapHTML).join('');
 
 /* 소개 */
 $('#kp').innerHTML=[['12','화면'],['5','멤버 개인 페이지'],['300+','영상 카드'],['120','사실 확인 항목']].map(k=>`<div class="card"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
-$('#proc').innerHTML=[['자료 조사','공식 홈페이지, 나무위키, 기사로 데뷔부터 지금까지 정리'],['첫 구성','연대기·멤버·유닛·음악·공연·팬 화면과 유닛 조합기'],['고화질 사진','작은 앨범 커버 대신 공식 홈페이지 원본 사진으로 교체'],['신비로운 디자인','어두운 우주와 별빛 톤으로 전체 리디자인'],['영상 모음','라이브, 커버곡, 인기 영상, 공개방송 따로 모으기'],['세계관 중심 음악','앨범마다 세계관 이야기를 먼저, 므메미무까지'],['데뷔 서사','서른 명의 라이브부터 스타디움까지 Act I~IV, 울컥 모먼트'],['버추얼 탭','오류 모음, AI 오해, 차별성, 결국 사람이 한다'],['팬 문화','십카페, 응원봉 히스토리와 응꾸, 응원봉 사진'],['사실 확인','약 120개 항목을 공식 자료·기사와 대조해 수정'],['팬 콘텐츠 7종','입덕 가이드, 크레딧, 셋리스트, 응원법, D-day, 어록, 용어 사전'],['반전 매력','래퍼의 발라드, 보컬의 랩, 댄서의 트로트'],['최근 소식과 정리','최근 소식 몰아보기, 음반 기록 카드, 하단과 사이트 소개']].map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
+$('#proc').innerHTML=[['자료 조사','공식 홈페이지, 나무위키, 기사로 데뷔부터 지금까지 정리'],['첫 구성','연대기·멤버·유닛·음악·공연·팬 화면과 유닛 조합기'],['고화질 사진','작은 앨범 커버 대신 공식 홈페이지 원본 사진으로 교체'],['신비로운 디자인','어두운 우주와 별빛 톤으로 전체 리디자인'],['영상 모음','라이브, 커버곡, 인기 영상, 공개방송 따로 모으기'],['세계관 중심 음악','앨범마다 세계관 이야기를 먼저, 므메미무까지'],['데뷔 서사','서른 명의 라이브부터 스타디움까지 Act I~IV, 울컥 모먼트'],['버추얼 탭','오류 모음, AI 오해, 차별성, 결국 사람이 한다'],['팬 문화','십카페, 응원봉 히스토리와 응꾸, 응원봉 사진'],['사실 확인','약 120개 항목을 공식 자료·기사와 대조해 수정'],['설계 노트','왜 버추얼이었을까: 블래스트 대표 이야기, 그 무렵 세상, 블래스트가 건 판'],['팬 콘텐츠 7종','입덕 가이드, 크레딧, 셋리스트, 응원법, D-day, 어록, 용어 사전'],['반전 매력','래퍼의 발라드, 보컬의 랩, 댄서의 트로트'],['최근 소식과 정리','최근 소식 몰아보기, 음반 기록 카드, 하단과 사이트 소개']].map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
 
 $('#vtalk').innerHTML=[['shmNJpwi-DY','기술이 만들어낸 이야기, 플레이브','2023.11 · K-POP RADAR 콘퍼런스 · 박다겸 블래스트 CSO'],['NAmnD-8NXvI','버추얼 아이돌 그룹 플레이브의 탄생 과정과 기술 이야기','2023 · 언리얼 페스트 서울 · 이현우 · 조회수 18만'],['i0KWoUjH28o','플레이브의 WAY 4 LUV 뮤직비디오 제작기','2024.10 · 언리얼 페스트 서울 · 이현우, 이예송'],['Mc-exBEJ2Og','언리얼 엔진으로 전례 없는 경험을 제공하는 PLAVE','2024.12 · 언리얼 엔진 공식 사례 영상'],['SD-LM4fOLPY','언리얼 엔진으로 확장하는 버추얼 아이돌의 세계','2026 · 언리얼 페스트 서울 · 이현우']].map(v=>vcard(v[0],v[1],v[2])).join('');
 $('#vcrew').innerHTML=[['KZCv57FUT9s','아시아 투어 비하인드 #5','공식 · 2025.12.26 · 56분'],['9q_T5JHv0po','월드 투어 비하인드 #1','공식 · 2026.11.24'],['zpdq8cdYxD0','월드 투어 비하인드 #2','공식 · 2026.12'],['YlTe6mgfCos','첫 팬콘서트 비하인드 라이브','공식 라이브 · 2024.04'],['MsIfeqMfOpA','음악중심 사전녹화 현장 최초 공개','MBCkpop · 2026.04.23']].map(v=>vcard(v[0],v[1],v[2])).join('');
 /* routing */
-const VIEWS=['home','guide','story','world','virtual','members','units','music','video','live','fan','about'];
+/* 설계 노트 */
+(()=>{
+const nesc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NSVG=(vb,label,inner)=>`<svg viewBox="${vb}" role="img" aria-label="${nesc(label)}"><g filter="url(#pen)" stroke="#2b2f3a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${inner}</g></svg>`;
+const NT=(x,y,s,sz=20,a='start',c='#2b2f3a')=>`<text x="${x}" y="${y}" font-family="Nanum Pen Script" font-size="${sz}" fill="${c}" stroke="none" text-anchor="${a}">${s}</text>`;
+
+/* 막대 사람 (마커 점 포함 여부) */
+const Nperson=(x,y,s=1,markers=false)=>{
+ const k=v=>v*s;
+ let g=`<circle cx="${x}" cy="${y}" r="${k(13)}"/>
+ <path d="M${x} ${y+k(13)} L${x} ${y+k(62)} M${x} ${y+k(24)} L${x-k(26)} ${y+k(46)} M${x} ${y+k(24)} L${x+k(28)} ${y+k(8)} M${x} ${y+k(62)} L${x-k(18)} ${y+k(102)} M${x} ${y+k(62)} L${x+k(20)} ${y+k(102)}"/>`;
+ if(markers){[[0,-13],[0,24],[0,62],[-26,46],[28,8],[-18,102],[20,102],[-13,35],[14,16],[-9,82],[10,82]].forEach(([a,b])=>g+=`<circle cx="${x+k(a)}" cy="${y+k(b)}" r="3.2" fill="#c8343c" stroke="none"/>`)}
+ return g;
+};
+/* 아이돌 스케치 (머리카락 있는 얼굴 + 몸) */
+const Nidol=(x,y,s=1,hair='#2b2f3a')=>{
+ const k=v=>v*s;
+ return `<path d="M${x-k(16)} ${y+k(2)} Q${x-k(18)} ${y-k(22)} ${x} ${y-k(22)} Q${x+k(19)} ${y-k(22)} ${x+k(17)} ${y+k(2)} Q${x+k(8)} ${y-k(10)} ${x-k(4)} ${y-k(8)} Q${x-k(10)} ${y-k(4)} ${x-k(16)} ${y+k(2)}Z" fill="${hair}" fill-opacity=".85"/>
+ <path d="M${x-k(15)} ${y} Q${x-k(15)} ${y+k(20)} ${x} ${y+k(22)} Q${x+k(15)} ${y+k(20)} ${x+k(15)} ${y}"/>
+ <circle cx="${x-k(6)}" cy="${y+k(7)}" r="${k(2.2)}" fill="#2b2f3a"/><circle cx="${x+k(6)}" cy="${y+k(7)}" r="${k(2.2)}" fill="#2b2f3a"/>
+ <path d="M${x-k(4)} ${y+k(15)} Q${x} ${y+k(18)} ${x+k(4)} ${y+k(15)}"/>
+ <path d="M${x-k(7)} ${y+k(22)} L${x-k(26)} ${y+k(32)} L${x-k(30)} ${y+k(72)} L${x+k(30)} ${y+k(72)} L${x+k(26)} ${y+k(32)} L${x+k(7)} ${y+k(22)}" fill="url(#hatch)"/>`;
+};
+
+/* 표지 */
+$('#n-cover').innerHTML=NSVG('0 0 530 300','모션캡처 장비를 입은 사람이 움직이면 화면 속 캐릭터가 따라 움직이고, 화면 밖 사람들이 하트와 채팅을 보내는 스케치',
+ `${Nperson(80,90,1.15,true)}${NT(80,250,'사람이 움직이고',22,'middle')}
+ <path d="M150 150 C190 130 210 130 240 145" stroke-dasharray="6 6"/><path d="M232 136 L242 146 L229 151"/>
+ <rect x="250" y="60" width="200" height="150" rx="8"/><rect x="262" y="72" width="176" height="126" rx="4" fill="url(#hatch)" fill-opacity=".25"/>
+ ${Nidol(350,108,1.05,'#4a6fd8')}<path d="M330 222 L370 222 M350 210 L350 222"/>
+ ${NT(350,250,'화면 속에서 살아나고',22,'middle')}
+ <path d="M468 80 q-10 -14 -20 -4 q-10 -10 -20 4 q4 12 20 22 q16 -10 20 -22z" fill="#ffb3c7" fill-opacity=".8" stroke="#c8343c" transform="translate(20 -10)"/>
+ <rect x="456" y="120" width="54" height="28" rx="10"/><path d="M466 148 l-4 10 l12 -10"/>${NT(483,140,'ㅋㅋ',18,'middle')}
+ <rect x="452" y="168" width="58" height="26" rx="10"/>${NT(481,187,'사랑해',16,'middle')}
+ ${NT(478,250,'사람이 답해요',19,'middle','#1d8a4e')}`);
+
+/* 너를 만났다 */
+$('#n-vr').innerHTML=NSVG('0 0 340 230','VR 고글을 쓴 엄마가 손을 뻗고, 앞에 작은 아이와 나비가 있는 스케치',
+ `<circle cx="90" cy="60" r="22"/><rect x="66" y="50" width="50" height="18" rx="6" fill="#2b2f3a" fill-opacity=".8"/>
+ <path d="M70 42 Q90 22 112 44" /><path d="M90 82 L90 160 M90 98 L150 110 M90 98 L60 140 M90 160 L70 215 M90 160 L110 215"/>
+ <path d="M150 110 l10 -4 M150 110 l11 2 M150 110 l9 7"/>
+ <g stroke-dasharray="3 5" opacity=".6"><path d="M170 30 Q250 20 320 40 L320 200 Q250 215 170 205 Z"/></g>
+ <circle cx="235" cy="120" r="14"/><path d="M226 113 q9 -12 19 0" fill="#2b2f3a" fill-opacity=".7"/><path d="M235 134 L235 176 M235 144 L216 160 M235 144 L254 160 M235 176 L224 205 M235 176 L246 205"/><path d="M222 150 L248 150 L254 182 L216 182 Z" fill="#ffd1dc" fill-opacity=".6"/>
+ <path d="M282 62 q-14 -16 -16 2 q2 14 16 2 q14 12 16 -2 q-2 -18 -16 -2z M282 62 l0 10" fill="#fff" />
+ ${NT(250,30,'VR 안',18,'middle','#5d6373')}${NT(20,225,'「너를 만났다」 2020 · MBC',20)}`);
+
+/* 모션캡처 스튜디오 */
+$('#n-mocap').innerHTML=NSVG('0 0 340 300','광학식 모션캡처 스튜디오를 위에서 본 스케치. 가운데 마커를 붙인 사람이 있고 둘레에 카메라 여러 대가 있다',
+ `<rect x="20" y="20" width="300" height="240" rx="6" stroke-dasharray="8 6"/>
+ ${[[40,40],[170,30],[300,40],[310,140],[300,240],[170,250],[40,240],[30,140]].map(([x,y])=>`<rect x="${x-10}" y="${y-7}" width="20" height="14" rx="3" fill="#2b2f3a" fill-opacity=".8"/><path d="M${x} ${y} L170 ${y<140?110:y>140?170:140}" stroke-dasharray="2 6" opacity=".45"/>`).join('')}
+ ${Nperson(170,85,.95,true)}
+ ${NT(170,290,'2022.08 광학식 스튜디오 · 몸 전체를 읽는다',19,'middle')}`);
+
+/* 승 시간표 */
+const NTL=[
+ ['2007','하츠네 미쿠. 사람 없이 합성 목소리로 노래하는 캐릭터.',0],
+ ['2016.12','키즈나 아이. "버추얼 유튜버"라는 말이 퍼지기 시작.',0],
+ ['2017–18','일본에서 홀로라이브, 니지산지 같은 버튜버 회사가 자리 잡음.',0],
+ ['2020.02','MBC 「너를 만났다」 방송. 이성구 대표가 기술 작업.',1],
+ ['2020','코로나로 다들 집에. 라이브 방송을 보는 시간이 크게 늘고 버튜버도 함께 성장.',0],
+ ['2020.11','에스파 데뷔. 멤버마다 아바타 ae가 따로 있는 설정.',0],
+ ['2021.02','MBC 사내벤처 바이트일레븐 출발.',1],
+ ['2021.03','AI로 얼굴을 만든 그룹 이터니티 데뷔.',0],
+ ['2021.08','블래스트 버추얼 라이브 시스템 개발. 같은 달 한국 버추얼 그룹 이세계아이돌 데뷔.',1],
+ ['2022.02','블래스트 독립 법인.',1],
+ ['2022.09','예준 연습생 첫 라이브.',1]];
+$('#n-tl').innerHTML=NTL.map(r=>`<div class="${r[2]?'v':''}"><time>${r[0]}</time><span class="${r[2]?'f':''}">${r[1]}</span></div>`).join('');
+
+/* 갈림길 */
+const NFK=[
+ ['노래하는 사람, 춤추는 사람 따로','한 사람이 노래도 춤도','개발 초기엔 나눠서 리스크를 줄이자는 안도 있었지만, 팬이 매력을 느낄지 의문이라 접었대요.','스포츠경향','목소리와 몸이 다른 사람이면 "그 사람"을 좋아하기 어려워요. 캐릭터 하나에 사람 하나.'],
+ ['미리 만든 영상','실시간 라이브, 사고도 그대로','"라이브도 멤버들이 직접 하고요." 대표가 꼽은 인기 비결.','뉴시스','라이브에서 모델이 꼬이는 장면이, 오히려 "사람이 있다"는 가장 센 증거가 됐어요.'],
+ ['곡을 받아서 부르기','멤버가 쓰는 곡','데뷔곡 「기다릴게」 크레딧부터 PLAVE. 곡을 주겠다는 제안이 많아진 뒤에도 멤버들은 "우리가 직접 곡을 만들겠다"는 쪽.','텐아시아','곡을 주는 사람이 없어서 시작된 일이 팀의 색이 됐다고 봐요.'],
+ ['다섯 명 한꺼번에 데뷔','한 명씩 연습생 라이브로 공개','2022년 9월 예준부터 2023년 1월 하민까지 한 명씩 라이브로 나온 뒤, 2023년 3월 데뷔.','공식 유튜브','노래보다 사람을 먼저 알게 하는 순서. 버튜버의 방식을 아이돌 데뷔 앞에 붙였어요.']];
+$('#n-forks').innerHTML=NFK.map((f,i)=>`<div class="fk"><span class="n">${i+1}</span><div class="ab"><span class="no">${f[0]}</span><span class="arrow">→</span><span class="ok">${f[1]}</span></div><p class="f">${f[2]} <span class="src">${f[3]}</span></p><p class="gs">추측 · ${f[4]}</p></div>`).join('');
+
+/* 결 시간표 */
+const NTL3=[
+ ['2023.03.18','음악중심 데뷔 무대. 대표가 "가능성 있겠다"고 생각한 시점.'],
+ ['2024.03','「WAY 4 LUV」로 쇼챔피언, 음악중심 1위. 버추얼 아이돌 최초 지상파 음악방송 1위.'],
+ ['2024.04','첫 팬콘서트 Hello, Asterum!(올림픽홀). 하이브·YG플러스 투자 공개, 대표는 "소수 지분, 해외 진출 목적"이라고 설명. 직원은 50명.'],
+ ['2025.07','직원 90명.'],
+ ['2025.11','버추얼 아이돌 최초 고척스카이돔, 이틀 동안 3만 7천 명.'],
+ ['2026.09','첫 스타디움, 인천문학경기장. 멤버들이 큰절.'],
+ ['2026.10','HYPERDRIVE 초동 132만 장, 빌보드 200 31위.']];
+$('#n-tl3').innerHTML=NTL3.map(r=>`<div><time>${r[0]}</time><span class="f">${r[1]}</span></div>`).join('');
+
+/* 출처 */
+const NSRC=[
+ ['텐아시아 · 이성구 대표 간담회 2024.04.22','https://www.tenasia.co.kr/article/2024042276704'],
+ ['스포츠경향 · 제작사 대표가 말하는 플레이브 성공신화','https://sports.khan.co.kr/article/202404221720003'],
+ ['뉴시스 · 블래스트 이성구 대표 간담회','https://mobile.newsis.com/view/NISX20240422_0002708735'],
+ ['쿠키뉴스 · 블래스트 간담회','https://www.kukinews.com/article/view/kuk202404220256'],
+ ['언리얼 엔진 · 「너를 만났다」 개발자 인터뷰 2020','https://www.unrealengine.com/ko/developer-interviews/emotional-documentary-explores-new-compassionate-possibilities-of-vr'],
+ ['나무위키 · VLAST (연혁, 임원, 투자)','https://namu.wiki/w/VLAST'],
+ ['디스패치 · 첫 라이브 시청자 약 30명 중 직원 10명',''],
+ ['PLAVE 공식 홈페이지 · 공연, 음반','https://plave.global'],
+ ['언리얼 페스트 서울 발표 (이현우 CTO), K-POP RADAR 2023 (박다겸 CSO)','']];
+$('#n-srcs').innerHTML=NSRC.map(s=>`<li>${s[1]?`<a href="${s[1]}" target="_blank" rel="noopener">${nesc(s[0])}</a>`:nesc(s[0])}</li>`).join('');
+
+
+})();
+const VIEWS=['home','guide','story','note','world','virtual','members','units','music','video','live','fan','about'];
 const route=()=>{
  const h=location.hash.slice(1)||'home',mm=M.find(m=>m.id===h),sub=h.startsWith('about-')?h:null,v=mm?'members':sub?'about':(VIEWS.includes(h)?h:'home');
  VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);
@@ -1929,7 +2260,7 @@ const clampAll=()=>{const seen=new Set();CL.forEach(([s,a,d,u])=>document.queryS
 mq.addEventListener('change',()=>{document.querySelectorAll('[data-cs]').forEach(e=>e.dataset.cs='');clampAll()});
 
 /* 섹션 바로가기 */
-const JL=[['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
+const JL=[['방송국 CG실','CG실에서'],['그 무렵 세상','그 무렵 세상'],['그래서 건 판','건 판'],['어떻게 됐냐면','그 뒤로'],['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
 const jl=t=>(JL.find(([k])=>t.includes(k))||[0,t.split(',')[0]])[1];
 const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage').forEach(c=>{
  if(c.querySelector('.jump'))return;
@@ -1945,7 +2276,7 @@ addEventListener('scroll',jumpSpy,{passive:true});addEventListener('resize',jump
 let mqf=0;const tidy=()=>{if(mqf)return;mqf=requestAnimationFrame(()=>{mqf=0;clampAll();jumps();jumpSpy()})};
 new MutationObserver(tidy).observe(document.body,{childList:true,subtree:true});
 document.querySelectorAll('table.vs,table.cmp').forEach(tb=>{const h=[...tb.querySelectorAll('thead th')].map(x=>x.textContent.trim());tb.querySelectorAll('tbody tr').forEach(r=>[...r.children].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=(h[i]||'').replace('일반 K-pop 아이돌','일반 아이돌')}))});
-document.querySelectorAll('#tabs a').forEach(a=>{const e={home:'Home',guide:'Start here',story:'Our story',world:'Universe',virtual:'Behind the screen',members:'Members',units:'Units',music:'Music',video:'Videos',live:'Concert',fan:'For PLLI',about:'About'}[a.getAttribute('href').slice(1)];if(e)a.dataset.en=e});
+document.querySelectorAll('#tabs a').forEach(a=>{const e={home:'Home',guide:'Start here',story:'Our story',note:'Design notes',world:'Universe',virtual:'Behind the screen',members:'Members',units:'Units',music:'Music',video:'Videos',live:'Concert',fan:'For PLLI',about:'About'}[a.getAttribute('href').slice(1)];if(e)a.dataset.en=e});
 const bar=$('.bar'),mb=$('#mbtn');
 const setMenu=o=>{bar.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
 mb.onclick=e=>{e.stopPropagation();setMenu(!bar.classList.contains('open'))};
