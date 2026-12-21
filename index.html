@@ -989,6 +989,9 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 #v-note .ncard.soon{opacity:.62;border-style:dashed}
 #v-note .ncard.soon .nth img{filter:grayscale(.6) brightness(.6)}
 #v-note .ncard.soon .nno{color:#c9c7e2}
+#v-note .ncard .nth.nq{position:relative}
+#v-note .ncard .nth.nq img{filter:blur(5px) grayscale(1);opacity:.28;mix-blend-mode:luminosity;transform:scale(1.1)}
+#v-note .ncard .nth.nq span{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;font-weight:800;background:linear-gradient(135deg,#fff,#a9cfff 55%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 #v-note .ncard.fut{opacity:.85;border-color:#ff7fb866}
 #v-note .ncard.fut .nth{background:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 20%,#cfe4ff,transparent),radial-gradient(1px 1px at 40% 75%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 65%,#ffd6ea,transparent),radial-gradient(80% 80% at 50% 50%,#5b3f9a,#120f2e)}
 #v-note .ncard.fut .nth span{font-size:64px;font-weight:800;background:linear-gradient(135deg,#fff,#a9cfff 55%,#ff9cc9);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1140,6 +1143,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <div class="ncards">
    <a class="ncard" href="#note-0"><div class="nth" id="nth0"></div><span class="nno">NOTE 00</span><b>왜 버추얼이었을까</b><p>방송국 CG실에서 시작된 이야기. 그 무렵 세상, 블래스트가 건 판, 그리고 그 뒤.</p><small>2026.12.22 · 읽기 →</small></a>
    <div class="ncard soon"><div class="nth"><img src="img/c-asterum.jpg" alt="" loading="lazy"></div><span class="nno">NOTE 01 · 준비 중</span><b>왜 하필 다른 별에서 온 다섯 명이었을까</b><p>원작 웹툰, 카엘룸과 아스테룸, 그리고 데뷔 싱글 ASTERUM.</p></div>
+   <div class="ncard soon"><div class="nth nq"><img src="img/c-shape.jpg" alt="" loading="lazy"><span>?</span></div><span class="nno">NOTE 02 · 준비 중</span><b>세계가 넓어진 첫 미니앨범</b><p>ASTERUM : The Shape of Things to Come, 그리고 WAY 4 LUV.</p></div>
   </div>
  </div></section>
 </div>
