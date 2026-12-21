@@ -968,6 +968,41 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 }
 #v-note .tl div{border-left:0;margin-left:0;padding-left:0}
 @media(max-width:560px){#v-note .team{grid-template-columns:repeat(2,minmax(0,1fr))}#v-note .team div{grid-template-columns:minmax(0,1fr)}#v-note .team .ic{grid-row:auto;margin-bottom:8px}}
+
+/* 노트 목록 */
+#v-note .nback{display:inline-flex;align-items:center;min-height:40px;margin-bottom:6px;color:var(--glow);text-decoration:none;font-size:14px}
+#v-note .nls{padding-top:20px}
+#v-note .nrules ol{list-style:none;padding:0;margin:0 0 10px;counter-reset:r}
+#v-note .nrules li{counter-increment:r;display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:10px;padding:12px 0;border-bottom:1px solid #ffffff12;margin:0}
+#v-note .nrules li::before{content:counter(r,decimal-leading-zero);grid-row:1/3;font-family:var(--s);font-style:italic;font-size:20px;color:var(--glow)}
+#v-note .nrules li b{color:var(--ink);font-weight:700}
+#v-note .nrules li span{font-size:12.5px;color:#b9b7d4}
+#v-note .ncards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+#v-note .ncard{display:flex;flex-direction:column;gap:6px;padding:16px 16px 18px;border-radius:20px;border:1px solid rgba(200,195,255,.38);background:linear-gradient(180deg,#1b1b46,#14142f 70%);color:#d6d4ea;text-decoration:none;transition:transform .2s,border-color .2s}
+#v-note a.ncard:hover{transform:translateY(-3px);border-color:#9fd0ff}
+#v-note .ncard .nth{height:170px;border-radius:14px;overflow:hidden;background:radial-gradient(100% 80% at 50% 100%,#3b3f99,#0f1030);display:grid;place-items:center;margin-bottom:8px}
+#v-note .ncard .nth img{width:100%;height:100%;object-fit:cover}
+#v-note .ncard .nno{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--glow)}
+#v-note .ncard b{font-size:19px;color:var(--ink);line-height:1.35;text-wrap:balance}
+#v-note .ncard p{margin:0;font-size:14.5px;line-height:1.65}
+#v-note .ncard small{margin-top:auto;padding-top:8px;color:var(--glow);font-size:13px}
+#v-note .ncard.soon{opacity:.62;border-style:dashed}
+#v-note .ncard.soon .nth img{filter:grayscale(.6) brightness(.6)}
+#v-note .ncard.soon .nno{color:#c9c7e2}
+#v-note .ncard.fut{opacity:.85;border-color:#ff7fb866}
+#v-note .ncard.fut .nth{background:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 20%,#cfe4ff,transparent),radial-gradient(1px 1px at 40% 75%,#fff,transparent),radial-gradient(1.5px 1.5px at 85% 65%,#ffd6ea,transparent),radial-gradient(80% 80% at 50% 50%,#5b3f9a,#120f2e)}
+#v-note .ncard.fut .nth span{font-size:64px;font-weight:800;background:linear-gradient(135deg,#fff,#a9cfff 55%,#ff9cc9);-webkit-background-clip:text;background-clip:text;color:transparent}
+#v-note .ncard.fut .nno{color:#ff9cc9}
+#v-note .cv.xs{padding:0;gap:4px}
+#v-note .cv.xs .silh{height:130px}
+#v-note .cv.xs .screen{width:96px;height:130px;border-radius:12px}
+#v-note .cv.xs .nlk svg{max-width:70px}
+#v-note .npn{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:34px;padding:16px 20px;border-radius:16px;border:1px solid #ffffff22;background:#ffffff08}
+#v-note .npn a{color:var(--glow);text-decoration:none;font-weight:700;min-height:40px;display:inline-flex;align-items:center}
+#v-note .npn span{color:#c9c7e2;font-size:14.5px}
+#v-note .npn em{font-style:normal;margin-left:6px;padding:2px 8px;border-radius:999px;border:1px dashed #c9c7e2;font-size:12px}
+@media(max-width:900px){#v-note .ncards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#v-note .ncards{grid-template-columns:minmax(0,1fr)}#v-note .ncard .nth{height:150px}}
 </style>
 </head>
 <body>
@@ -1094,10 +1129,37 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <pattern id="nhatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd6f2" stroke-width=".6" opacity=".35"/></pattern>
 </defs></svg>
+<div id="nlist">
+ <section class="hero2 nlh" style="padding-top:90px"><div class="w">
+  <p class="eye">Operator's note</p>
+  <h2 class="nh">운영자 <span>노트</span></h2>
+  <p class="lede">플레이브가 왜 지금 모습이 됐는지 하나씩 거꾸로 따라가 보는 노트예요. 언젠가 플레이브의 아주 먼 미래 컨셉을 상상해서 설계해 보는 게 목표라, 그 전에 지금까지의 규칙부터 모으고 있어요.</p>
+  <p class="opnote"><span class="sp" aria-hidden="true">✦</span>공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
+ </div></section>
+ <section class="nsec nls"><div class="w">
+  <div class="np nrules">
+   <h3>지금까지 뽑은 규칙</h3>
+   <ol>
+    <li><b>사람이 안에 있다는 걸 숨기지 않고, 계속 증명한다.</b><span>NOTE 00</span></li>
+    <li><b>버추얼이어도 음반, 뮤직비디오, 음악방송이라는 아이돌 정식 코스를 밟는다.</b><span>NOTE 00</span></li>
+    <li><b>노래와 춤은 한 사람이 하고, 곡은 멤버가 쓴다.</b><span>NOTE 00</span></li>
+    <li><b>노래보다 사람을 먼저 알게 한다.</b><span>NOTE 00</span></li>
+   </ol>
+   <p class="src">노트를 하나 끝낼 때마다 한 줄씩 늘어나요. 이 목록이 나중에 미래 컨셉의 설계 조건이 돼요.</p>
+  </div>
+  <div class="ncards">
+   <a class="ncard" href="#note-0"><div class="nth" id="nth0"></div><span class="nno">NOTE 00</span><b>왜 버추얼이었을까</b><p>방송국 CG실에서 시작된 이야기. 그 무렵 세상, 블래스트가 건 판, 그리고 그 뒤.</p><small>2026.12.22 · 읽기 →</small></a>
+   <div class="ncard soon"><div class="nth"><img src="img/c-asterum.jpg" alt="" loading="lazy"></div><span class="nno">NOTE 01 · 준비 중</span><b>왜 하필 다른 별에서 온 다섯 명이었을까</b><p>원작 웹툰, 카엘룸과 아스테룸, 그리고 데뷔 싱글 ASTERUM.</p></div>
+   <div class="ncard soon fut"><div class="nth"><span>?</span></div><span class="nno">FINAL · 운영자의 상상</span><b>아주 먼 미래의 플레이브</b><p>모은 규칙은 지키고 패턴은 한 발 더 밀어서, 언젠가 나올지도 모를 컨셉을 설계해 봐요.</p></div>
+  </div>
+ </div></section>
+</div>
+<div id="npg" hidden>
  <section class="hero2" style="padding-top:90px">
   <div class="w ncover">
    <div>
-    <p class="eye">Operator's note · 0</p>
+    <a class="nback" href="#note">← 운영자 노트 목록</a>
+    <p class="eye">Operator's note · 00</p>
     <h2 class="nh">왜 <span class="nw"><span>버추얼</span>이었을까</span></h2>
     <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 아카이브 운영자가 혼자 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
     <p class="opnote"><span class="sp" aria-hidden="true">✦</span>공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
@@ -1250,9 +1312,10 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <p style="margin-top:14px">나연이는 엄마의 기억으로 만든 아이라 정해진 말밖에 못 했어요. 플레이브는 그 반대로 갔어요. 라이브를 켜서 직접 말하고, 직접 곡을 쓰고, 버그가 나면 같이 웃었어요. 서른 명이 보던 방에서 시작해서 고척돔과 인천문학경기장까지 왔고요.</p>
    <p class="hand" style="font-size:27px;margin:12px 0 0">CG실에서 본 눈물 한 장면이, 여기까지 왔네요.</p>
   </div>
-  <p class="bridge nd">다음 노트 · 그럼 왜 하필 다른 별에서 온 다섯 명이었을까 (준비 중)</p>
+  <nav class="npn" aria-label="다른 노트"><a href="#note">← 노트 목록</a><span>다음 노트 · 왜 하필 다른 별에서 온 다섯 명이었을까 <em>준비 중</em></span></nav>
  </div></section>
 <section class="nsec"><div class="w"><details class="nsrc"><summary>이 노트의 자료 출처</summary><ul id="n-srcs"></ul></details></div></section>
+</div>
 </main>
 
 <!-- 세계관 -->
@@ -2464,14 +2527,16 @@ document.querySelectorAll('#v-note .rule.r4.bet>div').forEach((d,i)=>d.insertAdj
 /* 5. 그 뒤로 길 */
 $('#n-d4').innerHTML=nflow([['room','2022.09','시청자 30명의 방'],['mic','2023.03','음악중심 첫 무대'],['cup','2024.03','첫 1위'],['hall','2024.04','첫 팬콘 · 올림픽홀'],['dome','2025.11','고척스카이돔'],['stad','2026.09','인천문학경기장']],5);
 
+$('#nth0').innerHTML=`<div class="art cv xs">${nsil('yejun')}${nlink('')}<div class="scrw">${nscr('yejun',0)}</div></div>`;
 })();
 const VIEWS=['home','guide','story','note','world','virtual','members','units','music','video','live','fan','about'];
 const route=()=>{
- const h=location.hash.slice(1)||'home',mm=M.find(m=>m.id===h),sub=h.startsWith('about-')?h:null,v=mm?'members':sub?'about':(VIEWS.includes(h)?h:'home');
+ const h=location.hash.slice(1)||'home',mm=M.find(m=>m.id===h),sub=h.startsWith('about-')?h:null,np=h.startsWith('note-'),v=mm?'members':sub?'about':np?'note':(VIEWS.includes(h)?h:'home');
  VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);
  document.querySelectorAll('#tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  $('#mlist').hidden=!!mm;$('#mpage').hidden=!mm;
  if(mm)$('#mpage').innerHTML=mpage(mm);
+ if(v==='note'){$('#nlist').hidden=np;$('#npg').hidden=!np;}
  if(v==='world'&&pendingCh){const c=pendingCh;pendingCh=null;if(document.getElementById('ch-'+c)){showCh(c);requestAnimationFrame(()=>$('#chf').scrollIntoView());return}}
  if(sub){const s=document.getElementById(sub);if(s){requestAnimationFrame(()=>s.scrollIntoView());return}}
  window.scrollTo(0,0);
@@ -2501,7 +2566,7 @@ mq.addEventListener('change',()=>{document.querySelectorAll('[data-cs]').forEach
 /* 섹션 바로가기 */
 const JL=[['방송국 CG실','CG실에서'],['그 무렵 세상','그 무렵 세상'],['그래서 건 판','건 판'],['어떻게 됐냐면','그 뒤로'],['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
 const jl=t=>(JL.find(([k])=>t.includes(k))||[0,t.split(',')[0]])[1];
-const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage').forEach(c=>{
+const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage,#npg').forEach(c=>{
  if(c.querySelector('.jump'))return;
  const secs=[...c.querySelectorAll(':scope>section,:scope>#acts>section')].filter(s=>!s.matches('.hero,.hero2,.vh')&&s.querySelector('h2'));
  if(secs.length<3)return;
