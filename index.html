@@ -874,6 +874,26 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 #v-note .opnote{line-height:1.75;padding:14px 18px;margin-top:20px}
 #v-note .nleg{gap:10px;margin-top:20px}
 @media(max-width:760px){#v-note .np{padding:22px 20px}#v-note .tl div{padding:12px 0;gap:4px}#v-note .nsec{padding:64px 0 12px}}
+
+/* 꾸밈 */
+#v-note .hero2{position:relative;overflow:hidden}
+#v-note .hero2::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:780px;max-height:780px;background:radial-gradient(closest-side,#7f6cff33,#4b7dff1a 55%,transparent);pointer-events:none}
+#v-note .nh{font-size:clamp(44px,6.4vw,80px);letter-spacing:-.045em;line-height:1.05}
+#v-note .nh span{background:linear-gradient(135deg,#fff,#a9cfff 55%,#d2bfff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#v-note .ncv{position:relative;border-radius:24px;padding:1px;background:linear-gradient(135deg,#9fd0ff99,#c9b8ff55 40%,#ff7fb844);box-shadow:0 30px 80px -20px #6a5cff66,0 0 0 1px #ffffff0a}
+#v-note .ncv .np{margin:0;border:0;border-radius:23px;background:radial-gradient(120% 90% at 80% 0%,#2a2a6a,#14142f 60%)}
+#v-note .opnote{position:relative;padding-left:44px!important;background:linear-gradient(135deg,#9fd0ff14,#c9b8ff10);border-color:#c9b8ff44}
+#v-note .opnote .sp{position:absolute;left:16px;top:13px;color:#d2bfff;font-size:16px;text-shadow:0 0 12px #c9b8ff}
+#v-note .nleg span{background:#ffffff08;backdrop-filter:blur(6px)}
+#v-note .eye .no{display:inline-block;margin-right:10px;padding:1px 9px;border-radius:999px;border:1px solid #9fd0ff66;font-style:normal;font-family:var(--f);font-size:12px;font-weight:700;vertical-align:3px;color:var(--glow)}
+#v-note .nsec>.w>h2{position:relative;padding-bottom:14px}
+#v-note .nsec>.w>h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:3px;border-radius:3px;background:linear-gradient(90deg,#9fd0ff,#c9b8ff,#ff7fb8)}
+#v-note .np{background:linear-gradient(180deg,#1b1b46,#14142f 70%);box-shadow:inset 0 1px 0 #c9b8ff40,0 20px 50px -30px #000}
+#v-note .np h3{display:flex;align-items:center;gap:10px}
+#v-note .np h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px var(--glow);flex:none}
+#v-note .bridge{border-left:0;padding:14px 20px 14px 22px;border-radius:16px;background:linear-gradient(90deg,#c9b8ff1f,transparent 85%);position:relative}
+#v-note .bridge::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(#9fd0ff,#c9b8ff)}
+#v-note .bridge.nd{background:linear-gradient(90deg,#ffffff0c,transparent 85%)}
 </style>
 </head>
 <body>
@@ -1004,16 +1024,16 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <div class="w ncover">
    <div>
     <p class="eye">Operator's note · 0</p>
-    <h2 style="font-size:clamp(40px,6vw,72px);letter-spacing:-.04em">왜 버추얼<br>이었을까</h2>
+    <h2 class="nh">왜 <span>버추얼</span><br>이었을까</h2>
     <p class="lede">앨범 얘기 전에, 플레이브라는 팀이 왜 이런 모양으로 시작됐는지 아카이브 운영자가 혼자 따라가 본 노트예요. 따라가다 보면 질문 하나로 모여요. "화면 속 존재가 사람 마음을 움직일 수 있을까?"</p>
-    <p class="opnote">공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
+    <p class="opnote"><span class="sp" aria-hidden="true">✦</span>공식 정보와 기사로 확인한 사실에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니니, 사실은 파란 ✓ 표시만 믿어 주세요.</p>
     <div class="nleg"><span class="f">파랑 글씨 = 기사·공식 자료로 확인</span><span class="g">노란 메모 = 운영자 추측</span><span class="m">초록 메모 = 운영자 생각</span></div>
    </div>
-   <div class="np sk" id="n-cover"></div>
+   <div class="ncv"><div class="np sk" id="n-cover"></div></div>
   </div>
  </section>
 <section class="nsec"><div class="w">
-  <p class="eye">Where it started</p>
+  <p class="eye"><span class="no">01</span>Where it started</p>
   <h2>시작은 방송국 CG실이었어요</h2>
   <p class="lede">플레이브를 만든 사람은 아이돌 회사 출신이 아니에요. 블래스트 이성구 대표는 방송국에서 CG를 하던 사람이었고, 거기서 한 작업 하나가 지금까지 이어져요.</p>
   <div class="np">
@@ -1052,7 +1072,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <p class="bridge">그럼 "하다 보니"는 어떤 분위기였을까요. 대표가 회사를 시작한 2021년 무렵, 세상은 이미 그림 캐릭터와 이야기하는 데 꽤 익숙해져 있었어요.</p>
  </div></section>
 <section class="nsec"><div class="w">
-  <p class="eye">Around 2020</p>
+  <p class="eye"><span class="no">02</span>Around 2020</p>
   <h2>그 무렵 세상은</h2>
   <p class="lede">사람들은 이미 화면 너머로 마음을 주고 있었다. 2020년 전후로 "그림 캐릭터랑 실시간으로 수다 떠는 것"이 이상한 일이 아니게 됐어요. 일본에서 먼저 커졌고, 한국에도 들어와 있었어요. 블래스트가 출발한 시점을 그 흐름 위에 같이 놓아 보면 이래요.</p>
   <div class="np">
@@ -1089,7 +1109,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <p class="bridge">사람도 장비도 게임 회사에 가까운 팀이, 방송만 하는 버튜버가 아니라 아이돌을 하겠다고 나선 거예요. 쉬운 길은 아니었어요.</p>
  </div></section>
 <section class="nsec"><div class="w">
-  <p class="eye">The bet</p>
+  <p class="eye"><span class="no">03</span>The bet</p>
   <h2>그래서 건 판</h2>
   <p class="lede"><b>버추얼인데, 아이돌 정식 코스를 밟는다.</b> 버튜버처럼 방송만 했으면 훨씬 쉬웠을 거예요. 블래스트는 거기에 음반, 뮤직비디오, 음악방송이라는 한국 아이돌의 정식 코스를 붙였어요. 그 코스는 버추얼을 받아 줄 준비가 안 돼 있었고요.</p>
   <div class="np">
@@ -1129,7 +1149,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <p class="bridge">이렇게 판을 깔아 두고도, 정말 될지는 아무도 몰랐어요. 대표 본인도요.</p>
  </div></section>
 <section class="nsec"><div class="w">
-  <p class="eye">What happened next</p>
+  <p class="eye"><span class="no">04</span>What happened next</p>
   <h2>그 판이 어떻게 됐냐면</h2>
   <div class="np">
    <h3>대표가 "되겠다" 싶었던 두 순간</h3>
