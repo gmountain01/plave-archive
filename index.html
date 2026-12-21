@@ -157,7 +157,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offse
 .mmv-box button:hover span,.mmv-box button:focus-visible span{background:rgba(120,90,255,.6)}
 .mmv-box .alt{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:18px;font-size:14px;color:var(--soft);background:rgba(5,5,12,.85)}
 .mmv-box .alt a{color:var(--shard)}
-.mmv-t h3{font-size:22px}.mmv-t p{color:var(--soft);font-size:15px;margin-top:8px;line-height:1.6}.mmv-t small{display:block;color:var(--dim);font-size:13px;margin-top:10px}
+.mmv-side{flex:1;min-width:0;align-self:stretch;display:flex;flex-direction:column}
+.mmv-cap{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px 16px;border:1px dashed var(--line);border-radius:16px;color:var(--dim);font-size:13px}.mmv-cap b{color:var(--soft);font-size:15px}
+.mmv .mm{flex:1;grid-template-columns:1fr 1fr;gap:10px;margin-top:0}
+.mmv .mm article{display:grid;grid-template-columns:62px 1fr;column-gap:14px;align-items:center;text-align:start;padding:12px 14px}
+.mmv .mm img{grid-row:1/5;width:62px;margin:0}
+.mmv .mm h3{font-size:18px}.mmv .mm h3 .en{font-size:14px!important}
+.mmv .mm small{font-size:12.5px}
+.mmv .mm p{font-size:13px;margin-top:3px;line-height:1.45}
+.mmv .mm p+p{font-size:12px!important}
+@media(max-width:900px){.mmv .mm{grid-template-columns:1fr}.mmv-cap{order:-1;flex-direction:row;flex-wrap:wrap;gap:4px 10px;align-items:baseline}}
 @media(max-width:640px){.mmv{flex-direction:column;align-items:stretch;padding:16px}.mmv-box{flex:none;width:min(100%,300px);margin:0 auto}}
 .mm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:26px}
 .mm article{padding:18px;text-align:center}
@@ -890,9 +899,8 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
    <p class="lede">멤버들을 닮았지만 따로 자아가 있는 반려 외계생물. 데이터와 픽셀, 스타샤드로 이루어져 통신 설비가 있는 곳이면 어디든 나타났다 사라져요. 2025년 1월 라이브에서 처음 모습을 드러냈어요.</p>
    <div class="mmv">
     <div class="mmv-box" id="mmvb"><button type="button" aria-label="므메미무 소개 영상 재생"><img src="img/mmmm-reel-cover.jpg" alt="므메미무 소개 영상 첫 화면" loading="lazy"><span>▶</span></button></div>
-    <div class="mmv-t"><h3>42초 만에 만나는 므메미무</h3><p>몌무, 뫄, 미므, 므모, 먀미를 한 마리씩 소개하는 짧은 영상이에요. 누구의 므메미무인지, 성격이 어떤지, 처음 어디에 도착했는지 담았어요.</p><small>팬 제작 영상 · 소리 없음 · 2026.12</small></div>
+    <div class="mmv-side"><div class="mm" id="mm"></div></div>
    </div>
-   <div class="mm" id="mm"></div>
    <p class="note">이름과 성격은 나무위키 '므메미무' 문서, 이미지는 공식 홈페이지(plave.global) 기준이에요.</p>
   </div>
  </section>
@@ -1575,7 +1583,7 @@ showCh(CH[0].id);
 b.querySelector('button').addEventListener('click',()=>{const v=document.createElement('video');v.controls=true;v.playsInline=true;v.autoplay=true;v.preload='auto';
  v.addEventListener('error',()=>{b.innerHTML='<div class="alt"><p>이 파일에서는 영상을 바로 재생할 수 없어요.<br><a href="'+WEB+'" target="_blank" rel="noopener">웹에서 보기 ↗</a></p></div>'},{once:true});
  v.src=SRC;b.innerHTML='';b.appendChild(v);v.play().catch(()=>{})});})();
-$('#mm').innerHTML=MMM.map(m=>`<article class="card" style="--c:${MK[m[3]].c}"><img src="img/mm-${m[0]}.webp" alt="${m[1]}"><h3>${m[1]} <span class="en" style="font-size:18px;color:var(--soft)">${m[2]}</span></h3><small>${MK[m[3]].n}의 므메미무</small><p>${m[4]}</p><p style="color:var(--dim);font-size:13px">처음 도착한 곳: ${m[5]}</p></article>`).join('');
+$('#mm').innerHTML=MMM.map(m=>`<article class="card" style="--c:${MK[m[3]].c}"><img src="img/mm-${m[0]}.webp" alt="${m[1]}"><h3>${m[1]} <span class="en" style="font-size:18px;color:var(--soft)">${m[2]}</span></h3><small>${MK[m[3]].n}의 므메미무</small><p>${m[4]}</p><p style="color:var(--dim);font-size:13px">처음 도착한 곳: ${m[5]}</p></article>`).join('')+'<div class="mmv-cap"><b>▶ 42초 소개 영상</b><span>팬 제작 · 소리 없음 · 2026.12</span></div>';
 $('#abil').innerHTML=M.map(m=>`<article class="card" style="--c:${m.c}"><b style="color:${m.c}">${m.n}</b><p>${m.abil}</p></article>`).join('');
 
 /* members */
