@@ -981,7 +981,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 #v-note .ncard{display:flex;flex-direction:column;gap:6px;padding:16px 16px 18px;border-radius:20px;border:1px solid rgba(200,195,255,.38);background:linear-gradient(180deg,#1b1b46,#14142f 70%);color:#d6d4ea;text-decoration:none;transition:transform .2s,border-color .2s}
 #v-note a.ncard:hover{transform:translateY(-3px);border-color:#9fd0ff}
 #v-note .ncard .nth{height:170px;border-radius:14px;overflow:hidden;background:radial-gradient(100% 80% at 50% 100%,#3b3f99,#0f1030);display:grid;place-items:center;margin-bottom:8px}
-#v-note .ncard .nth img{width:100%;height:100%;object-fit:cover}
+#v-note .ncard .nth img{width:100%;height:100%;object-fit:cover}#v-note .ncard .nth.n4{grid-template-columns:1fr 1fr;grid-template-rows:84px 84px;gap:2px;background:#0b0b1e}
 #v-note .ncard .nno{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--glow)}
 #v-note .ncard b{font-size:19px;color:var(--ink);line-height:1.35;text-wrap:balance}
 #v-note .ncard p{margin:0;font-size:14.5px;line-height:1.65}
@@ -1129,6 +1129,318 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
 #npg1 .nsec>.w>.part{margin-bottom:2px}#npg1 .qs{max-width:640px}#npg1 .qs li{font-weight:700}
 #npg1 .nleg .f::before{content:none}
 #npg1 .vs .mid img{display:block;margin:0 auto}#npg1 .nsec>.w,#npg1 .hero2>.w{max-width:900px}#npg1 .hero2 .qs{margin:20px 0 0}
+/* 노트 02 (site.py가 만든 부분) */
+#npg2{--card:#16163a;--gs:#ffd27a;--me:#7ee0a6;font-size:16.5px;line-height:1.75;letter-spacing:normal;text-wrap:pretty}
+#npg2 .nsec>.w,#npg2 .hero2>.w{max-width:900px}
+#npg2 p{margin:1em 0}#npg2 h3{margin:1em 0;line-height:inherit;letter-spacing:normal}#npg2 h4{margin:1em 0}#npg2 .nsec img{max-width:none}#npg2 img{height:auto}#npg2 .nsec a{color:var(--glow)}
+#npg2 .hero2 .eye,#npg2 .hero2 h2{margin-bottom:0}#npg2 .hero2 .lede{margin:14px 0 0}#npg2 .hero2 .opnote{margin-bottom:0}
+#npg2 .n2go{margin-top:24px}#npg2 .n2go .z-intro{margin:0 0 10px}#npg2 .n2r{margin:16px 0 0}
+#npg2 [id]{scroll-margin-top:56px}
+#npg2 a{color:var(--glow)}
+#npg2 .z-intro{color:var(--soft);margin:0 0 22px}
+#npg2 blockquote{margin:6px 0 12px;padding:4px 0 4px 16px;border-left:2px solid var(--glow);color:#e9f3ff}
+#npg2 blockquote cite{display:block;font-style:normal;font-size:13px;color:var(--dim);margin-top:4px}
+#npg2 .z-pi{background:#3a2f1499;border:1px solid #ffd27a66;border-radius:14px;color:#fff3d6;padding:14px 16px;margin:14px 0;font-size:15.5px;line-height:1.65}
+#npg2 .z-pi b{display:block;font-size:12px;color:var(--gs);margin-bottom:4px}
+#npg2 .z-pi strong{color:#fff}
+#npg2 .z-pi.z-me{background:#123a2699;border-color:#7ee0a666;color:#e3fbef}
+#npg2 .z-pi.z-me b{color:var(--me)}
+#npg2 .z-next{color:var(--dim);font-size:15px;margin:18px 0 0;padding-left:14px;border-left:2px solid #ffffff22}
+#npg2 figure{margin:0 0 12px}
+#npg2 figure img{width:100%;display:block;border-radius:14px;border:1px solid #ffffff1f}
+#npg2 figcaption{font-size:13px;color:var(--dim);margin-top:8px}
+#npg2 .z-tree{display:grid;justify-items:center;gap:0}
+#npg2 .z-br{display:flex;flex-direction:column;align-items:center}
+#npg2 .z-src{font-size:13.5px;color:#b9b7d4}
+#npg2 .z-src li{margin:4px 0}
+#npg2 .z-go{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+#npg2 .z-go a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--ink)}
+#npg2 .z-go a span{color:var(--dim)}
+#npg2 .z-wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:24px 0}
+#npg2 .z-wall a{position:relative;grid-column:span 2;aspect-ratio:16/11;border-radius:14px;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 60%,transparent);display:block}
+#npg2 .z-wall a:nth-child(-n+2){grid-column:span 3}
+#npg2 .z-wall img{width:100%;height:100%;object-fit:cover;display:block}
+#npg2 .z-wall span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;background:linear-gradient(transparent,#05050ce0);color:#fff;font-size:14px}
+#npg2 .z-wall b{color:var(--c);margin-right:6px;font-size:16px}
+#npg2 .z-fic{display:inline-block;font-size:12.5px;font-weight:700;color:#0a0a17;background:#c9b8ff;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle}
+#npg2 .z-wall{grid-template-columns:repeat(5,minmax(0,1fr))}
+#npg2 .z-wall a,#npg2 .z-wall a:nth-child(-n+2){grid-column:auto;aspect-ratio:3/4.4}
+#npg2 .z-wall span b{display:block;margin:0}
+#npg2 .z-wall img{object-position:50% 20%}
+#npg2 .z-wt{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:28px}
+#npg2 .z-wt>header{padding:20px 24px 14px}
+#npg2 .z-wt>header span{font:italic 600 20px "Cormorant Garamond",serif;color:#a9c9ff}
+#npg2 .z-wt>header h3{margin:0;font-size:27px}
+#npg2 .z-wt>header p{margin:2px 0 0;color:var(--soft)}
+#npg2 .z-art{position:relative}
+#npg2 .z-art img{display:block;width:100%;border:0;border-radius:0}
+#npg2 .z-art.z-four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:#fff;padding:6px 0}
+#npg2 .z-art em{position:absolute;right:12px;bottom:12px;font-style:normal;font-size:12.5px;color:#fff;background:#05050cc4;border-radius:999px;padding:3px 11px}
+#npg2 .z-wt .z-in{padding:18px 24px 24px}
+#npg2 .z-wt .z-in>p{margin:0 0 12px}
+#npg2 .z-n2duo{display:grid;grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);gap:0 8px;margin:18px 0 0;scroll-margin-top:70px}
+#npg2 .z-n2duo h4{grid-column:1/-1;margin:0 0 8px;font-size:20px;color:var(--c)}
+#npg2 .z-n2duo>i{font-style:normal;color:var(--c);font-size:22px;text-align:center;padding-top:170px}
+#npg2 .z-n2duo figure{margin:0}
+#npg2 .z-n2duo img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;border-radius:16px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);display:block}
+#npg2 .z-n2duo figcaption{margin-top:9px;font-size:14.5px;line-height:1.6;color:var(--soft)}
+#npg2 .z-n2duo figcaption b{display:block;color:var(--ink)}
+#npg2 .z-wt .z-pi{margin:18px 0 0}
+#npg2 .z-hello{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 14px}
+#npg2 .z-hello>div{background:var(--card);border:1px solid color-mix(in srgb,var(--c) 50%,transparent);border-radius:16px;padding:16px 13px}
+#npg2 .z-hello svg{width:52px;height:52px;fill:none;stroke:var(--c);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;display:block;margin-bottom:8px}
+#npg2 .z-hello b{color:var(--c)}
+#npg2 .z-hello p{margin:3px 0 0;font-size:14px;line-height:1.55}
+#npg2 .z-lead3 p{margin:0 0 12px}
+#npg2 .z-lead3 b{color:#fff}
+#npg2 .z-ic{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#npg2 .z-fc{width:52px!important;height:52px;border-radius:50%!important;object-fit:cover;border:2px solid var(--c,#fff6)!important;display:inline-block;flex:none}
+#npg2 .z-h3n{font-size:20px;margin:34px 0 12px}
+#npg2 .z-tree{margin:18px 0 0}
+#npg2 .z-root{width:max-content;margin:0 auto;text-align:center;background:#231d4d;border:1px solid #c9b8ff99;border-radius:20px;padding:12px 34px 14px;color:#c9b8ff}
+#npg2 .z-root b{display:block;font-size:24px;color:#fff;line-height:1.3}
+#npg2 .z-root span{font-size:14px}
+#npg2 .z-br{display:block;width:100%;height:46px}
+#npg2 .z-br path{fill:none;stroke:#c9b8ff99;stroke-width:2;vector-effect:non-scaling-stroke}
+#npg2 .z-wk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#npg2 .z-wk a{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:center;text-decoration:none;color:var(--ink);padding-bottom:13px;display:block}
+#npg2 .z-wk .z-nx{border-style:dashed;border-color:#6fe3b0aa}
+#npg2 .z-th{position:relative;display:block}
+#npg2 .z-th img{width:100%;aspect-ratio:16/11;object-fit:cover;border:0;border-radius:0;display:block}
+#npg2 .z-th em{position:absolute;right:8px;top:8px;background:#05050cd0;color:#6fe3b0;font-style:normal;font-size:12px;border-radius:99px;padding:2px 9px}
+#npg2 .z-nx .z-th img{filter:grayscale(.7) opacity(.7)}
+#npg2 .z-wk b{display:block;font-size:16px;margin:10px 6px 8px}
+#npg2 .z-wk .z-fs{display:flex;justify-content:center;gap:6px}
+#npg2 .z-wk small{display:block;margin-top:5px;font-size:14px;color:var(--soft)}
+#npg2 .z-fl{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+#npg2 .z-fl.z-five5{grid-template-columns:repeat(5,minmax(0,1fr))}
+#npg2 .z-fl li{position:relative;background:#1b1b45;border:1px solid var(--line);border-radius:16px;padding:16px 10px 14px;text-align:center;color:#a9c9ff}
+#npg2 .z-fl li+li::before{content:"→";position:absolute;left:-19px;top:50%;transform:translateY(-50%);color:var(--dim)}
+#npg2 .z-fl b{display:block;font-size:16px;color:var(--ink);margin-top:6px}
+#npg2 .z-fl span{display:block;font-size:14px;line-height:1.5;color:var(--soft)}
+#npg2 .z-fl.z-five5 li:last-child{color:#ff8fb8;border-color:#ff8fb888}
+#npg2 .z-lanes{display:grid;gap:10px}
+#npg2 .z-ln{display:grid;grid-template-columns:118px repeat(3,minmax(0,1fr));gap:10px;align-items:stretch}
+#npg2 .z-ln h4{margin:0;align-self:center;font-size:15px;line-height:1.45}
+#npg2 .z-ln>div{border-radius:14px;padding:12px 13px;font-size:14px}
+#npg2 .z-ln .z-ic{width:32px;height:32px;display:block;margin:4px 0}
+#npg2 .z-ln time{font:600 13.5px ui-monospace,Menlo,monospace}
+#npg2 .z-ln b{display:block;font-size:15px;line-height:1.45}
+#npg2 .z-ln span{color:var(--soft)}
+#npg2 .z-st1>div{background:#0b1b16;border:1px solid #4fd8a066;color:#6fe3b0}
+#npg2 .z-st1 h4{color:#6fe3b0}
+#npg2 .z-st1 b{color:var(--ink)}
+#npg2 .z-st2>div{background:#1a2140;border:1px solid #a9c9ff66;color:#a9c9ff}
+#npg2 .z-st2 h4{color:#a9c9ff}
+#npg2 .z-st2 b{color:var(--ink)}
+#npg2 .z-ln .z-em{background:none;border:1px dashed var(--line)}
+#npg2 .z-ch{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 7px}
+#npg2 .z-ch em,#npg2 .z-chx{font-style:normal;font-size:13px;line-height:1.4;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--soft)}
+#npg2 .z-ch em.z-on{background:color-mix(in srgb,var(--c) 28%,transparent);border-color:var(--c);color:#fff}
+#npg2 .z-chx{background:#a9c9ff40;border-color:#a9c9ff;color:#fff}
+#npg2 .z-lk2{font-size:14.5px;color:var(--soft)}
+#npg2 .z-n2fk{display:grid;gap:10px;margin:4px 0}
+#npg2 .z-n2fk>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#1b1b45;border:1px solid var(--line);border-radius:16px;padding:12px 15px}
+#npg2 .z-n2fk .z-fc{width:42px!important;height:42px}
+#npg2 .z-n2fk>div>.z-fc+.z-fc{margin-left:-16px}
+#npg2 .z-n2fk i{font-style:normal;color:var(--dim)}
+#npg2 .z-n2fk .z-ic{width:32px;height:32px;color:#a9c9ff}
+#npg2 .z-n2fk b{font-size:15px}
+#npg2 .z-n2fk .z-hm{border-color:#6fe3b088}
+#npg2 .z-n2fk .z-hm .z-ic{color:#6fe3b0}
+#npg2 .z-hello{margin:0!important}
+#npg2 .z-hello>div{text-align:center}
+#npg2 .z-hello svg{margin:8px auto 6px!important}
+#npg2 .z-hello .z-fc{width:58px!important;height:58px}
+#npg2 .z-hello b{font-size:15px}
+#npg2 .z-tml{list-style:none;margin:8px 0 14px;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+#npg2 .z-tml::before{content:"";position:absolute;left:7%;right:7%;top:31px;height:2px;background:linear-gradient(90deg,#fff3,#a9c9ff,#ff8fb8)}
+#npg2 .z-tml li{position:relative;text-align:center;font-size:14px;line-height:1.5}
+#npg2 .z-tml .z-fc{width:62px!important;height:62px;background:#0a0a17}
+#npg2 .z-tml .z-ic{width:62px;height:62px;padding:12px;background:#3a1836;border:2px solid #ff8fb8;border-radius:50%;color:#ffb3cf}
+#npg2 .z-tml time{display:block;font-size:13px;color:var(--dim);margin-top:5px}
+#npg2 .z-tml b{display:block;font-size:15.5px;color:var(--c,var(--ink))}
+#npg2 .z-tml span{color:var(--soft)}
+#npg2 .z-cast{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}
+#npg2 .z-cast>div{display:flex;align-items:center;gap:12px;background:#ffffff0b;border-radius:14px;padding:9px 13px}
+#npg2 .z-cast .z-fc{width:50px!important;height:50px}
+#npg2 .z-cast .z-ic{width:50px;height:50px;padding:10px;border-radius:50%;background:#a9c9ff1f;color:#a9c9ff}
+#npg2 .z-cast p{margin:0;font-size:14.5px;line-height:1.45;color:var(--soft)}
+#npg2 .z-cast b{display:block;font-size:16px;color:var(--ink)}
+#npg2 .z-cut{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+#npg2 .z-cut li{grid-column:span 2;position:relative;background:#1b1b45;border:1px solid var(--line);border-radius:14px;padding:15px 14px 14px;color:#a9c9ff}
+#npg2 .z-cut li:nth-child(7){grid-column:1/-1}
+#npg2 .z-cut i{position:absolute;right:13px;top:9px;font:italic 600 22px "Cormorant Garamond",serif;color:var(--dim)}
+#npg2 .z-cut .z-ic{width:40px;height:40px;display:block}
+#npg2 .z-cut b{display:block;color:var(--ink);font-size:16px;margin:7px 0 3px}
+#npg2 .z-cut span{display:block;font-size:14px;line-height:1.55;color:var(--soft)}
+#npg2 .z-say{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 8px}
+#npg2 .z-sayh{grid-column:1/-1;margin:0;font-weight:700}
+#npg2 .z-say>div{display:flex;gap:11px;align-items:flex-start;background:#ffffff0b;border-radius:14px;padding:12px 13px}
+#npg2 .z-say .z-fc,#npg2 .z-say .z-ic{width:42px!important;height:42px;flex:none}
+#npg2 .z-say .z-ic{padding:8px;border-radius:50%;background:#a9c9ff1f;color:#a9c9ff}
+#npg2 .z-say div p{margin:0;font-size:14px;line-height:1.5;color:var(--soft)}
+#npg2 .z-say b{display:block;color:var(--ink);font-size:15.5px}
+#npg2 .z-cg{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:center;margin:0 0 18px}
+#npg2 .z-cg figure{margin:0}
+#npg2 .z-cg img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block;border:1px solid #ff5a6a66}
+#npg2 .z-cg figcaption{font-size:13px;color:var(--dim);margin-top:7px}
+#npg2 .z-ctl{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
+#npg2 .z-ctl::before{content:"";position:absolute;left:5px;top:10px;bottom:24px;width:2px;background:linear-gradient(#ff5a6a,#fff3,#ff5a6a)}
+#npg2 .z-ctl li{position:relative;padding:0 0 15px}
+#npg2 .z-ctl li:last-child{padding:0}
+#npg2 .z-ctl li::before{content:"";position:absolute;left:-22px;top:6px;width:12px;height:12px;border-radius:50%;background:#55557f}
+#npg2 .z-ctl .z-hot::before{background:#ff5a6a;box-shadow:0 0 12px #ff5a6a}
+#npg2 .z-ctl time{font-size:13.5px;color:var(--dim);margin-right:9px}
+#npg2 .z-ctl b{font-size:16.5px}
+#npg2 .z-ctl span{display:block;font-size:14.5px;line-height:1.5;color:var(--soft)}
+#npg2 .z-why{font-size:17px;line-height:1.75;margin:0 0 16px;max-width:44em}
+#npg2 .z-fl.z-five5 li{padding:18px 13px 16px}
+#npg2 .z-fl.z-five5 span{margin-top:5px;font-size:14.5px;line-height:1.55}
+#npg2 .z-n2t{margin:24px 0 6px;font-size:19px}
+#npg2 .z-n2p{margin:0 0 14px;line-height:1.7}
+#npg2 .z-mv3{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#npg2 .z-mv3 li{position:relative;background:#1b1b45;border:1px solid var(--line);border-radius:16px}
+#npg2 .z-mv3 li+li::before{content:"→";position:absolute;left:-20px;top:50%;color:var(--dim)}
+#npg2 .z-mv3 img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:15px 15px 0 0}
+#npg2 .z-mv3 li>div{padding:12px 15px 15px}
+#npg2 .z-mv3 time{font-size:13px;color:var(--dim)}
+#npg2 .z-mv3 h4{margin:1px 0 7px;font-size:17px}
+#npg2 .z-mv3 em{font-style:normal;font-weight:700;font-size:13.5px;color:#ff9aa5;background:#ff5a6a22;border-radius:999px;padding:3px 11px}
+#npg2 .z-mv3 p{margin:9px 0 0;font-size:14.5px;line-height:1.55;color:var(--soft)}
+#npg2 .z-scn{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:14px}
+#npg2 .z-scn>li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#16163a;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+#npg2 .z-scn>li.z-hl{display:block;padding:18px 22px 20px 62px}
+#npg2 .z-scn i{position:absolute;left:12px;top:12px;width:34px;height:34px;border-radius:50%;background:#0b0b22d9;border:1px solid #ffffff40;font:italic 600 20px/32px "Cormorant Garamond",serif;text-align:center;color:#fff;z-index:1}
+#npg2 .z-scn>li>img{width:100%;height:100%;min-height:230px;aspect-ratio:16/9;object-fit:cover;display:block}
+#npg2 .z-scn>li>div:not(.z-hello){padding:18px 22px;align-self:center}
+#npg2 .z-scn h3{margin:0 0 12px;font-size:19px}
+#npg2 .z-scn dl{margin:0;display:grid;gap:10px}
+#npg2 .z-scn dl>div{border-left:3px solid #a48cff;padding-left:13px}
+#npg2 .z-scn dl>div+div{border-color:#ff8fb8}
+#npg2 .z-scn dt{font-size:12.5px;font-weight:700;color:#c3b3ff}
+#npg2 .z-scn dl>div+div dt{color:#ffabc8}
+#npg2 .z-scn dd{margin:1px 0 0;font-size:15.5px;line-height:1.6}
+#npg2 .z-scn .z-hl dl{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:16px}
+#npg2 .z-scn dl>.z-gs{border-color:#e9c46a}
+#npg2 .z-scn dl>.z-gs dt{color:#f0cf7f}
+#npg2 .z-scn dl>.z-gs dd{color:#f3e6c4}
+#npg2 .z-scn>li>img,#npg2 .z-scn>li>.z-mon{align-self:start;height:auto;min-height:0;aspect-ratio:16/9;margin:18px 0 18px 18px;width:calc(100% - 18px);border-radius:12px;display:block}
+#npg2 .z-scn i{left:28px;top:28px}
+#npg2 .z-scn>li.z-hl i{left:16px;top:14px}
+#npg2 .z-scn .z-hl dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+#npg2 .z-scn>li{scroll-margin-top:70px}
+#npg2 .z-rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 8px}
+#npg2 .z-rec a{display:block;background:#10271f;border:1px solid #4fbf9a66;border-radius:16px;padding:14px 16px 15px;text-decoration:none;color:var(--ink)}
+#npg2 .z-rec time{font-size:13.5px;color:#7fe0c0}
+#npg2 .z-rec b{display:block;font-size:17px;margin:2px 0 5px}
+#npg2 .z-rec p{margin:0 0 9px;font-size:14.5px;line-height:1.6;color:var(--soft)}
+#npg2 .z-rec span{font-size:13px;color:#7fe0c0}
+#npg2 .z-rec span::after{content:" ↓"}
+#npg2 .z-tms{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+#npg2 .z-tms a{font-size:13.5px;line-height:1.3;text-decoration:none;color:var(--soft);background:#ffffff0f;border:1px solid #ffffff24;border-radius:999px;padding:6px 12px}
+#npg2 .z-tms a:hover{border-color:#ff8fb8}
+#npg2 .z-tms b{color:#ffabc8;font-variant-numeric:tabular-nums;margin-right:3px}
+#npg2 .z-nth2 p{margin:0 0 9px}
+#npg2 .z-nth2 p:last-child{margin:0}
+@media(max-width:640px){#npg2 .z-wall{gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#npg2 .z-wall a,#npg2 .z-wall a:nth-child(-n+2){grid-column:span 1}
+#npg2 .z-wall{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+#npg2 .z-wall a,#npg2 .z-wall a:nth-child(-n+2){grid-column:span 2!important}
+#npg2 .z-wall a:nth-child(n+4){grid-column:span 3!important;aspect-ratio:1!important}
+#npg2 .z-art.z-four{grid-template-columns:repeat(2,minmax(0,1fr))}
+#npg2 .z-wt>header{padding:16px 16px 12px}
+#npg2 .z-wt .z-in{padding:14px 16px 18px}
+#npg2 .z-cast{gap:7px}
+#npg2 .z-cast>div{padding:9px 9px;gap:9px}
+#npg2 .z-cast .z-fc,#npg2 .z-cast .z-ic{width:40px!important;height:40px}
+#npg2 .z-cast .z-ic{padding:8px}
+#npg2 .z-cast p{font-size:13px}
+#npg2 .z-cast b{font-size:14.5px}
+#npg2 .z-cut{grid-template-columns:minmax(0,1fr);gap:7px}
+#npg2 .z-cut li,#npg2 .z-cut li:nth-child(7){grid-column:auto;display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 13px;padding:11px 34px 11px 13px;align-items:center}
+#npg2 .z-cut .z-ic{width:34px;height:34px;grid-row:1/3}
+#npg2 .z-cut b{margin:0;font-size:15px}
+#npg2 .z-say{grid-template-columns:minmax(0,1fr)}
+#npg2 .z-cg{grid-template-columns:minmax(0,1fr);gap:16px}
+#npg2 .z-cg figure{max-width:230px;margin:0 auto}
+#npg2 .z-why{font-size:16px}
+#npg2 .z-fl.z-five5 span{margin-top:2px;font-size:14px}
+#npg2 .z-mv3{grid-template-columns:minmax(0,1fr);gap:22px}
+#npg2 .z-mv3 li{display:grid;grid-template-columns:116px minmax(0,1fr)}
+#npg2 .z-mv3 li:first-child img{object-position:88% 50%}
+#npg2 .z-mv3 img{height:100%;aspect-ratio:auto;border-radius:15px 0 0 15px}
+#npg2 .z-mv3 li+li::before{content:'↓';left:50%;top:-24px}
+#npg2 .z-scn>li{grid-template-columns:minmax(0,1fr)}
+#npg2 .z-scn>li>img{min-height:0;height:auto}
+#npg2 .z-scn>li>div:not(.z-hello){padding:14px 16px 17px}
+#npg2 .z-scn>li.z-hl{padding:15px 12px 14px}
+#npg2 .z-scn .z-hl h3{margin-left:46px;line-height:28px}
+#npg2 .z-scn .z-hl dl{grid-template-columns:minmax(0,1fr)}
+#npg2 .z-rec{grid-template-columns:minmax(0,1fr);gap:8px}
+#npg2 .z-scn>li>img,#npg2 .z-scn>li>.z-mon{margin:0;width:100%;border-radius:0}
+#npg2 .z-scn i{left:12px;top:12px}
+#npg2 .z-scn>li.z-hl i{left:12px;top:12px}
+#npg2 .z-scn .z-hl dl{grid-template-columns:minmax(0,1fr)}
+#npg2 .z-br{display:none}
+#npg2 .z-root{margin-bottom:14px}
+#npg2 .z-wk{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#npg2 .z-fl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#npg2 .z-fl li+li::before{display:none}
+#npg2 .z-fl:not(.z-five5) li{padding:12px 8px}
+#npg2 .z-fl.z-five5{grid-template-columns:minmax(0,1fr);gap:20px}
+#npg2 .z-fl.z-five5 li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;gap:0 14px;padding:10px 16px;align-items:center}
+#npg2 .z-fl.z-five5 .z-ic{width:38px;height:38px;grid-row:1/3}
+#npg2 .z-fl.z-five5 b{margin:0}
+#npg2 .z-fl.z-five5 li+li::before{display:block;content:"↓";left:50%;top:-10px}
+#npg2 .z-ln{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#npg2 .z-ln h4{grid-column:1/-1}
+#npg2 .z-ln>div{padding:9px 8px;font-size:12.5px}
+#npg2 .z-ln b{font-size:13.5px}
+#npg2 .z-ln time{font-size:11.5px}
+#npg2 .z-tml{grid-template-columns:minmax(0,1fr);gap:14px}
+#npg2 .z-tml::before{left:26px;right:auto;top:20px;bottom:20px;width:2px;height:auto;background:linear-gradient(#fff3,#a9c9ff,#ff8fb8)}
+#npg2 .z-tml li{display:grid;grid-template-columns:54px 84px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left}
+#npg2 .z-tml .z-fc,#npg2 .z-tml .z-ic{width:54px!important;height:54px}
+#npg2 .z-tml time{margin:0}
+#npg2 .z-n2fk b{font-size:14px}
+#npg2 .z-n2fk .z-ic{width:26px;height:26px}
+#npg2 .z-n2duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+#npg2 .z-n2duo>i{display:none}
+#npg2 .z-n2duo img{aspect-ratio:4/5}
+#npg2 .z-n2duo figcaption{font-size:13.5px}
+#npg2 .z-hello{gap:5px}
+#npg2 .z-hello>div{padding:9px 3px;border-radius:12px}
+#npg2 .z-hello .z-fc{width:44px!important;height:44px}
+#npg2 .z-hello svg{width:30px;height:30px}
+#npg2 .z-hello b{font-size:11.5px;line-height:1.35;display:block}
+#npg2 .z-wall span{padding:14px 8px 7px!important;font-size:12px!important;line-height:1.35}
+#npg2 .z-wall b{font-size:14px!important}}
+#npg2 .z-stp{display:inline-flex;align-items:center;gap:8px}
+#npg2 .z-wall span{padding-top:44px!important;background:linear-gradient(transparent,#05050cb0 45%,#05050cf2)!important;text-shadow:0 1px 4px #000}
+#npg2 .z-wall b{color:color-mix(in srgb,var(--c) 45%,#fff)!important}
+@media(max-width:700px){#npg2 .z-ln time,#npg2 .z-hello b{font-size:12px!important}
+#npg2 .z-tms a{padding:9px 13px}
+#npg2 .z-tml a{padding:9px 0 9px 12px}
+#npg2 .z-go a{padding:10px 14px}
+#npg2 .z-n2duo figcaption a{display:inline-block;padding:6px 0}
+#npg2 .z-n2fk>div{flex-wrap:nowrap;justify-content:space-between;gap:4px;padding:12px}
+#npg2 .z-n2fk .z-fc{width:36px!important;height:36px;flex:none}
+#npg2 .z-stp{flex-direction:column;gap:3px;text-align:center}
+#npg2 .z-n2fk .z-stp b{font-size:12.5px;line-height:1.35}}
+@media(max-width:374px){#npg2 .z-cast{grid-template-columns:minmax(0,1fr)}
+#npg2 .z-ln b{font-size:12.5px;overflow-wrap:anywhere}
+#npg2 .z-ln{gap:4px}
+#npg2 .z-ln>div{padding:9px 6px}
+#npg2 .z-hello{gap:3px}
+#npg2 .z-wall span{padding-top:24px!important}
+#npg2 .z-wall a,#npg2 .z-wall a:nth-child(-n+2){aspect-ratio:3/4.8}
+#npg2 .z-n2fk .z-fc{width:28px!important;height:28px}
+#npg2 .z-n2fk>div>.z-fc+.z-fc{margin-left:-13px}
+#npg2 .z-n2fk .z-stp b{font-size:12px}}
+#npg2 .nsec>.w>h2 .z-fic{font-size:13px;letter-spacing:0;line-height:1.6}#npg2 .nsrc .z-src{margin-top:10px}#npg2 .nsrc ul.z-src{padding-left:18px}
+@media(max-width:640px){#npg2{font-size:16px}}
+/* 노트 02 끝 */
 
 </style>
 </head>
@@ -1267,7 +1579,7 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
   <div class="ncards">
    <a class="ncard" href="#note-0"><div class="nth" id="nth0"></div><span class="nno">NOTE 00</span><b>왜 버추얼이었을까</b><p>방송국 CG실에서 시작된 이야기. 그 무렵 세상, 블래스트가 건 판, 그리고 그 뒤.</p><small>2026.12.22 · 읽기 →</small></a>
    <a class="ncard" href="#note-1"><div class="nth"><img src="img/nakdi-fullbody.jpg" alt="" loading="lazy" style="object-position:50% 30%"></div><span class="nno">NOTE 01</span><b>컨셉이 먼저였을까, 사람이 먼저였을까</b><p>2022년 초기 그림과 인터뷰로 따라간 다섯 명의 시작. 그리고 왜 첫 번째가 예준이었을까.</p><small>2026.12.22 · 읽기 →</small></a>
-   <div class="ncard soon"><div class="nth"><img src="img/c-asterum.jpg" alt="" loading="lazy"></div><span class="nno">NOTE 02 · 준비 중</span><b>왜 하필 다른 별에서 온 다섯 명이었을까</b><p>원작 웹툰, 카엘룸과 아스테룸, 그리고 데뷔 싱글 ASTERUM.</p></div>
+   <a class="ncard" href="#note-2"><div class="nth n4"><img src="img/n02/art-today1.jpg" alt="" loading="lazy"><img src="img/n02/art-moon.jpg" alt="" loading="lazy"><img src="img/n02/art-chroma.jpg" alt="" loading="lazy"><img src="img/n02/art-muhyeop.jpg" alt="" loading="lazy"></div><span class="nno">NOTE 02</span><b>다섯 명은 어느 웹툰에서 왔을까</b><p>가상의 작가 3v3r와 웹툰 네 편, 멤버마다 다른 방. 그리고 「기다릴게」 장면에 담긴 세계관.</p><small>2026.12.23 · 읽기 →</small></a>
    <div class="ncard soon"><div class="nth nq"><img src="img/c-shape.jpg" alt="" loading="lazy"><span>?</span></div><span class="nno">NOTE 03 · 준비 중</span><b>세계가 넓어진 첫 미니앨범</b><p>ASTERUM : The Shape of Things to Come, 그리고 WAY 4 LUV.</p></div>
   </div>
  </div></section>
@@ -1605,11 +1917,132 @@ main section,.ch{scroll-margin-top:calc(var(--bh,56px) + 58px)}
  </div>
  <div class="pi me"><b>운영자 생각</b>초기 팬으로 봤던 자료를 <strong>이렇게 분석에 쓰게 될 줄은 몰랐어요.</strong>
   <ul class="mt"><li>플레이브도 좋지만, 플레이브를 기획한 블래스트와 그걸 해낸 이성구 대표님도 멋있다고 생각해요.</li><li>앞으로도 플레이브의 컨셉과 기획 방향을 더 깊이 분석해 보고 싶어요.</li></ul></div>
- <nav class="npn" aria-label="다른 노트"><a href="#note-0">← 노트 00</a><a href="#note">노트 목록</a><span>다음 노트 · 왜 하필 다른 별에서 온 다섯 명이었을까 <em>준비 중</em></span></nav>
+ <nav class="npn" aria-label="다른 노트"><a href="#note-0">← 노트 00</a><a href="#note">노트 목록</a><a href="#note-2">다음 노트 · 다섯 명은 어느 웹툰에서 왔을까 →</a></nav>
 </div></section>
 
 <section class="nsec"><div class="w"><details class="nsrc"><summary>이 노트의 자료 출처</summary><ul><li><a href="https://chocolatemix.wordpress.com/2025/01/11/plave-feature-in-cgworld-magazine-english-translation/">CGWORLD vol.317 블래스트 인터뷰 (영어 번역)</a></li><li><a href="https://www.khan.co.kr/article/202308311805001">경향신문, 웹툰+K팝… 버추얼 K팝 아이돌 '플레이브' 탄생기 (2023.08.31)</a></li><li><a href="https://www.sportsseoul.com/news/read/1494826">스포츠서울, 플레이브 데뷔 비하인드 '라디오쇼' (2025.02.13)</a></li><li><a href="https://www.aaf.kr/%EB%A9%A4%EB%B2%84%EC%86%8C%EA%B0%9C/view/3921386">NAKDI 경력 (AAF 멤버 소개)</a> · <a href="https://nakdi.notion.site/PLAVE-5f86b44b163a44ac8ed8130cbb9f3997">NAKDI 포트폴리오 · PLAVE</a></li></ul><p class="src">초기 일러스트의 저작권은 VLAST에 있어요. 문제가 되면 바로 내릴게요.</p></details></div></section>
 </div>
+<div id="npg2" hidden>
+<section class="hero2" style="padding-top:90px">
+  <div class="w">
+    <a class="nback" href="#note">← 운영자 노트 목록</a>
+    <p class="eye">Operator's note · 02</p>
+    <h2 class="nh">다섯 명은<br><span>어느 웹툰에서 왔을까</span></h2>
+    <p class="lede">작가 한 명, 웹툰 네 편, 다섯 개의 방. 전부 「기다릴게」 뮤직비디오로 이어져요.</p>
+    <div class="z-wall"><a href="#note-2" data-go="n2-m-yejun" style="--c:var(--y)"><img loading="lazy" src="img/n02/fit-yejun.jpg" width="408" height="510" alt="예준의 방, 하늘이 보이는 방. 데뷔 무렵 의상"><span><b>예준</b>하늘이 보이는 방</span></a><a href="#note-2" data-go="n2-m-noah" style="--c:var(--n)"><img loading="lazy" src="img/n02/fit-noah.jpg" width="428" height="535" alt="노아의 방, 등불이 매달린 성. 데뷔 무렵 의상"><span><b>노아</b>등불이 매달린 성</span></a><a href="#note-2" data-go="n2-m-bamby" style="--c:var(--b)"><img loading="lazy" src="img/n02/fit-bamby.jpg" width="530" height="662" alt="밤비의 방, 밤의 놀이공원. 데뷔 무렵 의상"><span><b>밤비</b>밤의 놀이공원</span></a><a href="#note-2" data-go="n2-m-eunho" style="--c:var(--e)"><img loading="lazy" src="img/n02/fit-eunho.jpg" width="500" height="625" alt="은호의 방, 야경이 보이는 작업실. 데뷔 무렵 의상"><span><b>은호</b>야경이 보이는 작업실</span></a><a href="#note-2" data-go="n2-m-hamin" style="--c:var(--h)"><img loading="lazy" src="img/n02/fit-hamin.jpg" width="458" height="572" alt="하민의 방, 초록 불빛의 컴퓨터 방. 데뷔 무렵 의상"><span><b>하민</b>초록 불빛의 컴퓨터 방</span></a></div>
+    <p class="opnote"><span class="sp" aria-hidden="true">✦</span>공식 영상과 팬들이 정리한 자료로 확인한 내용에 운영자의 추측과 생각을 섞어서 썼어요. 블래스트나 플레이브의 공식 입장이 아니에요.</p>
+    <div class="nleg"><span class="g">노란 메모 = 운영자 추측</span><span class="m">초록 메모 = 운영자 생각</span></div>
+    <div class="n2go"><p class="z-intro">이미 정리해 둔 이야기는 그 페이지에서 확인해 주세요.</p>
+ <div class="z-go"><a href="#world"><span>카엘룸, 아스테룸, 큐브가 뭐예요?</span> 세계관 ›</a><a href="#note-1"><span>얼굴은 누가 그렸어요?</span> 노트 01 ›</a><a href="#note-0"><span>왜 버추얼이에요?</span> 노트 00 ›</a></div></div>
+  </div>
+ </section>
+<section class="nsec" id="n2-author"><div class="w">
+ <h2>다섯 명을 그린 작가, 3v3r <span class="z-fic">가상 인물</span></h2>
+ <div class="z-lead3"><p><b>플레이브의 컨셉은 3v3r라는 가상의 웹툰 작가에서 시작해요.</b> 다섯 명은 서로 다른 작품에서 왔지만, 모두 한 작가가 만들었어요.</p></div>
+ <div class="z-tree"><div class="z-root"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 52l4-14L42 12l10 10-26 26Z"/><path d="M36 18l10 10M12 52l14-4"/></svg><b>3v3r</b><span>가상의 웹툰 작가</span></div><svg class="z-br" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M500 0V26M125 60V26H875V60M375 26V60M625 26V60"/></svg><div class="z-wk"><a href="#note-2" data-go="n2-m-yejun"><span class="z-th"><img loading="lazy" src="img/n02/art-today1.jpg" width="640" height="760" alt=""></span><b>오늘, 진료합니다</b><span class="z-fs"><img loading="lazy" class="z-fc" src="img/n02/face-yejun.jpg" width="200" height="200" alt="예준" style="--c:var(--y)"></span><small>예준</small></a><a href="#note-2" data-go="n2-m-noah"><span class="z-th"><img loading="lazy" src="img/n02/art-moon.jpg" width="1600" height="840" alt=""></span><b>달의 심장</b><span class="z-fs"><img loading="lazy" class="z-fc" src="img/n02/face-noah.jpg" width="200" height="200" alt="노아" style="--c:var(--n)"></span><small>노아</small></a><a href="#note-2" data-go="n2-m-bamby"><span class="z-th"><img loading="lazy" src="img/n02/art-chroma.jpg" width="1600" height="840" alt=""></span><b>크로마 드리프트</b><span class="z-fs"><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"></span><small>밤비, 은호</small></a><a href="#note-2" data-go="n2-m-hamin" class="z-nx"><span class="z-th"><img loading="lazy" src="img/n02/art-muhyeop.jpg" width="1600" height="840" alt=""><em>연재 안 됨</em></span><b>제목 없는 무협</b><span class="z-fs"><img loading="lazy" class="z-fc" src="img/n02/face-hamin.jpg" width="200" height="200" alt="하민" style="--c:var(--h)"></span><small>하민</small></a></div></div>
+ <h3 class="z-h3n">왜 아이돌이 됐을까</h3>
+ <p class="z-why">웹툰 캐릭터는 <b>사람들의 사랑을 받아야 살 수 있어요.</b> 그런데 연재가 끊기면서 다섯 명은 잊힐 위기에 놓여요. 그래서 음악으로 새로운 팬을 만나기로 해요.</p>
+ <ol class="z-fl z-five5"><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10h36v44H14Z"/><path d="M26 24v16M38 24v16"/></svg><b>연재가 끊겨요</b><span>3v3r의 웹툰이 모두 중간에 멈춰요. 하민의 웹툰은 시작도 못 했어요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a10 10 0 1 1 0 20M14 54c0-12 8-18 18-18"/><path d="M40 38h.1M48 44h.1M42 50h.1M52 54h.1M34 46h.1M50 34h.1M54 24h.1" stroke-width="5"/></svg><b>잊히기 시작해요</b><span>읽는 사람이 없으면 캐릭터는 큐브로 돌아가요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 14h40v28H12ZM6 52h52"/><path d="M27 22l-6 6 6 6M37 22l6 6-6 6"/></svg><b>3v3r가 알게 돼요</b><span>3v3r가 하민과 이야기하다 이 사실을 알아요. 그리고 개발자로서 살릴 방법을 찾아요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="24" y="8" width="16" height="28" rx="8"/><path d="M16 28c0 20 32 20 32 0M32 43v11M22 54h20"/></svg><b>아스테룸에 모여요</b><span>사라지기 전에 다섯 명이 아스테룸으로 옮겨 와 함께 노래해요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54S8 40 8 24c0-14 18-18 24-5 6-13 24-9 24 5 0 16-24 30-24 30Z"/></svg><b>플리를 만나요</b><span>노래를 듣고 사랑해 주는 팬이 있으면 사라지지 않아요.</span></li></ol>
+ <h3 class="z-h3n">이야기와 현실의 날짜가 겹쳐요</h3>
+ <p class="z-why">3v3r가 주인공들을 살릴 방법을 찾던 때, 현실에서는 <b>플레이브가 만들어지고 있었어요.</b></p>
+ <div class="z-lanes"><div class="z-ln z-st1"><h4>이야기 속 3v3r의 기록</h4><div><time>2022.01.14</time><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12h36v24H24l-8 8v-8H8Z"/><path d="M50 24h6v22h-5v7l-7-7H32"/></svg><b>하민과 대화</b><span>카엘룸이 있다는 걸 알게 돼요</span></div><div><time>2022.02.24</time><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h28M18 56h28M20 8c0 14 24 18 24 34v14H20V42C20 26 44 22 44 8"/></svg><b>"살 날도 얼마 남지 않은 것 같다"</b><span>주인공들이 사라지는 중</span></div><div><time>2022.04.25</time><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="16" ry="24"/><ellipse cx="32" cy="32" rx="8" ry="14"/><path d="M4 32h10M50 32h10"/></svg><b>보낼 방법 찾기</b><span>아스테룸으로 옮기려 해요</span></div></div><div class="z-ln z-st2"><h4>현실의 플레이브</h4><div class="z-em"></div><div><time>2022.02</time><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 32 32 10l24 22M16 26v28h32V26"/></svg><b>제작사 블래스트 독립</b></div><div><time>2022.04</time><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 52l4-14L42 12l10 10-26 26Z"/><path d="M36 18l10 10M12 52l14-4"/></svg><b>일러스트레이터 NAKDI가 그리기 시작</b><a href="#note-1">노트 01</a></div></div></div>
+ <p class="z-src">3v3r의 기록은 2024년 멤버 생일키트의 QR 코드로 공개됐어요. 현실 날짜와 일부러 맞춘 건지는 확인하지 못했어요.</p>
+ <div class="z-pi z-me z-nth2"><b>운영자 생각</b><p><strong>웹툰 작가라는 컨셉이 정말 재미있었어요.</strong> 멤버들을 웹툰 캐릭터로 설정한 것과 잘 맞아떨어진다고 생각해요.</p><p>미완성으로 남은 작품들은, 일을 잔뜩 벌여 놓고 수습하지 못하는 우리 모습과도 비슷해 보였어요. 자기 작품 속 캐릭터를 살리려고 웹툰 작가에서 개발자로 전향한 이야기도 무척 재미있고요.</p><p>떡밥을 열심히 뿌린 기획자분, 칭찬해 드리고 싶어요!</p></div>
+ <p class="z-next">그럼 이 작가가 그린 주인공들은 어떤 웹툰의 어떤 곳에 살고 있었을까요?</p>
+</div></section>
+
+<section class="nsec" id="n2-five"><div class="w">
+ <h2>웹툰 네 편, 다섯 명의 자리</h2>
+ <p class="z-intro">배경 그림은 공개된 설정을 참고해서 그렸어요. 사진 아래 <em class="z-chx">색칠된 말</em>은 라방과 뮤직비디오에 똑같이 나오는 것이에요.</p>
+ <article class="z-wt"><header><span>01</span><h3>오늘, 진료합니다</h3><p>예준 · 판타지 힐링 · 네컷 만화</p></header><div class="z-art z-four"><img src="img/n02/art-today1.jpg" width="640" height="760" alt="하늘 섬의 진료소와 고래를 네 컷으로 그린 그림" loading="lazy"><img src="img/n02/art-today2.jpg" width="640" height="760" alt="하늘 섬의 진료소와 고래를 네 컷으로 그린 그림" loading="lazy"><img src="img/n02/art-today3.jpg" width="640" height="760" alt="하늘 섬의 진료소와 고래를 네 컷으로 그린 그림" loading="lazy"><img src="img/n02/art-today4.jpg" width="640" height="760" alt="하늘 섬의 진료소와 고래를 네 컷으로 그린 그림" loading="lazy"></div><div class="z-in"><div class="z-cast"><div><img loading="lazy" class="z-fc" src="img/n02/face-yejun.jpg" width="200" height="200" alt="예준" style="--c:var(--y)"><p><b>예준</b>이 웹툰의 주인공</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18C24 12 16 11 8 13v36c8-2 16-1 24 5 8-6 16-7 24-5V13c-8-2-16-1-24 5Z"/><path d="M32 18v36"/></svg><p><b>네컷 만화</b>판타지 세계의 일상을 네 컷에</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54S8 40 8 24c0-14 18-18 24-5 6-13 24-9 24 5 0 16-24 30-24 30Z"/></svg><p><b>힐링물</b>3v3r의 첫 작품</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10h36v44H14Z"/><path d="M26 24v16M38 24v16"/></svg><p><b>연재 중단</b>끝까지 그려지지 못했어요</p></div></div><p class="z-src">찾을 수 있는 건 여기까지예요. 회차나 줄거리는 찾지 못해서, 그림은 제목과 예준의 방을 참고했어요.</p><div class="z-n2duo" id="n2-m-yejun" style="--c:var(--y)"><h4>예준</h4><figure><img src="img/n02/fit-yejun.jpg" width="408" height="510" alt="예준의 라이브 화면, 하늘이 보이는 방" loading="lazy"><figcaption><b>초기 라방 · 하늘이 보이는 방</b><span class="z-ch"><em class="z-on">남색 조끼</em><em class="z-on">하늘색 넥타이</em><em class="z-on">고래</em><em>모니터</em><em>화분</em></span><a href="https://www.youtube.com/watch?v=I0-kcqDKieQ">2023.04.27 라이브</a></figcaption></figure><i aria-hidden="true">→</i><figure><img src="img/n02/mv-yejun.jpg" width="920" height="720" alt="기다릴게 뮤직비디오 속 예준" loading="lazy"><figcaption><b>「기다릴게」 뮤직비디오</b><span class="z-ch"><em class="z-on">남색 조끼</em><em class="z-on">하늘색 넥타이</em><em class="z-on">고래 모형</em><em>흰 가운</em><em>플라스크</em></span></figcaption></figure></div><div class="z-pi"><b>운영자 추측</b>뮤직비디오 속 <strong>흰 가운</strong>이 제목의 '진료'와 딱 맞아요.</div></div></article><article class="z-wt"><header><span>02</span><h3>달의 심장</h3><p>노아 · 판타지</p></header><div class="z-art"><img src="img/n02/art-moon.jpg" width="1600" height="840" alt="눈 덮인 겨울 성과 햇살 좋은 여름 나라 사이에 붉은 브로치가 있는 그림" loading="lazy"></div><div class="z-in"><div class="z-cast"><div><img loading="lazy" class="z-fc" src="img/n02/face-noah.jpg" width="200" height="200" alt="노아" style="--c:var(--n)"><p><b>노아</b>그림자를 다루는 마법사, 해와 달의 혼혈</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="18" r="9"/><path d="M20 22c-4-18 28-18 24 0M22 54l6-24h8l6 24Z"/></svg><p><b>제이드린</b>몰락한 성기사 가문의 여덟 살 아이</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 48 6 18l14 12L32 10l12 20 14-12-4 30Z"/></svg><p><b>아리안드라</b>브로치를 노리는 겨울 세계의 여왕</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="19" ry="23"/><path d="M38 18a15 15 0 1 0 0 28 18 18 0 0 1 0-28Z"/></svg><p><b>달의 심장</b>제이드린 어머니가 남긴 붉은 브로치</p></div></div><ol class="z-cut"><li><i>1</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 56V26h8v-8l6-10 6 10v8h8V14l6-8 6 8v42Z"/><path d="M26 56V44a6 6 0 0 1 12 0v12"/></svg><b>눈 속의 성</b><span>아버지의 유언대로 노아는 제이드린의 그림자가 되어 곁을 지켜요.</span></li><li><i>2</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 54c-8-10-8-20 0-28l-4-14 10 8h8l10-8-4 14c8 8 8 18 0 28Z"/><path d="M27 34h.1M37 34h.1" stroke-width="5"/></svg><b>그림자 인형극</b><span>저주받았다는 말을 듣는 힘으로, 노아는 아이를 웃게 해요.</span></li><li><i>3</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 10l28 30M52 10L24 40M14 46l10-10M50 46L40 36M10 54l8-8M54 54l-8-8"/></svg><b>한밤의 습격</b><span>여왕의 기사단이 성문을 부수고 들어와요.</span></li><li><i>4</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18C24 12 16 11 8 13v36c8-2 16-1 24 5 8-6 16-7 24-5V13c-8-2-16-1-24 5Z"/><path d="M32 18v36"/></svg><b>서고의 비밀 통로</b><span>둘이 숨지만 막다른 길에서 붙잡혀요. 여왕은 두 사람을 브로치의 힘을 여는 데 쓰려고 해요.</span></li><li><i>5</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="19" ry="23"/><path d="M38 18a15 15 0 1 0 0 28 18 18 0 0 1 0-28Z"/></svg><b>금빛 탈출</b><span>제이드린이 여왕의 단검에 크게 다쳐요. 노아가 브로치를 만지자 반달 모양이 튀어나오고, 빛이 두 사람을 감싸요.</span></li><li><i>6</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V8M14 10c12-6 22 6 36 0v24c-14 6-24-6-36 0"/></svg><b>여름 나라</b><span>노아는 기억을 잃고 의적단 '노블 비질란테'의 대장이 돼 있어요.</span></li><li><i>7</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="46" cy="16" r="7"/><path d="M8 34h48l-4-8H12ZM12 34v22M52 34v22M8 34c0 8 12 8 12 0 0 8 12 8 12 0 0 8 12 8 12 0 0 8 12 8 12 0M12 46h40"/></svg><b>시장에서</b><span>도움을 청하는 낯선 사람을 본 순간, 노아는 자기도 모르게 "제이드린"이라고 불러요.</span></li></ol><p class="z-src">웹툰 원본은 볼 수 없어서, 2026년 3월에 올라온 소설 형식의 글 '3v3r_달의 심장.txt'를 보고 정리했어요. 웹툰 내용을 바탕으로 각색했다고 적혀 있는 글이에요. 장면은 시간 순서로 다시 놓았어요.</p><div class="z-n2duo" id="n2-m-noah" style="--c:var(--n)"><h4>노아</h4><figure><img src="img/n02/fit-noah.jpg" width="428" height="535" alt="노아의 라이브 화면, 등불이 매달린 성" loading="lazy"><figcaption><b>초기 라방 · 등불이 매달린 성</b><span class="z-ch"><em class="z-on">리본 블라우스</em><em class="z-on">붉은 브로치</em><em class="z-on">등불</em><em>높은 기둥</em></span><a href="https://www.youtube.com/watch?v=PyySFakt-_I">2023.03.31 라이브</a></figcaption></figure><i aria-hidden="true">→</i><figure><img src="img/n02/mv-noah.jpg" width="920" height="600" alt="기다릴게 뮤직비디오 속 노아" loading="lazy"><figcaption><b>「기다릴게」 뮤직비디오</b><span class="z-ch"><em class="z-on">리본 블라우스</em><em class="z-on">붉은 브로치</em><em class="z-on">등불</em><em>서재</em><em>금장식 책</em></span></figcaption></figure></div><div class="z-pi"><b>운영자 추측</b>줄거리의 <strong>성과 서고</strong>가 라방과 뮤직비디오에 하나씩 나와요.</div></div></article><article class="z-wt"><header><span>03</span><h3>크로마 드리프트</h3><p>밤비, 은호 · 사이버펑크 수사물</p></header><div class="z-art"><img src="img/n02/art-chroma.jpg" width="1600" height="840" alt="네온 간판과 고층 빌딩이 가득한 2135년 마라카야와 크로마 병 그림" loading="lazy"></div><div class="z-in"><p>2135년 상업 도시 <b>마라카야</b>. 불법 포션 '크로마'가 퍼지는데 수사는 몇 년째 제자리예요.</p><div class="z-cast"><div><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><p><b>밤비</b>중앙수사국의 베테랑 형사, 총을 써요</p></div><div><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"><p><b>은호</b>새로 온 형사, 불을 쓰는 강화인간</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M36 6 14 36h16l-4 22 24-32H34Z"/></svg><p><b>테리</b>범죄 조직의 핵심으로 보이는 인물, 전기를 쓰는 강화인간</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M26 8h12M28 8v14L16 44c-3 7 1 12 8 12h16c7 0 11-5 8-12L36 22V8M20 40h24"/></svg><p><b>크로마</b>도시에 퍼진 불법 포션</p></div></div><ol class="z-cut"><li><i>1</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M24 8l14 5v12c0 10-7 16-14 19-7-3-14-9-14-19V13Z"/><path d="M44 20l10 4v10c0 9-6 15-14 19-3-1-6-3-8-5"/></svg><b>1화 · 뉴 파트너</b><span>연합경찰청에서 은발 형사가 와요. 밤비는 시끄러운 새 파트너가 마음에 안 들어요.</span></li><li><i>2</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M26 8h12M28 8v14L16 44c-3 7 1 12 8 12h16c7 0 11-5 8-12L36 22V8M20 40h24"/></svg><b>2화 · 환상의 팀워크</b><span>크로마를 판다는 제보를 받고 잠입해요. 손발이 안 맞아 작전이 꼬여요.</span></li><li><i>3</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10h36v44H14Z"/><path d="M26 24v16M38 24v16"/></svg><b>수사에서 빠진 은호</b><span>조사가 이어지던 중 밤비가 은호를 사건에서 떼어 놓아요.</span></li><li><i>4</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 16h18l6 6h24v32H8Z"/><circle cx="32" cy="37" r="7"/><path d="M37 42l7 7"/></svg><b>밤비의 자료</b><span>은호가 몰래 자료를 뒤지다 테리의 정체를 알게 돼요.</span></li><li><i>5</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="8" width="28" height="48" rx="12"/><path d="M18 22h28M18 46h28M26 34h12"/></svg><b>돌아온 기억</b><span>테리의 정체를 본 은호가 자기 과거를 떠올려요.</span></li><li><i>6</i><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12h48v32H8ZM22 54h20M32 44v10"/><path d="M25 21l14 14M39 21L25 35"/></svg><b>37화 무렵, 그리고 중단</b><span>「쿠렌카이 리포트 (3)」까지 흔적이 남아 있어요. 플랫폼이 문을 닫으며 연재가 멈춰요.</span></li></ol><p class="z-src">1화와 2화는 팬이 정리한 줄거리, 3번부터 5번은 해외 팬 정리 글을 참고했어요. 몇 화 내용인지는 나와 있지 않아요.</p><div class="z-say"><p class="z-sayh">3v3r가 인터뷰에서 말한 세 사람</p><div><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"><p><b>은호</b>힘은 강하지만, 폭주하면 스스로 멈추지 못해요.</p></div><div><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><p><b>밤비</b>영리한 엘리트 형사지만, 그 때문에 동료를 잃은 아픔이 있어요.</p></div><div><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M36 6 14 36h16l-4 22 24-32H34Z"/></svg><p><b>테리</b>잔인한 세상에 복수하려고 세상과 똑같은 무기를 골랐어요.</p></div></div><p class="z-src">3v3r는 가상 인물이라 이 인터뷰도 이야기의 일부예요. 내용은 줄여 옮겼어요. 37화 「쿠렌카이 리포트 (3)」 댓글창에는 은호가 열다섯 살까지 연구실에 갇혀 지냈다는 독자 요약도 있어요.</p><h4 class="z-n2t">은호와 테리</h4><p class="z-n2p">은호의 과거에는 <b>테리</b>가 있어요. 같은 실험실에 있던 옛 친구가, 형사가 된 은호의 맞은편에 서요.</p><ol class="z-fl z-ter4"><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="8" width="28" height="48" rx="12"/><path d="M18 22h28M18 46h28M26 34h12"/></svg><b>같은 실험실</b><span>둘 다 실험실에 있던 강화인간이에요. 은호는 불, 테리는 전기를 써요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54S8 40 8 24c0-14 18-18 24-5 6-13 24-9 24 5 0 16-24 30-24 30Z"/><path d="M32 19l-6 10 11 6-7 9"/></svg><b>은호의 탈출</b><span>은호는 열다섯 살에 실험실에서 빠져나와요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M24 8l14 5v12c0 10-7 16-14 19-7-3-14-9-14-19V13Z"/><path d="M44 20l10 4v10c0 9-6 15-14 19-3-1-6-3-8-5"/></svg><b>형사와 적</b><span>은호는 형사가 되고, 테리는 맞은편 범죄 조직에 있어요.</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M36 6 14 36h16l-4 22 24-32H34Z"/></svg><b>칼리고의 대장</b><span>웹툰이 멈춘 뒤, 테리는 플레이브를 뒤쫓는 칼리고를 이끌어요.</span></li></ol><p class="z-lk2">테리가 칼리고의 대장이 되는 이야기는 <a href="#world">세계관 페이지</a>에 있어요.</p><div class="z-n2duo" id="n2-m-bamby" style="--c:var(--b)"><h4>밤비</h4><figure><img src="img/n02/fit-bamby.jpg" width="530" height="662" alt="밤비의 라이브 화면, 밤의 놀이공원" loading="lazy"><figcaption><b>초기 라방 · 밤의 놀이공원</b><span class="z-ch"><em class="z-on">흰색·분홍 점퍼</em><em class="z-on">고층 빌딩</em><em>관람차</em><em>회전목마</em><em>오락기</em></span><a href="https://www.youtube.com/watch?v=k9oullYgoj4">2023.04.17 라이브</a></figcaption></figure><i aria-hidden="true">→</i><figure><img src="img/n02/mv-bamby.jpg" width="920" height="600" alt="기다릴게 뮤직비디오 속 밤비" loading="lazy"><figcaption><b>「기다릴게」 뮤직비디오</b><span class="z-ch"><em class="z-on">흰색·분홍 점퍼</em><em class="z-on">고층 빌딩</em></span></figcaption></figure></div><div class="z-n2duo" id="n2-m-eunho" style="--c:var(--e)"><h4>은호</h4><figure><img src="img/n02/fit-eunho.jpg" width="500" height="625" alt="은호의 라이브 화면, 야경이 보이는 작업실" loading="lazy"><figcaption><b>초기 라방 · 야경이 보이는 작업실</b><span class="z-ch"><em class="z-on">네온 도시</em><em>검은 전술 조끼</em><em>벽 모니터</em><em>기타</em></span><a href="https://www.youtube.com/watch?v=poJWCo_0J14">2023.03.16 라이브</a></figcaption></figure><i aria-hidden="true">→</i><figure><img src="img/n02/mv-eunho.jpg" width="920" height="600" alt="기다릴게 뮤직비디오 속 은호" loading="lazy"><figcaption><b>「기다릴게」 뮤직비디오</b><span class="z-ch"><em class="z-on">네온 도시</em><em>빨간 오토바이</em></span></figcaption></figure></div><div class="z-pi"><b>운영자 추측</b>같은 웹툰 출신인 <strong>둘만 한 도시에서</strong> 만나요.</div></div></article><article class="z-wt"><header><span>04</span><h3>제목 없는 무협</h3><p>하민 · 구상만 된 차기작</p></header><div class="z-art"><img src="img/n02/art-muhyeop.jpg" width="1600" height="840" alt="수묵화 같은 무협 풍경이 오른쪽으로 갈수록 초록 데이터와 큐브로 바뀌는 그림" loading="lazy"></div><div class="z-in"><div class="z-n2fk"><div><img loading="lazy" class="z-fc" src="img/n02/face-yejun.jpg" width="200" height="200" alt="예준" style="--c:var(--y)"><img loading="lazy" class="z-fc" src="img/n02/face-noah.jpg" width="200" height="200" alt="노아" style="--c:var(--n)"><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"><i>→</i><span class="z-stp"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18C24 12 16 11 8 13v36c8-2 16-1 24 5 8-6 16-7 24-5V13c-8-2-16-1-24 5Z"/><path d="M32 18v36"/></svg><b>연재됨</b></span><i>→</i><span class="z-stp"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 32 32 10l24 22M16 26v28h32V26"/></svg><b>카엘룸에서 태어남</b></span></div><div class="z-hm"><img loading="lazy" class="z-fc" src="img/n02/face-hamin.jpg" width="200" height="200" alt="하민" style="--c:var(--h)"><i>→</i><span class="z-stp"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10h36v44H14Z"/><path d="M26 24v16M38 24v16"/></svg><b>연재 안 됨</b></span><i>→</i><span class="z-stp"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 54 20v24L32 56 10 44V20Z"/><path d="M10 20l22 12 22-12M32 32v24"/></svg><b>큐브로 남음</b></span><i>→</i><span class="z-stp"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l6 20 20 6-20 6-6 20-6-20-20-6 20-6Z"/></svg><b>혼자 깨어남</b></span></div></div><div class="z-n2duo" id="n2-m-hamin" style="--c:var(--h)"><h4>하민</h4><figure><img src="img/n02/fit-hamin.jpg" width="458" height="572" alt="하민의 라이브 화면, 초록 불빛의 컴퓨터 방" loading="lazy"><figcaption><b>초기 라방 · 초록 불빛의 컴퓨터 방</b><span class="z-ch"><em class="z-on">단추 달린 검은 옷</em><em class="z-on">초록 불빛</em><em>옛날 모니터</em><em>지구본</em><em>LP</em></span><a href="https://www.youtube.com/watch?v=6k85ICw8Qjo">2023.04.04 라이브</a></figcaption></figure><i aria-hidden="true">→</i><figure><img src="img/n02/mv-hamin.jpg" width="920" height="600" alt="기다릴게 뮤직비디오 속 하민" loading="lazy"><figcaption><b>「기다릴게」 뮤직비디오</b><span class="z-ch"><em class="z-on">단추 달린 검은 옷</em><em class="z-on">초록 불빛</em><em>큐브</em></span></figcaption></figure></div><div class="z-pi"><b>운영자 추측</b>그려진 적이 없으니 <strong>무협 풍경도 없어요.</strong> 비스듬히 여민 옷에만 느낌이 남아 있어요.</div></div></article>
+ <div class="z-pi z-me z-nth2"><b>운영자 생각</b><p><strong>다섯 개의 방 모두 좋았어요.</strong> 저는 이야기의 장르를 가리지 않는 편이라, 각자의 이야기가 모두 흥미롭고 재미있었어요.</p><p>특히 판타지스러운 면이 신비로웠고, 세계관을 세우는 데도 좋았다고 생각해요.</p></div>
+</div></section>
+
+<section class="nsec" id="n2-mv"><div class="w">
+ <h2>「기다릴게」에 담긴 세계관</h2>
+ <p class="z-why">데뷔곡 뮤직비디오는 <b>따로 살던 다섯 명이 아스테룸에 모이기까지</b>를 보여 줘요. 그런데 이 이야기를 글로 풀어 준 3v3r의 기록은 1년 뒤인 2024년에 공개됐어요. 그 기록을 먼저 읽고 뮤직비디오를 다시 보면, 그냥 지나쳤던 장면에도 이유가 보여요.</p>
+ <div class="z-rec"><a href="#note-2" data-go="n2-sc4"><time>2022.01.14</time><b>캐릭터가 태어나는 규칙</b><p>창작된 캐릭터는 먼저 큐브로 있다가, 사랑을 받으면 유성처럼 떨어져 카엘룸에서 생명을 얻어요.</p><span>장면 4와 연결</span></a><a href="#note-2" data-go="n2-sc1"><time>2022.02.24</time><b>남은 주인공들</b><p>연재가 끊겨 주변 인물은 이미 사라졌고, 주인공들도 얼마 남지 않았어요.</p><span>장면 1과 연결</span></a><a href="#note-2" data-go="n2-sc8"><time>2022.04.25</time><b>옮길 방법</b><p>하민이 스타샤드를 모아 균열을 넓히면, 모두를 아스테룸으로 보낼 수 있어요.</p><span>장면 8과 연결</span></a></div>
+ <h3 class="z-h3n">따로 살던 곳</h3>
+ <ol class="z-scn">
+ <li id="n2-sc1"><i>1</i><img src="img/n02/sc-rooms.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 연구실의 예준, 서재의 노아, 도시의 밤비" loading="lazy"><div><h3>사라지기 직전의 주인공들</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=20s" target="_blank" rel="noopener"><b>▶ 0:20</b> 예준</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=26s" target="_blank" rel="noopener"><b>▶ 0:26</b> 노아</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=30s" target="_blank" rel="noopener"><b>▶ 0:30</b> 밤비</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=34s" target="_blank" rel="noopener"><b>▶ 0:34</b> 은호</a></p><dl><div><dt>세계관</dt><dd>사랑받는 동안 캐릭터는 카엘룸에서 살아요. 잊히면 다시 큐브로 돌아가고요. 3v3r의 웹툰은 모두 연재가 끊겨서, 주인공들도 곧 사라질 처지예요.</dd></div><div><dt>뮤직비디오</dt><dd>예준은 연구실, 노아는 서재, 밤비는 밤의 도시에 있어요. 장소도 옷도 전혀 달라서, 처음에는 한 팀으로 보이지 않아요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>이렇게 분위기가 다른 건 <b>서로 다른 웹툰에서 왔기 때문</b>인 것 같아요. 한 뮤직비디오 안에 웹툰 여러 편이 들어 있어요.</dd></div></dl></div></li>
+ <li id="n2-sc2"><i>2</i><img src="img/n02/sc-yejun.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 흰 가운을 입고 푸른 빛을 다루는 예준과 뒤쪽 선반의 고래 모형" loading="lazy"><div><h3>예준의 연구실</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=1s" target="_blank" rel="noopener"><b>▶ 0:01</b> 하늘의 고래</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=110s" target="_blank" rel="noopener"><b>▶ 1:50</b> 고래와 눈맞춤</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=142s" target="_blank" rel="noopener"><b>▶ 2:22</b> 고래 모형</a></p><dl><div><dt>세계관</dt><dd>예준은 판타지 힐링 웹툰 「오늘, 진료합니다」의 주인공이에요. 물방울을 만드는 능력도 있어요.</dd></div><div><dt>뮤직비디오</dt><dd>흰 가운을 입고 푸른 빛을 만들어요. 선반에는 고래 모형이 있고, 창밖 하늘에는 돌고래가 헤엄쳐요. 책상에는 좌표가 적힌 지도도 있어요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>가운은 제목의 진료와, 돌고래는 물방울 능력과 이어져 보여요. 좌표는 <b>카엘룸의 지도</b>로 보는 팬 해석이 있어요.</dd></div></dl></div></li>
+ <li id="n2-sc3"><i>3</i><img src="img/n02/sc-duo.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 오토바이를 타는 은호와 헬멧을 쓴 밤비" loading="lazy"><div><h3>둘만 함께인 밤비와 은호</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=61s" target="_blank" rel="noopener"><b>▶ 1:01</b> 밤비</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=71s" target="_blank" rel="noopener"><b>▶ 1:11</b> 은호</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=121s" target="_blank" rel="noopener"><b>▶ 2:01</b> 둘이 함께</a></p><dl><div><dt>세계관</dt><dd>밤비와 은호는 「크로마 드리프트」의 두 주인공이에요. 다섯 명 중 둘만 같은 작품에서 왔어요.</dd></div><div><dt>뮤직비디오</dt><dd>둘은 같은 네온 도시에 나와요. 은호가 오토바이를 타고, 밤비도 헬멧을 써요. 다른 멤버는 아스테룸에 가서야 서로를 만나요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>설명 한마디 없이 <b>이 둘은 원래 아는 사이</b>라는 걸 보여 준 것 같아요. 웹툰에서도 둘은 티격태격하는 파트너예요.</dd></div></dl></div></li>
+ <li id="n2-sc4"><i>4</i><img src="img/n02/sc-hamin.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 초록 불빛의 디지털 공간에서 흩어진 큐브를 조립하는 하민" loading="lazy"><div><h3>큐브에 갇힌 하민</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=37s" target="_blank" rel="noopener"><b>▶ 0:37</b> 하민</a></p><dl><div><dt>세계관</dt><dd>하민은 공개된 적 없는 무협 웹툰의 주인공이에요. 사랑받을 기회가 없어서 카엘룸에 태어나지 못하고 큐브로 남아 있었어요. 어떻게 혼자 깨어났는지는 3v3r도 몰라요.</dd></div><div><dt>뮤직비디오</dt><dd>하민만 방이 아니라 초록 글자가 가득한 공간에 있어요. 말없이 큐브를 조립하고, 머리 위 하늘에는 금이 가 있어요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>하민에게만 웹툰 배경이 없는 이유는 <b>그려진 적이 없어서</b>인 것 같아요. 머리 위의 금은 뒤에 나올 균열의 예고로 보여요.</dd></div></dl></div></li>
+ </ol>
+ <h3 class="z-h3n">부르는 신호</h3>
+ <ol class="z-scn">
+ <li class="z-hl" id="n2-sc5"><i>5</i><h3>각자에게 온 Hello</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=46s" target="_blank" rel="noopener"><b>▶ 0:46</b> 예준</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=51s" target="_blank" rel="noopener"><b>▶ 0:51</b> 노아</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=61s" target="_blank" rel="noopener"><b>▶ 1:01</b> 밤비</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=71s" target="_blank" rel="noopener"><b>▶ 1:11</b> 은호</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=82s" target="_blank" rel="noopener"><b>▶ 1:22</b> 하민</a></p><dl><div><dt>세계관</dt><dd>카엘룸의 캐릭터와 지구의 3v3r는 원래 만날 수 없어요. 사람과 이야기할 수 있는 건 하민뿐이에요.</dd></div><div><dt>뮤직비디오</dt><dd>다섯 명에게 Hello 메시지가 하나씩 도착해요. 예준의 스노우볼 속 은하수에는 유난히 밝은 별이 하나 있고, 은호의 메시지는 게임장 위치를 알려 줘요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>메시지가 전부 다르게 생긴 건 <b>받는 사람의 세계에 맞춘 초대장</b>이라서인 것 같아요. 밤비의 코인은 나중에 게임기에 넣는 열쇠가 돼요. 밝은 별은 테라나 아스테룸으로 보는 해석이 있어요.</dd></div></dl>
+ <div class="z-hello">
+  <div style="--c:var(--y)"><img loading="lazy" class="z-fc" src="img/n02/face-yejun.jpg" width="200" height="200" alt="예준" style="--c:var(--y)"><svg viewBox="0 0 64 64"><path d="M10 22 32 12l22 10v24L32 56 10 46Z"/><path d="M10 22l22 10 22-10M32 32v24"/><circle cx="32" cy="22" r="5"/></svg><b>스노우볼 상자</b></div>
+  <div style="--c:var(--n)"><img loading="lazy" class="z-fc" src="img/n02/face-noah.jpg" width="200" height="200" alt="노아" style="--c:var(--n)"><svg viewBox="0 0 64 64"><path d="M32 18C24 12 16 11 8 13v36c8-2 16-1 24 5 8-6 16-7 24-5V13c-8-2-16-1-24 5Z"/><path d="M32 18v36M40 26l8-2M40 34l8-2"/></svg><b>로고와 메시지</b></div>
+  <div style="--c:var(--b)"><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="15"/><path d="M28 25v14M28 25h6a4 4 0 0 1 0 8h-6"/></svg><b>게임 코인</b></div>
+  <div style="--c:var(--e)"><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"><svg viewBox="0 0 64 64"><path d="M32 56S50 40 50 26a18 18 0 1 0-36 0c0 14 18 30 18 30Z"/><circle cx="32" cy="26" r="7"/></svg><b>게임장 지도</b></div>
+  <div style="--c:var(--h)"><img loading="lazy" class="z-fc" src="img/n02/face-hamin.jpg" width="200" height="200" alt="하민" style="--c:var(--h)"><svg viewBox="0 0 64 64"><path d="M32 8 54 20v24L32 56 10 44V20Z"/><path d="M10 20l22 12 22-12M32 32v24M21 14l22 12M43 14 21 26"/></svg><b>보라색 큐브</b></div>
+ </div></li>
+ <li id="n2-sc6"><i>6</i><svg class="z-mon" viewBox="0 0 480 270" role="img" aria-label="코드가 떠 있는 모니터와 빛나는 F5 키 그림"><defs><linearGradient id="n2-mg" x2="0" y2="1"><stop stop-color="#141440"/><stop offset="1" stop-color="#0a0a22"/></linearGradient><radialGradient id="n2-kg"><stop stop-color="#ff8fb8" stop-opacity=".75"/><stop offset="1" stop-color="#ff8fb8" stop-opacity="0"/></radialGradient></defs><rect width="480" height="270" fill="url(#mg)"/><rect x="110" y="30" width="260" height="150" rx="12" fill="#0d1030" stroke="#7a86d8" stroke-width="3"/><path d="M225 180v18h30v-18M196 199h88" stroke="#7a86d8" stroke-width="4" fill="none"/><g stroke-width="5" stroke-linecap="round"><path d="M132 56h52M132 74h84M148 92h58M148 110h34M132 128h70M132 146h44" stroke="#58c9a5"/></g><g><circle cx="256" cy="84" r="9" fill="#6fa8ff"/><path d="M243 116c0-24 26-24 26 0z" fill="#6fa8ff"/><circle cx="296" cy="84" r="9" fill="#b69bff"/><path d="M283 116c0-24 26-24 26 0z" fill="#b69bff"/><circle cx="336" cy="84" r="9" fill="#ff9fcb"/><path d="M323 116c0-24 26-24 26 0z" fill="#ff9fcb"/><circle cx="276" cy="131" r="9" fill="#ff7a7a"/><path d="M263 163c0-24 26-24 26 0z" fill="#ff7a7a"/><circle cx="316" cy="131" r="9" fill="#cfd6e6"/><path d="M303 163c0-24 26-24 26 0z" fill="#cfd6e6"/></g><circle cx="240" cy="236" r="62" fill="url(#kg)"/><g fill="#20204e" stroke="#55559a" stroke-width="2"><rect x="106" y="216" width="42" height="38" rx="8"/><rect x="156" y="216" width="42" height="38" rx="8"/><rect x="282" y="216" width="42" height="38" rx="8"/><rect x="332" y="216" width="42" height="38" rx="8"/></g><rect x="210" y="212" width="60" height="44" rx="10" fill="#ff8fb8"/><text x="240" y="242" text-anchor="middle" font-size="22" font-weight="800" fill="#1a0c22" font-family="Pretendard Variable,Pretendard,sans-serif">F5</text></svg><div><h3>모니터 앞의 누군가</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=89s" target="_blank" rel="noopener"><b>▶ 1:29</b> 작업하는 손</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=140s" target="_blank" rel="noopener"><b>▶ 2:20</b> 다시 나오는 손</a></p><dl><div><dt>세계관</dt><dd>3v3r는 웹툰 작가에서 개발자로 전향했어요. 하민과 이야기하다 카엘룸을 알게 됐고, 주인공들을 살릴 방법을 찾아요.</dd></div><div><dt>뮤직비디오</dt><dd>중간중간 컴퓨터 앞에서 작업하는 손이 나와요. 모니터에는 플레이브 로고와 멤버들의 3D 모습이 떠 있고, 마지막에 F5를 눌러요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>이 손을 <b>3v3r</b>로 보는 해석도, 블래스트 제작진으로 보는 해석도 있어요. 이야기 속 작가와 현실의 제작진이 한 장면에 겹쳐 보여요. F5는 새로고침 키라서, 사라지던 캐릭터를 다시 불러온다는 뜻으로도 읽혀요.</dd></div></dl></div></li>
+ <li id="n2-sc7"><i>7</i><img src="img/n02/sc-book.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 서재에서 금장식 책을 펼친 노아" loading="lazy"><div><h3>노아가 펼친 책</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=131s" target="_blank" rel="noopener"><b>▶ 2:11</b> 서재의 노아</a></p><dl><div><dt>세계관</dt><dd>아스테룸은 카엘룸과 테라 사이에 있는 세계예요. 이곳에서는 아스테룸어라는 글자를 써요.</dd></div><div><dt>뮤직비디오</dt><dd>노아가 서재에서 금장식 책을 찾아 펼쳐요. 책에는 아스테룸어로, 인간계와 카엘룸을 하나로 합치려면 두 세계와 소통하는 아이돌 그룹이 필요하다고 적혀 있대요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd><b>왜 하필 아이돌이었는지</b>에 대한 답이 데뷔곡 안에 이미 있었던 거예요. 읽을 수 없는 글자로 적어 둬서, 뜻은 나중에야 풀렸고요.</dd></div></dl></div></li>
+ <li id="n2-sc8"><i>8</i><img src="img/n02/sc-cube.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 손 위에 떠 있는 큐브를 놀란 얼굴로 보는 하민" loading="lazy"><div><h3>하민이 넓힌 균열</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=85s" target="_blank" rel="noopener"><b>▶ 1:25</b> 보라색 큐브</a><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=118s" target="_blank" rel="noopener"><b>▶ 1:58</b> 놀란 하민</a></p><dl><div><dt>세계관</dt><dd>3v3r는 하민이 스타샤드를 모아 균열을 넓히면, 사라지기 직전의 캐릭터들을 아스테룸으로 보낼 수 있다고 적었어요.</dd></div><div><dt>뮤직비디오</dt><dd>보라색 큐브가 더해지자 하민의 큐브에 네온 도시가 비쳐요. 무표정하던 하민의 눈이 반짝이고, 머리 위 균열이 점점 커져요. F5를 누른 뒤에는 하민이 가장 먼저 아스테룸으로 가요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>기록과 <b>가장 정확하게 맞는 장면</b>이에요. 혼자 갇혀 있던 막내가 형들이 넘어올 문을 열어 줘요.</dd></div></dl></div></li>
+ </ol>
+ <h3 class="z-h3n">아스테룸에서</h3>
+ <ol class="z-scn">
+ <li id="n2-sc9"><i>9</i><img src="img/n02/sc-white.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 흰옷을 입은 밤비와 예준" loading="lazy"><div><h3>흰옷으로 만난 다섯 명</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=172s" target="_blank" rel="noopener"><b>▶ 2:52</b> 아스테룸 도착</a></p><dl><div><dt>세계관</dt><dd>3v3r는 다섯 명이 아스테룸에 모여, 음악으로 다시 사랑받기를 바랐어요. 처음의 아스테룸은 아무것도 없는 곳이었어요.</dd></div><div><dt>뮤직비디오</dt><dd>연구 가운도, 형사의 점퍼도, 검은 옷도 사라지고 모두 흰옷이에요. 도착하는 순간 위아래 검은 띠가 사라지고, 화면이 꽉 차게 커져요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>웹툰의 의상을 벗은 건 <b>작품 속 주인공에서 플레이브가 되는 순간</b> 같아요. 화면이 넓어지는 것도 각자의 좁은 세계에서 벗어났다는 느낌을 줘요.</dd></div></dl></div></li>
+ <li id="n2-sc10"><i>10</i><img src="img/n02/sc-star.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 유성이 떨어지는 하늘을 보는 멤버들" loading="lazy"><div><h3>떨어지는 스타샤드</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=177s" target="_blank" rel="noopener"><b>▶ 2:57</b> 떨어지는 유성</a></p><dl><div><dt>세계관</dt><dd>스타샤드는 플리의 사랑이에요. 멤버들이 도착한 직후, 아무것도 없던 아스테룸에 떨어지기 시작했어요. 그 뒤로 나무와 건물이 생겨났고요.</dd></div><div><dt>뮤직비디오</dt><dd>하늘에서 유성이 떨어지고, 멤버들이 그 하늘을 올려다봐요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>이 유성이 스타샤드라면, <b>데뷔하는 날 플리의 사랑이 처음 도착한 장면</b>이 돼요. 나중에 칼리고가 노리는 것도 바로 이거예요.</dd></div></dl></div></li>
+ <li id="n2-sc11"><i>11</i><img src="img/n02/sc-terra.jpg" width="960" height="540" alt="「기다릴게」 뮤직비디오, 푸른 행성을 바라보는 다섯 명의 뒷모습" loading="lazy"><div><h3>테라를 바라보는 뒷모습</h3><p class="z-tms" aria-label="뮤직비디오 시간"><a href="https://www.youtube.com/watch?v=cFm8fTRW_so&amp;t=205s" target="_blank" rel="noopener"><b>▶ 3:25</b> 테라를 보는 하민</a></p><dl><div><dt>세계관</dt><dd>테라는 팬들이 있는 지구예요. 아스테룸에서는 균열을 통해 테라와 이야기할 수 있어요.</dd></div><div><dt>뮤직비디오</dt><dd>다섯 명이 나란히 서서 푸른 행성을 바라봐요. 그 위로 제목 「기다릴게」가 떠요.</dd></div><div class="z-gs"><dt>운영자 추측</dt><dd>누가 누구를 기다리는지가 여기서 보여요. <b>아스테룸에서 플리를 기다리겠다</b>는 말이 데뷔 인사가 된 것 같아요. 라이브 방송은 그 균열로 이어지는 통로인 셈이고요.</dd></div></dl></div></li>
+ </ol>
+ <div class="z-pi"><b>운영자 추측</b><strong>세계관의 큰 줄기는 데뷔 전에 이미 있었던 것 같아요.</strong> 균열, 큐브, 개발자, 아이돌이 필요한 이유까지 2023년 뮤직비디오에 다 나오는데, 그걸 설명하는 기록은 2024년에야 공개됐으니까요. 다만 기록이 뮤직비디오에 맞춰 나중에 쓰였을 수도 있어요.</div>
+ <div class="z-pi z-me z-nth2"><b>운영자 생각</b><p><strong>「기다릴게」는 이 모든 내용을 압축해서 만든 뮤직비디오예요.</strong> 이 이야기를 알고 보면 분명 다르게 보일 거라고 확신해요.</p><p>기획자는 어쩜 이런 생각을 했지!!!</p></div>
+ <p class="z-src">시간을 누르면 유튜브에서 그 장면부터 볼 수 있어요. 시간은 팬 댓글과 공식 영상 화면으로 맞춰서 몇 초쯤 다를 수 있어요.<br>장면 설명은 팬들이 정리한 글(<a href="https://theqoo.net/plave/2867628400">더쿠</a>, <a href="https://kpopping.com/community/an-introduction-to-plave-lore-an-explanation-for-you-to-deep-dive-mv7ym3nq">kpopping</a>), 3v3r의 기록과 책 내용은 <a href="https://namu.wiki/w/PLAVE/%EC%84%B8%EA%B3%84%EA%B4%80">나무위키</a>를 참고했어요. <a href="https://www.youtube.com/watch?v=cFm8fTRW_so">뮤직비디오 보기</a></p>
+</div></section>
+
+<section class="nsec" id="n2-when"><div class="w">
+ <h2>라방에는 언제부터 나왔을까</h2>
+ <p class="z-intro">데뷔 두 달 넘게 전부터 방을 하나씩 보여 줬어요.</p>
+ <ol class="z-tml"><li class="z-b0"><img loading="lazy" class="z-fc" src="img/n02/room-before.jpg" width="960" height="653" alt=""><time>2022.09~</time><b>비슷한 방</b><span>책장과 소파</span></li><li style="--c:var(--b)"><img loading="lazy" class="z-fc" src="img/n02/face-bamby.jpg" width="200" height="200" alt="밤비" style="--c:var(--b)"><time>2022.12.28</time><b>놀이공원</b><a href="https://www.youtube.com/watch?v=2EWaWUuuFJk">라이브</a></li><li style="--c:var(--y)"><img loading="lazy" class="z-fc" src="img/n02/face-yejun.jpg" width="200" height="200" alt="예준" style="--c:var(--y)"><time>2022.12.29</time><b>하늘 방</b><a href="https://www.youtube.com/watch?v=JWtfwG-FmgU">라이브</a></li><li style="--c:var(--e)"><img loading="lazy" class="z-fc" src="img/n02/face-eunho.jpg" width="200" height="200" alt="은호" style="--c:var(--e)"><time>2023.01.05</time><b>야경 작업실</b><a href="https://www.youtube.com/watch?v=OYMMc7zx1tc">라이브</a></li><li style="--c:var(--n)"><img loading="lazy" class="z-fc" src="img/n02/face-noah.jpg" width="200" height="200" alt="노아" style="--c:var(--n)"><time>2023.01.10</time><b>성</b><a href="https://www.youtube.com/watch?v=D2_3NOF4n24">라이브</a></li><li style="--c:var(--h)"><img loading="lazy" class="z-fc" src="img/n02/face-hamin.jpg" width="200" height="200" alt="하민" style="--c:var(--h)"><time>2023.02.14</time><b>컴퓨터 방</b><a href="https://www.youtube.com/watch?v=ZBpsSjRlhZA">라이브</a></li><li class="z-db"><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l6 20 20 6-20 6-6 20-6-20-20-6 20-6Z"/></svg><time>2023.03.12</time><b>데뷔</b><span>「기다릴게」</span></li></ol>
+ <p class="z-src">공식 유튜브 풀버전 40편쯤의 화면을 보고 찾은 가장 이른 날짜예요. 더 앞선 방송이 있을 수 있어요. 라이브 화면은 팬 이름이 보이는 부분을 자르거나 지웠어요.</p>
+ <div class="z-pi"><b>운영자 추측</b>세계관을 설명하기 전에 <strong>방부터 보여 준 것</strong> 같아요.</div>
+ <p class="z-next">흩어져 살던 다섯 명이 한곳에 모이는 이야기는 데뷔 앨범에서 시작돼요.</p>
+</div></section>
+
+<section class="nsec" id="n2-caligo"><div class="w">
+ <h2>칼리고는 언제부터 있었을까</h2>
+ <div class="z-lead3"><p>칼리고는 이야기 속에서 멤버들을 뒤쫓는 군대예요. 노리는 건 <b>스타샤드, 그러니까 플리의 사랑</b>이고요.</p></div>
+ <ol class="z-fl"><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 56V26h8v-8l6-10 6 10v8h8V14l6-8 6 8v42Z"/><path d="M26 56V44a6 6 0 0 1 12 0v12"/></svg><b>카엘룸</b><span>잊혀서 사라진 캐릭터들을 되살려 군대로 만들어요</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 10l28 30M52 10L24 40M14 46l10-10M50 46L40 36M10 54l8-8M54 54l-8-8"/></svg><b>칼리고</b><span>자아 없이 카엘룸의 뜻대로 움직여요</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l6 20 20 6-20 6-6 20-6-20-20-6 20-6Z"/></svg><b>스타샤드</b><span>아스테룸을 붙잡아 주는 힘을 노려요</span></li><li><svg class="z-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54S8 40 8 24c0-14 18-18 24-5 6-13 24-9 24 5 0 16-24 30-24 30Z"/></svg><b>플리의 사랑</b><span>스타샤드의 정체예요</span></li></ol>
+ <p class="z-lk2">말뜻은 <a href="#world">세계관 페이지</a>에 더 자세히 있어요.</p>
+ <h3 class="z-h3n">그런데 이름은 데뷔 전부터 나와요</h3>
+ <div class="z-cg"><figure><img src="img/n02/caligo-shirt.jpg" width="600" height="800" alt="CALIGO 글자와 붉은 바탕의 하얀 결정 무늬가 있는 은호의 검은 티셔츠" loading="lazy"><figcaption>은호의 티셔츠, 2023.03.08</figcaption></figure>
+ <ol class="z-ctl">
+  <li class="z-hot"><time>2023.02.23</time><b>은호 티셔츠에 CALIGO</b><span><a href="https://www.youtube.com/watch?v=UwAcgi9e0s4">데뷔 17일 전 라이브</a>예요. <a href="https://www.youtube.com/watch?v=gCcrKX_fExk">3월 2일</a>과 <a href="https://www.youtube.com/watch?v=suFrycb0qBM">3월 8일</a>에도 입어요.</span></li>
+  <li><time>2024년</time><b>이름이 불려요</b><span>콘서트 'Hello, Asterum!'의 하민 솔로 무대와 비하인드에서요.</span></li>
+  <li><time>2025.02.03</time><b>「Caligo Pt.1」</b><span>아스테룸을 공격하는 적으로 앨범에 나와요.</span></li>
+  <li class="z-hot"><time>2026.04.13</time><b>「Caligo Pt.2」</b><span>노리는 것이 스타샤드라는 사실이 밝혀져요.</span></li>
+ </ol></div>
+ <h3 class="z-h3n">뮤직비디오에는 하나씩 나와요</h3>
+ <p class="z-why">데뷔곡에서 <b>노리는 것</b>이 먼저 보이고, 1년 뒤에 <b>쫓는 쪽</b>이 나타나요. 둘은 「Caligo」 앨범에서 만나요.</p>
+ <ol class="z-mv3"><li><img src="img/n02/cal-star.jpg" width="800" height="500" alt="「기다릴게」 뮤직비디오에서 밤하늘에 유성이 떨어지는 장면" loading="lazy"><div><time>2023.03.12</time><h4>「기다릴게」</h4><em>스타샤드</em><p>아스테룸 하늘에 유성이 떨어져요. 이 유성을 스타샤드로 보는 해석이 있어요.</p></div></li>
+ <li><img src="img/n02/cal-w4l.jpg" width="800" height="500" alt="「WAY 4 LUV」 뮤직비디오에서 물 위에 서 있는 밤비와 멤버들" loading="lazy"><div><time>2024.02.26</time><h4>「WAY 4 LUV」</h4><em>망토를 쓴 인물</em><p>맨 마지막에 칼리고가 처음 모습을 보여요. 사진은 그 앞 장면이에요.</p></div></li>
+ <li><img src="img/n02/cal-dash.jpg" width="800" height="500" alt="「Dash」 뮤직비디오에서 은호 뒤에 검은 옷을 입은 인물이 서 있는 장면" loading="lazy"><div><time>2025.02.03</time><h4>「Dash」</h4><em>칼리고의 공격</em><p>아스테룸이 공격받아요. 스타샤드를 노린다는 건 다음 앨범에서 밝혀져요.</p></div></li></ol>
+ <div class="z-pi"><b>운영자 추측</b><strong>적의 이름은 데뷔 전에 정해져 있었던 것 같아요.</strong> 은호의 티셔츠도, 스타샤드로 보이는 유성도 데뷔 무렵에 이미 나왔으니까요. 다만 제작진이 직접 말한 자료는 찾지 못했어요.</div>
+ <div class="z-pi z-me"><b>운영자 생각</b>칼리고가 스타샤드를 노린다는 컨셉도 이미 사전에 정의되어 있었을 것 같아요.</div>
+ <nav class="npn" aria-label="다른 노트"><a href="#note-1">← 노트 01</a><a href="#note">노트 목록</a><span>다음 노트 · 세계가 넓어진 첫 미니앨범 <em>준비 중</em></span></nav>
+</div></section>
+
+<section class="nsec"><div class="w"><details class="nsrc"><summary>이 노트의 자료 출처</summary><ul class="z-src">
+  <li>PLAVE 공식 유튜브 라이브 풀버전 (본문 링크)</li>
+  <li><a href="https://namu.wiki/w/PLAVE/%EC%84%B8%EA%B3%84%EA%B4%80">나무위키, PLAVE 세계관</a> (원작 웹툰, 3v3r, QR 기록, 칼리고와 스타샤드)</li>
+  <li><a href="https://theqoo.net/bamby/3571147151">더쿠, 크로마 드리프트 떡밥정리</a> (시놉시스, 연재 이력)</li>
+  <li><a href="https://x.com/love_is_cherry/status/1878833787150451095">크로마 드리프트 회차별 줄거리</a> (팬 정리, 1화와 2화만 검색 미리보기로 확인)</li>
+  <li><a href="https://theqoo.net/plave/4127502392">더쿠, 3v3r_달의 심장.txt</a> (소설 형식으로 각색한 글)</li>
+  <li><a href="https://kpopping.com/community/an-introduction-to-plave-lore-an-explanation-for-you-to-deep-dive-mv7ym3nq">kpopping, An Introduction to PLAVE Lore</a> (해외 팬 글, 은호와 테리의 과거)</li>
+  <li>LMS 사이트(이야기 속에서 사라진 웹툰을 조사하는 고등학교 동아리)에 올라온 3v3r 인터뷰, 「크로마 드리프트」 37화 댓글창 이미지</li>
+  <li>칼리고 단서 화면: 공식 뮤직비디오 <a href="https://www.youtube.com/watch?v=cFm8fTRW_so">「기다릴게」</a>, <a href="https://www.youtube.com/watch?v=FxB6_qaqHlY">「WAY 4 LUV」</a>, <a href="https://www.youtube.com/watch?v=b3GoZMfHJT4">「Dash」</a></li>
+  <li><a href="https://theqoo.net/plave/2867628400">더쿠, 「기다릴게」 뮤직비디오 장면 정리</a> (팬 정리)</li>
+  <li>뮤직비디오 화면: <a href="https://www.youtube.com/watch?v=cFm8fTRW_so">공식 뮤직비디오</a>, <a href="https://www.youtube.com/watch?v=cnD4gy8jtW4">공식 티저</a>, 일부 장면은 팬이 올린 <a href="https://www.youtube.com/watch?v=KejFnYvtkXY">자막 영상</a>과 <a href="https://www.youtube.com/watch?v=V3z6pGQWlXY">편집 영상</a>의 화면</li>
+  <li><a href="https://magazine.weverse.io/article/view/1253">위버스 매거진, 블래스트 스태프 글</a> (고래, 판타지 배경, 사이버펑크 도시가 카엘룸 시절의 힌트라는 설명)</li>
+  <li><a href="https://www.youtube.com/watch?v=eAHkfOjec3E">룸투어: 증식하는 세계관 몰아보기</a> (팬 편집, 멤버별 방만 모은 영상)</li>
+ </ul>
+ <p class="z-src">웹툰 내용과 작가 기록은 팬들이 정리한 자료를 거쳐 확인했어요. QR 원문은 직접 보지 못했어요.</p></details><p class="z-src n2r">라이브와 뮤직비디오 화면, 캐릭터의 권리는 VLAST에 있어요.</p></div></section>
+</div>
+<!--/n2-->
 </main>
 
 <!-- 세계관 -->
@@ -2833,12 +3266,13 @@ const route=()=>{
  document.querySelectorAll('#tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  $('#mlist').hidden=!!mm;$('#mpage').hidden=!mm;
  if(mm)$('#mpage').innerHTML=mpage(mm);
- if(v==='note'){const pg=h==='note-0'||h==='note-1';$('#nlist').hidden=pg;$('#npg').hidden=h!=='note-0';$('#npg1').hidden=h!=='note-1';}
+ if(v==='note'){const pg=/^note-[012]$/.test(h);$('#nlist').hidden=pg;$('#npg').hidden=h!=='note-0';$('#npg1').hidden=h!=='note-1';$('#npg2').hidden=h!=='note-2';}
  if(v==='world'&&pendingCh){const c=pendingCh;pendingCh=null;if(document.getElementById('ch-'+c)){showCh(c);requestAnimationFrame(()=>$('#chf').scrollIntoView());return}}
  if(sub){const s=document.getElementById(sub);if(s){requestAnimationFrame(()=>s.scrollIntoView());return}}
  window.scrollTo(0,0);
 };
 addEventListener('hashchange',route);route();
+$('#npg2').addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a)return;e.preventDefault();const d=document.getElementById(a.dataset.go);if(d)d.scrollIntoView({behavior:'smooth'})});
 }
 
 /* 가로 줄 화살표 */
@@ -2861,9 +3295,9 @@ const clampAll=()=>{const seen=new Set();CL.forEach(([s,a,d,u])=>document.queryS
 mq.addEventListener('change',()=>{document.querySelectorAll('[data-cs]').forEach(e=>e.dataset.cs='');clampAll()});
 
 /* 섹션 바로가기 */
-const JL=[['순서는 어땠','Q1 순서'],['사람보다 먼저','먼저 정해진 것'],['2022년, 그림과','2022년'],['어떻게 디자인','Q2 디자인'],['왜 첫 번째가','Q3 왜 예준'],['사람이 사람을','데려온 사람들'],['세 질문의 답','그래서'],['방송국 CG실','CG실에서'],['그 무렵 세상','그 무렵 세상'],['그래서 건 판','건 판'],['어떻게 됐냐면','그 뒤로'],['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
+const JL=[['다섯 명을 그린 작가','작가 3v3r'],['웹툰 네 편','웹툰 네 편'],['에 담긴 세계관','기다릴게'],['라방에는 언제부터','언제부터'],['칼리고는 언제부터','칼리고'],['순서는 어땠','Q1 순서'],['사람보다 먼저','먼저 정해진 것'],['2022년, 그림과','2022년'],['어떻게 디자인','Q2 디자인'],['왜 첫 번째가','Q3 왜 예준'],['사람이 사람을','데려온 사람들'],['세 질문의 답','그래서'],['방송국 CG실','CG실에서'],['그 무렵 세상','그 무렵 세상'],['그래서 건 판','건 판'],['어떻게 됐냐면','그 뒤로'],['한 명씩 불이','Act I'],['다섯 명의 방','Act II'],['처음 만난 플리','Act III'],['스타디움으로','Act IV'],['울컥','울컥 모먼트'],['서른 명','시작'],['지금 플레이브','지금'],['최근 소식','최근 소식'],['연대기','연대기'],['멤버 구분','멤버 구분'],['처음 볼 영상','첫 영상'],['그다음','다음 단계'],['용어 사전','용어 사전'],['세 개의 세계','세 개의 세계'],['앨범으로 읽는','앨범 세계관'],['므메미무','므메미무'],['특수능력','특수능력'],['오해','오해'],['버그 모음집','버그'],['움직이는 방법','원리'],['블래스트,','블래스트'],['발표한 기술','기술 발표'],['차별성','차별성'],['뒤에서 보면','비하인드'],['결국','결국'],['한눈에 비교','비교'],['반전 매력','반전 매력'],['유닛 조합 놀이','조합기'],['2인 조합','2인 지도'],['라인과 담당','라인·담당'],['모든 조합','모든 조합'],['디스코그래피','디스코그래피'],['음반 기록','음반 기록'],['OST','OST·협업'],['자작곡','자작곡'],['가장 많이 본','인기 영상'],['공개방송','무대'],['커버곡','커버곡'],['라이브 방송','라이브'],['버그·오류','버그'],['하이라이트','자체 콘텐츠'],['홍대 거리','홍대에서'],['콘서트 기록','콘서트'],['솔로 무대','솔로 무대'],['시상식','시상식'],['셋리스트','셋리스트'],['응원법','응원법'],['달력','달력'],['기념일','D-day'],['플레이브의 말','어록'],['십카페','십카페'],['응원봉','응원봉'],['퀴즈','퀴즈'],['닮은 멤버','닮은 멤버'],['프로젝트 개요','개요'],['만든 과정','만든 과정'],['디자인과 기술','디자인·기술'],['이용 가이드','가이드라인'],['시대별','시대별'],['유닛','유닛'],['멤버','멤버']];
 const jl=t=>(JL.find(([k])=>t.includes(k))||[0,t.split(',')[0]])[1];
-const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage,#npg,#npg1').forEach(c=>{
+const jumps=()=>document.querySelectorAll('main.view:not(#v-members),#mlist,#mpage,#npg,#npg1,#npg2').forEach(c=>{
  if(c.querySelector('.jump'))return;
  const secs=[...c.querySelectorAll(':scope>section,:scope>#acts>section')].filter(s=>!s.matches('.hero,.hero2,.vh')&&s.querySelector('h2'));
  if(secs.length<3)return;
