@@ -2266,6 +2266,7 @@ $('#news').innerHTML=[
 
 /* 최근 소식 */
 const RN=[
+ ['2026.12.22','월드투어 비하인드 #5','콘텐츠','KEEP IT MANIC 비하인드 다섯 번째 편이 올라왔어요. 매주 하나씩 꼬박꼬박 나오는 중.','54hsS1NMg7Q'],
  ['2026.12.19','RE:PLAVE 「태권도」','콘텐츠','라이브 명장면 다시 보기 세 번째 편. 이번엔 태권도 하던 그 장면이에요.','w-NFZ3Mu7rE'],
  ['2026.12.15','월드투어 비하인드 #4','콘텐츠','KEEP IT MANIC 비하인드가 11월 24일부터 매주 올라오고 있어요.','QhOzFOcjuKI'],
  ['2026.12.14','PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」','콘텐츠','멤버들이 예고 없이 깜짝 선물처럼 올리는 새 콘텐츠 PL:SENT(플레젠트). 첫 회는 플리 투표로 뽑는 MC 선발전이에요.','BaEyXEncerY'],
@@ -2885,7 +2886,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 const curT=()=>{const a=document.querySelector('#tabs a[aria-current=page]');$('#curtab').textContent=a?a.textContent:''};
 addEventListener('hashchange',curT);curT();
 /* 새 소식 팝업: 새 소식이 생기면 NEWS_ID 날짜와 NEWS 목록만 바꾸면 다시 떠요 */
-{const NEWS_ID='2026-12-20',NEWS=[['12월 19일','RE:PLAVE 「태권도」 공개'],['12월 15일','월드투어 비하인드 #4 공개'],['12월 14일','휴식 끝, PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」'],['1월 22–24일','고척스카이돔 앙코르 콘서트']];
+{const NEWS_ID='2026-12-23',NEWS=[['12월 22일','월드투어 비하인드 #5 공개'],['12월 19일','RE:PLAVE 「태권도」 공개'],['12월 14일','휴식 끝, PL:SENT 「Mr. ASTERUM! 6세대 MC 선발전」'],['1월 22–24일','고척스카이돔 앙코르 콘서트']];
  const today=new Date().toLocaleDateString('sv');let hide='';try{hide=localStorage.getItem('plave-news-hide')||''}catch(e){}
  if(hide!==today){const d=document.createElement('aside');d.className='newsp';d.setAttribute('role','dialog');d.setAttribute('aria-label','새 소식');
   d.innerHTML=`<div class="np-h"><span class="np-dot"></span><b>새 소식</b><small>${+NEWS_ID.slice(5,7)}월 ${+NEWS_ID.slice(8)}일 업데이트</small><button type="button" class="np-x" aria-label="닫기">×</button></div><ul>${NEWS.map(([a,b])=>`<li><time>${esc(a)}</time><span>${esc(b)}</span></li>`).join('')}</ul><button type="button" class="np-go">최근 소식 전체 보기 →</button><div class="np-f"><button type="button" class="np-today">오늘 하루 보지 않기</button><button type="button" class="np-close">닫기</button></div>`;
