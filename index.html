@@ -4060,6 +4060,7 @@ $('#news').innerHTML=[
 
 /* 최근 소식 */
 const RN=[
+ ['2027.01.01','2027 새해 인사','소식','새해 첫날 올라온 다섯 명의 새해 인사 영상이에요.','ZQaw1jeQO4c'],
  ['2026.12.30','2026 연말정산 라이브','콘텐츠','한 해 돌아보는 연말정산 라이브에 노래방 뒤풀이까지. 제목부터 "플리야 내년에도 함께하자!"예요.','KgOoyToon9Q'],
  ['2026.12.29','월드투어 비하인드 #6','콘텐츠','KEEP IT MANIC 비하인드 여섯 번째 편. 연말에도 어김없이 화요일에 올라왔어요.','auAgR-o4qQs'],
  ['2026.12.25','RE:PLAVE 「Merry PLLIstmas」','콘텐츠','크리스마스 당일에 올라온 RE:PLAVE. 라이브 명장면 다시 보기 네 번째 편이에요.','YxtimF2JH5o'],
@@ -4686,7 +4687,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 const curT=()=>{const a=document.querySelector('#tabs a[aria-current=page]');$('#curtab').textContent=a?a.textContent:''};
 addEventListener('hashchange',curT);curT();
 /* 새 소식 팝업: 새 소식이 생기면 NEWS_ID 날짜와 NEWS 목록만 바꾸면 다시 떠요 */
-{const NEWS_ID='2026-12-31',NEWS=[['12월 30일','2026 연말정산 라이브 & 노래방 뒤풀이'],['12월 29일','월드투어 비하인드 #6 공개'],['12월 25일','RE:PLAVE 「Merry PLLIstmas」 공개'],['1월 22–24일','고척스카이돔 앙코르 콘서트']];
+{const NEWS_ID='2027-01-02',NEWS=[['1월 1일','2027 새해 인사 영상'],['12월 30일','2026 연말정산 라이브 & 노래방 뒤풀이'],['12월 29일','월드투어 비하인드 #6 공개'],['1월 22–24일','고척스카이돔 앙코르 콘서트']];
  const today=new Date().toLocaleDateString('sv');let hide='';try{hide=localStorage.getItem('plave-news-hide')||''}catch(e){}
  if(hide!==today){const d=document.createElement('aside');d.className='newsp';d.setAttribute('role','dialog');d.setAttribute('aria-label','새 소식');
   d.innerHTML=`<div class="np-h"><span class="np-dot"></span><b>새 소식</b><small>${+NEWS_ID.slice(5,7)}월 ${+NEWS_ID.slice(8)}일 업데이트</small><button type="button" class="np-x" aria-label="닫기">×</button></div><ul>${NEWS.map(([a,b])=>`<li><time>${esc(a)}</time><span>${esc(b)}</span></li>`).join('')}</ul><button type="button" class="np-go">최근 소식 전체 보기 →</button><div class="np-f"><button type="button" class="np-today">오늘 하루 보지 않기</button><button type="button" class="np-close">닫기</button></div>`;
